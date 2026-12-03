@@ -168,32 +168,28 @@
           "kind": "group",
           "hanzi": "",
           "pinyin": "bō",
-          "fr": "b + o",
-          "note": "Une syllabe d’entraînement : écoutez, puis répétez."
+          "fr": "b + o"
         },
         {
           "id": "initial-p",
           "kind": "group",
           "hanzi": "",
           "pinyin": "pō",
-          "fr": "p + o",
-          "note": "Une syllabe d’entraînement : écoutez, puis répétez."
+          "fr": "p + o"
         },
         {
           "id": "initial-m",
           "kind": "group",
           "hanzi": "",
           "pinyin": "mō",
-          "fr": "m + o",
-          "note": "Une syllabe d’entraînement : écoutez, puis répétez."
+          "fr": "m + o"
         },
         {
           "id": "initial-f",
           "kind": "group",
           "hanzi": "",
           "pinyin": "fō",
-          "fr": "f + o",
-          "note": "Une syllabe d’entraînement : écoutez, puis répétez."
+          "fr": "f + o"
         },
         {
           "id": "initial-d",
@@ -256,24 +252,21 @@
           "kind": "group",
           "hanzi": "",
           "pinyin": "jī",
-          "fr": "j + i",
-          "note": "Une syllabe d’entraînement : écoutez, puis répétez."
+          "fr": "j + i"
         },
         {
           "id": "initial-q",
           "kind": "group",
           "hanzi": "",
           "pinyin": "qī",
-          "fr": "q + i",
-          "note": "Une syllabe d’entraînement : écoutez, puis répétez."
+          "fr": "q + i"
         },
         {
           "id": "initial-x",
           "kind": "group",
           "hanzi": "",
           "pinyin": "xī",
-          "fr": "x + i",
-          "note": "Une syllabe d’entraînement : écoutez, puis répétez."
+          "fr": "x + i"
         },
         {
           "id": "initial-zh",
@@ -689,40 +682,35 @@
           "kind": "reading",
           "hanzi": "大字",
           "pinyin": "dàzì",
-          "fr": "gros caractères",
-          "note": "Écoutez l’ensemble, puis dites-le d’une seule traite à votre tour."
+          "fr": "gros caractères"
         },
         {
           "id": "sici",
           "kind": "reading",
           "hanzi": "四次",
           "pinyin": "sì cì",
-          "fr": "quatre fois",
-          "note": "Écoutez l’ensemble, puis dites-le d’une seule traite à votre tour."
+          "fr": "quatre fois"
         },
         {
           "id": "laoshi-ninhao",
           "kind": "reading",
           "hanzi": "老师，您好。",
           "pinyin": "Lǎoshī, nín hǎo.",
-          "fr": "Bonjour ! · à son enseignant, formule polie",
-          "note": "Écoutez l’ensemble, puis dites-le d’une seule traite à votre tour."
+          "fr": "Bonjour ! · à son enseignant, formule polie"
         },
         {
           "id": "xiexie-laoshi",
           "kind": "reading",
           "hanzi": "谢谢，老师。",
           "pinyin": "Xièxie, lǎoshī.",
-          "fr": "Merci ! · à son enseignant",
-          "note": "Écoutez l’ensemble, puis dites-le d’une seule traite à votre tour."
+          "fr": "Merci ! · à son enseignant"
         },
         {
           "id": "laoshi-zaijian",
           "kind": "reading",
           "hanzi": "老师，再见。",
           "pinyin": "Lǎoshī, zàijiàn.",
-          "fr": "Au revoir ! · à son enseignant",
-          "note": "Écoutez l’ensemble, puis dites-le d’une seule traite à votre tour."
+          "fr": "Au revoir ! · à son enseignant"
         }
       ],
       "scenarios": [
@@ -797,32 +785,28 @@
           "kind": "salutation",
           "hanzi": "你好！",
           "pinyin": "Nǐ hǎo!",
-          "fr": "Bonjour !",
-          "note": "Dites l’expression entière."
+          "fr": "Bonjour !"
         },
         {
           "id": "merci",
           "kind": "salutation",
           "hanzi": "谢谢！",
           "pinyin": "Xièxie!",
-          "fr": "Merci !",
-          "note": "Dites l’expression entière."
+          "fr": "Merci !"
         },
         {
           "id": "revoir",
           "kind": "salutation",
           "hanzi": "再见！",
           "pinyin": "Zàijiàn!",
-          "fr": "Au revoir !",
-          "note": "Dites l’expression entière."
+          "fr": "Au revoir !"
         },
         {
           "id": "prof",
           "kind": "salutation",
           "hanzi": "老师",
           "pinyin": "lǎoshī",
-          "fr": "professeur",
-          "note": "Dites l’expression entière."
+          "fr": "professeur"
         },
         {
           "id": "poli",
@@ -1004,56 +988,49 @@
           "kind": "connu",
           "hanzi": "你好！",
           "pinyin": "Nǐ hǎo!",
-          "fr": "Bonjour !",
-          "note": "Lisez une fois, puis dites-le de mémoire."
+          "fr": "Bonjour !"
         },
         {
           "id": "vous",
           "kind": "connu",
           "hanzi": "你们好！",
           "pinyin": "Nǐmen hǎo!",
-          "fr": "Bonjour ! · à plusieurs personnes",
-          "note": "Lisez une fois, puis dites-le de mémoire."
+          "fr": "Bonjour ! · à plusieurs personnes"
         },
         {
           "id": "merci",
           "kind": "connu",
           "hanzi": "谢谢！",
           "pinyin": "Xièxie!",
-          "fr": "Merci !",
-          "note": "Lisez une fois, puis dites-le de mémoire."
+          "fr": "Merci !"
         },
         {
           "id": "revoir",
           "kind": "connu",
           "hanzi": "再见！",
           "pinyin": "Zàijiàn!",
-          "fr": "Au revoir !",
-          "note": "Lisez une fois, puis dites-le de mémoire."
+          "fr": "Au revoir !"
         },
         {
           "id": "prof",
           "kind": "connu",
           "hanzi": "老师",
           "pinyin": "lǎoshī",
-          "fr": "professeur",
-          "note": "Lisez une fois, puis dites-le de mémoire."
+          "fr": "professeur"
         },
         {
           "id": "nom",
           "kind": "connu",
           "hanzi": "我叫 Clément。",
           "pinyin": "Wǒ jiào Clément.",
-          "fr": "Je m’appelle Clément.",
-          "note": "Lisez une fois, puis dites-le de mémoire."
+          "fr": "Je m’appelle Clément."
         },
         {
           "id": "francais",
           "kind": "connu",
           "hanzi": "我是法国人。",
           "pinyin": "Wǒ shì Fǎguó rén.",
-          "fr": "Je suis français.",
-          "note": "Lisez une fois, puis dites-le de mémoire."
+          "fr": "Je suis français."
         },
         {
           "id": "question-nom",
@@ -1245,7 +1222,6 @@
           "hanzi": "法国",
           "pinyin": "Fǎguó",
           "fr": "la France",
-          "note": "Retrouvez le nom chinois avant de lire le pinyin.",
           "flag": "fr"
         },
         {
@@ -1254,7 +1230,6 @@
           "hanzi": "中国",
           "pinyin": "Zhōngguó",
           "fr": "la Chine",
-          "note": "Retrouvez le nom chinois avant de lire le pinyin.",
           "flag": "cn"
         },
         {
@@ -1263,7 +1238,6 @@
           "hanzi": "美国",
           "pinyin": "Měiguó",
           "fr": "les États-Unis",
-          "note": "Retrouvez le nom chinois avant de lire le pinyin.",
           "flag": "us"
         },
         {
@@ -1272,7 +1246,6 @@
           "hanzi": "英国",
           "pinyin": "Yīngguó",
           "fr": "le Royaume-Uni",
-          "note": "Retrouvez le nom chinois avant de lire le pinyin.",
           "flag": "gb"
         },
         {
@@ -1281,7 +1254,6 @@
           "hanzi": "德国",
           "pinyin": "Déguó",
           "fr": "l’Allemagne",
-          "note": "Retrouvez le nom chinois avant de lire le pinyin.",
           "flag": "de"
         },
         {
@@ -1290,7 +1262,6 @@
           "hanzi": "日本",
           "pinyin": "Rìběn",
           "fr": "le Japon",
-          "note": "Retrouvez le nom chinois avant de lire le pinyin.",
           "flag": "jp"
         },
         {
@@ -1741,224 +1712,196 @@
           "kind": "number",
           "hanzi": "零",
           "pinyin": "líng",
-          "fr": "0 · zéro",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "0 · zéro"
         },
         {
           "id": "number-1",
           "kind": "number",
           "hanzi": "一",
           "pinyin": "yī",
-          "fr": "1 · un",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "1 · un"
         },
         {
           "id": "number-2",
           "kind": "number",
           "hanzi": "二",
           "pinyin": "èr",
-          "fr": "2 · deux",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "2 · deux"
         },
         {
           "id": "number-3",
           "kind": "number",
           "hanzi": "三",
           "pinyin": "sān",
-          "fr": "3 · trois",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "3 · trois"
         },
         {
           "id": "number-4",
           "kind": "number",
           "hanzi": "四",
           "pinyin": "sì",
-          "fr": "4 · quatre",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "4 · quatre"
         },
         {
           "id": "number-5",
           "kind": "number",
           "hanzi": "五",
           "pinyin": "wǔ",
-          "fr": "5 · cinq",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "5 · cinq"
         },
         {
           "id": "number-6",
           "kind": "number",
           "hanzi": "六",
           "pinyin": "liù",
-          "fr": "6 · six",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "6 · six"
         },
         {
           "id": "number-7",
           "kind": "number",
           "hanzi": "七",
           "pinyin": "qī",
-          "fr": "7 · sept",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "7 · sept"
         },
         {
           "id": "number-8",
           "kind": "number",
           "hanzi": "八",
           "pinyin": "bā",
-          "fr": "8 · huit",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "8 · huit"
         },
         {
           "id": "number-9",
           "kind": "number",
           "hanzi": "九",
           "pinyin": "jiǔ",
-          "fr": "9 · neuf",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "9 · neuf"
         },
         {
           "id": "number-10",
           "kind": "number",
           "hanzi": "十",
           "pinyin": "shí",
-          "fr": "10 · dix",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "10 · dix"
         },
         {
           "id": "number-11",
           "kind": "number",
           "hanzi": "十一",
           "pinyin": "shíyī",
-          "fr": "11 · onze",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "11 · onze"
         },
         {
           "id": "number-12",
           "kind": "number",
           "hanzi": "十二",
           "pinyin": "shí’èr",
-          "fr": "12 · douze",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "12 · douze"
         },
         {
           "id": "number-13",
           "kind": "number",
           "hanzi": "十三",
           "pinyin": "shísān",
-          "fr": "13 · treize",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "13 · treize"
         },
         {
           "id": "number-14",
           "kind": "number",
           "hanzi": "十四",
           "pinyin": "shísì",
-          "fr": "14 · quatorze",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "14 · quatorze"
         },
         {
           "id": "number-15",
           "kind": "number",
           "hanzi": "十五",
           "pinyin": "shíwǔ",
-          "fr": "15 · quinze",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "15 · quinze"
         },
         {
           "id": "number-16",
           "kind": "number",
           "hanzi": "十六",
           "pinyin": "shíliù",
-          "fr": "16 · seize",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "16 · seize"
         },
         {
           "id": "number-17",
           "kind": "number",
           "hanzi": "十七",
           "pinyin": "shíqī",
-          "fr": "17 · dix-sept",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "17 · dix-sept"
         },
         {
           "id": "number-18",
           "kind": "number",
           "hanzi": "十八",
           "pinyin": "shíbā",
-          "fr": "18 · dix-huit",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "18 · dix-huit"
         },
         {
           "id": "number-19",
           "kind": "number",
           "hanzi": "十九",
           "pinyin": "shíjiǔ",
-          "fr": "19 · dix-neuf",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "19 · dix-neuf"
         },
         {
           "id": "number-20",
           "kind": "number",
           "hanzi": "二十",
           "pinyin": "èrshí",
-          "fr": "20 · vingt",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "20 · vingt"
         },
         {
           "id": "number-30",
           "kind": "number",
           "hanzi": "三十",
           "pinyin": "sānshí",
-          "fr": "30 · trente",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "30 · trente"
         },
         {
           "id": "number-40",
           "kind": "number",
           "hanzi": "四十",
           "pinyin": "sìshí",
-          "fr": "40 · quarante",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "40 · quarante"
         },
         {
           "id": "number-50",
           "kind": "number",
           "hanzi": "五十",
           "pinyin": "wǔshí",
-          "fr": "50 · cinquante",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "50 · cinquante"
         },
         {
           "id": "number-60",
           "kind": "number",
           "hanzi": "六十",
           "pinyin": "liùshí",
-          "fr": "60 · soixante",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "60 · soixante"
         },
         {
           "id": "number-70",
           "kind": "number",
           "hanzi": "七十",
           "pinyin": "qīshí",
-          "fr": "70 · soixante-dix",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "70 · soixante-dix"
         },
         {
           "id": "number-80",
           "kind": "number",
           "hanzi": "八十",
           "pinyin": "bāshí",
-          "fr": "80 · quatre-vingts",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "80 · quatre-vingts"
         },
         {
           "id": "number-90",
           "kind": "number",
           "hanzi": "九十",
           "pinyin": "jiǔshí",
-          "fr": "90 · quatre-vingt-dix",
-          "note": "Retrouvez le nombre avant de lire le pinyin."
+          "fr": "90 · quatre-vingt-dix"
         },
         {
           "id": "number-100",
@@ -1973,48 +1916,42 @@
           "kind": "number",
           "hanzi": "二十一",
           "pinyin": "èrshíyī",
-          "fr": "21 · vingt et un",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "21 · vingt et un"
         },
         {
           "id": "number-combo-1",
           "kind": "number",
           "hanzi": "二十八",
           "pinyin": "èrshíbā",
-          "fr": "28 · vingt-huit",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "28 · vingt-huit"
         },
         {
           "id": "number-combo-2",
           "kind": "number",
           "hanzi": "三十五",
           "pinyin": "sānshíwǔ",
-          "fr": "35 · trente-cinq",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "35 · trente-cinq"
         },
         {
           "id": "number-combo-3",
           "kind": "number",
           "hanzi": "四十六",
           "pinyin": "sìshíliù",
-          "fr": "46 · quarante-six",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "46 · quarante-six"
         },
         {
           "id": "number-combo-4",
           "kind": "number",
           "hanzi": "七十二",
           "pinyin": "qīshí’èr",
-          "fr": "72 · soixante-douze",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "72 · soixante-douze"
         },
         {
           "id": "number-combo-5",
           "kind": "number",
           "hanzi": "九十九",
           "pinyin": "jiǔshíjiǔ",
-          "fr": "99 · quatre-vingt-dix-neuf",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "99 · quatre-vingt-dix-neuf"
         },
         {
           "id": "year-0",
@@ -2053,96 +1990,84 @@
           "kind": "month",
           "hanzi": "一月",
           "pinyin": "yī yuè",
-          "fr": "janvier",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "janvier"
         },
         {
           "id": "month-2",
           "kind": "month",
           "hanzi": "二月",
           "pinyin": "èr yuè",
-          "fr": "février",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "février"
         },
         {
           "id": "month-3",
           "kind": "month",
           "hanzi": "三月",
           "pinyin": "sān yuè",
-          "fr": "mars",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "mars"
         },
         {
           "id": "month-4",
           "kind": "month",
           "hanzi": "四月",
           "pinyin": "sì yuè",
-          "fr": "avril",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "avril"
         },
         {
           "id": "month-5",
           "kind": "month",
           "hanzi": "五月",
           "pinyin": "wǔ yuè",
-          "fr": "mai",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "mai"
         },
         {
           "id": "month-6",
           "kind": "month",
           "hanzi": "六月",
           "pinyin": "liù yuè",
-          "fr": "juin",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "juin"
         },
         {
           "id": "month-7",
           "kind": "month",
           "hanzi": "七月",
           "pinyin": "qī yuè",
-          "fr": "juillet",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "juillet"
         },
         {
           "id": "month-8",
           "kind": "month",
           "hanzi": "八月",
           "pinyin": "bā yuè",
-          "fr": "août",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "août"
         },
         {
           "id": "month-9",
           "kind": "month",
           "hanzi": "九月",
           "pinyin": "jiǔ yuè",
-          "fr": "septembre",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "septembre"
         },
         {
           "id": "month-10",
           "kind": "month",
           "hanzi": "十月",
           "pinyin": "shí yuè",
-          "fr": "octobre",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "octobre"
         },
         {
           "id": "month-11",
           "kind": "month",
           "hanzi": "十一月",
           "pinyin": "shíyī yuè",
-          "fr": "novembre",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "novembre"
         },
         {
           "id": "month-12",
           "kind": "month",
           "hanzi": "十二月",
           "pinyin": "shí’èr yuè",
-          "fr": "décembre",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "décembre"
         },
         {
           "id": "day-0",
@@ -2189,96 +2114,84 @@
           "kind": "weekday",
           "hanzi": "星期一",
           "pinyin": "xīngqīyī",
-          "fr": "lundi",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "lundi"
         },
         {
           "id": "weekday-1",
           "kind": "weekday",
           "hanzi": "星期二",
           "pinyin": "xīngqī’èr",
-          "fr": "mardi",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "mardi"
         },
         {
           "id": "weekday-2",
           "kind": "weekday",
           "hanzi": "星期三",
           "pinyin": "xīngqīsān",
-          "fr": "mercredi",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "mercredi"
         },
         {
           "id": "weekday-3",
           "kind": "weekday",
           "hanzi": "星期四",
           "pinyin": "xīngqīsì",
-          "fr": "jeudi",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "jeudi"
         },
         {
           "id": "weekday-4",
           "kind": "weekday",
           "hanzi": "星期五",
           "pinyin": "xīngqīwǔ",
-          "fr": "vendredi",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "vendredi"
         },
         {
           "id": "weekday-5",
           "kind": "weekday",
           "hanzi": "星期六",
           "pinyin": "xīngqīliù",
-          "fr": "samedi",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "samedi"
         },
         {
           "id": "weekday-6",
           "kind": "weekday",
           "hanzi": "星期日",
           "pinyin": "xīngqīrì",
-          "fr": "dimanche",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "dimanche"
         },
         {
           "id": "weekday-7",
           "kind": "weekday",
           "hanzi": "星期天",
           "pinyin": "xīngqītiān",
-          "fr": "dimanche",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "dimanche"
         },
         {
           "id": "date-model-0",
           "kind": "date-model",
           "hanzi": "三月八号",
           "pinyin": "sān yuè bā hào",
-          "fr": "le 8 mars",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "le 8 mars"
         },
         {
           "id": "date-model-1",
           "kind": "date-model",
           "hanzi": "七月十四号",
           "pinyin": "qī yuè shísì hào",
-          "fr": "le 14 juillet",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "le 14 juillet"
         },
         {
           "id": "date-model-2",
           "kind": "date-model",
           "hanzi": "九月二十一号",
           "pinyin": "jiǔ yuè èrshíyī hào",
-          "fr": "le 21 septembre",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "le 21 septembre"
         },
         {
           "id": "date-model-3",
           "kind": "date-model",
           "hanzi": "十二月三十一号",
           "pinyin": "shí’èr yuè sānshíyī hào",
-          "fr": "le 31 décembre",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "le 31 décembre"
         },
         {
           "id": "full-date",
@@ -2568,8 +2481,7 @@
           "kind": "age",
           "hanzi": "几",
           "pinyin": "jǐ",
-          "fr": "combien / quel nombre, selon le contexte",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "combien / quel nombre, selon le contexte"
         },
         {
           "id": "age-question",
@@ -2584,8 +2496,7 @@
           "kind": "age",
           "hanzi": "你几岁？",
           "pinyin": "Nǐ jǐ suì?",
-          "fr": "Quel âge as-tu ? · souvent à un enfant",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "Quel âge as-tu ? · souvent à un enfant"
         },
         {
           "id": "age-example",
@@ -2648,32 +2559,28 @@
           "kind": "date-word",
           "hanzi": "今天",
           "pinyin": "jīntiān",
-          "fr": "aujourd’hui",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "aujourd’hui"
         },
         {
           "id": "tomorrow",
           "kind": "date-word",
           "hanzi": "明天",
           "pinyin": "míngtiān",
-          "fr": "demain",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "demain"
         },
         {
           "id": "yesterday",
           "kind": "date-word",
           "hanzi": "昨天",
           "pinyin": "zuótiān",
-          "fr": "hier",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "hier"
         },
         {
           "id": "date-question",
           "kind": "date",
           "hanzi": "今天几月几号？",
           "pinyin": "Jīntiān jǐ yuè jǐ hào?",
-          "fr": "Quelle est la date d’aujourd’hui ?",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "Quelle est la date d’aujourd’hui ?"
         },
         {
           "id": "date-answer",
@@ -2688,8 +2595,7 @@
           "kind": "date",
           "hanzi": "今天星期几？",
           "pinyin": "Jīntiān xīngqī jǐ?",
-          "fr": "Quel jour sommes-nous aujourd’hui ?",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "Quel jour sommes-nous aujourd’hui ?"
         },
         {
           "id": "weekday-answer",
@@ -2704,8 +2610,7 @@
           "kind": "extension",
           "hanzi": "明天几月几号？",
           "pinyin": "Míngtiān jǐ yuè jǐ hào?",
-          "fr": "Quelle sera la date demain ?",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "Quelle sera la date demain ?"
         },
         {
           "id": "tomorrow-answer",
@@ -2720,8 +2625,7 @@
           "kind": "extension",
           "hanzi": "昨天星期几？",
           "pinyin": "Zuótiān xīngqī jǐ?",
-          "fr": "Quel jour étions-nous hier ?",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "Quel jour étions-nous hier ?"
         },
         {
           "id": "yesterday-answer",
@@ -2768,32 +2672,28 @@
           "kind": "birthday",
           "hanzi": "生日",
           "pinyin": "shēngrì",
-          "fr": "anniversaire",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "anniversaire"
         },
         {
           "id": "my",
           "kind": "birthday",
           "hanzi": "我的",
           "pinyin": "wǒ de",
-          "fr": "mon, ma, mes",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "mon, ma, mes"
         },
         {
           "id": "your",
           "kind": "birthday",
           "hanzi": "你的",
           "pinyin": "nǐ de",
-          "fr": "ton, ta, tes",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "ton, ta, tes"
         },
         {
           "id": "birthday-question",
           "kind": "birthday",
           "hanzi": "你的生日是几月几号？",
           "pinyin": "Nǐ de shēngrì shì jǐ yuè jǐ hào?",
-          "fr": "Quelle est la date de ton anniversaire ?",
-          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+          "fr": "Quelle est la date de ton anniversaire ?"
         },
         {
           "id": "birthday-answer",
