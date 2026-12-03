@@ -19,3 +19,6 @@
 @media(max-width:650px){.oral-drills{grid-template-columns:1fr}.oral-prompt .hanzi{font-size:30px}.country-flag{width:108px;height:72px}.scenario-options{display:grid;grid-template-columns:1fr}.scenario-options .answer{width:100%}.lesson-grid .hanzi{font-size:34px}}
 
 
+
+/* Keep oral exercise cards consistently centered. */
+.oral-prompt{text-align:center}.oral-prompt>.eyebrow{display:block;text-align:center}.oral-prompt>h3,.oral-prompt>p,.oral-prompt>details,.oral-prompt summary{text-align:center}.oral-prompt summary{list-style-position:inside}.oral-prompt .tone-label{justify-content:center;gap:12px}.oral-prompt .card-main,.oral-prompt .card-note,.oral-prompt .no-audio,.oral-prompt .own-tools{text-align:center}.oral-prompt .own-tools{justify-content:center}
