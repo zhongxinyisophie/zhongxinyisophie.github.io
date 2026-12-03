@@ -2855,27 +2855,27 @@
           ],
           "prompts": [
             {
-              "cue": "J’ai 18 ans. · rôle fictif",
+              "cue": "J’ai 18 ans.",
               "answerId": "age-18"
             },
             {
-              "cue": "J’ai 24 ans. · rôle fictif",
+              "cue": "J’ai 24 ans.",
               "answerId": "age-24"
             },
             {
-              "cue": "J’ai 27 ans. · rôle fictif",
+              "cue": "J’ai 27 ans.",
               "answerId": "age-27"
             },
             {
-              "cue": "J’ai 31 ans. · rôle fictif",
+              "cue": "J’ai 31 ans.",
               "answerId": "age-31"
             },
             {
-              "cue": "J’ai 35 ans. · rôle fictif",
+              "cue": "J’ai 35 ans.",
               "answerId": "age-35"
             },
             {
-              "cue": "J’ai 42 ans. · rôle fictif",
+              "cue": "J’ai 42 ans.",
               "answerId": "age-42"
             }
           ],
@@ -2919,19 +2919,19 @@
           ],
           "prompts": [
             {
-              "cue": "Aujourd’hui, nous sommes le 8 mars. · calendrier fictif",
+              "cue": "Aujourd’hui, nous sommes le 8 mars.",
               "answerId": "today-model-0"
             },
             {
-              "cue": "Aujourd’hui, nous sommes le 14 juillet. · calendrier fictif",
+              "cue": "Aujourd’hui, nous sommes le 14 juillet.",
               "answerId": "today-model-1"
             },
             {
-              "cue": "Aujourd’hui, nous sommes le 21 septembre. · calendrier fictif",
+              "cue": "Aujourd’hui, nous sommes le 21 septembre.",
               "answerId": "today-model-2"
             },
             {
-              "cue": "Aujourd’hui, nous sommes le 31 décembre. · calendrier fictif",
+              "cue": "Aujourd’hui, nous sommes le 31 décembre.",
               "answerId": "today-model-3"
             }
           ],
@@ -2974,19 +2974,19 @@
           ],
           "prompts": [
             {
-              "cue": "Mon anniversaire est le 6 janvier. · rôle fictif",
+              "cue": "Mon anniversaire est le 6 janvier.",
               "answerId": "birthday-0"
             },
             {
-              "cue": "Mon anniversaire est le 18 avril. · rôle fictif",
+              "cue": "Mon anniversaire est le 18 avril.",
               "answerId": "birthday-1"
             },
             {
-              "cue": "Mon anniversaire est le 23 août. · rôle fictif",
+              "cue": "Mon anniversaire est le 23 août.",
               "answerId": "birthday-2"
             },
             {
-              "cue": "Mon anniversaire est le 30 novembre. · rôle fictif",
+              "cue": "Mon anniversaire est le 30 novembre.",
               "answerId": "birthday-3"
             }
           ],
@@ -3209,4 +3209,3 @@
     }
   ]
 }
-
