@@ -1714,5 +1714,582 @@
   "lecon-2/initial-s": {
     "url": "audio/lecon-2/initial-s.mp3",
     "updatedAt": 1795210278097
+  },
+  "lecon-4/bonjour": {
+    "url": "audio/lecon-1/nihao.mp3",
+    "updatedAt": 1795209511816
+  },
+  "lecon-4/merci": {
+    "url": "audio/lecon-1/xiexie.mp3",
+    "updatedAt": 1795209511968
+  },
+  "lecon-4/revoir": {
+    "url": "audio/lecon-1/zaijian.mp3",
+    "updatedAt": 1795209512074
+  },
+  "lecon-4/prof": {
+    "url": "audio/lecon-3/laoshi.mp3",
+    "updatedAt": 1795209514900
+  },
+  "lecon-5/bonjour": {
+    "url": "audio/lecon-1/nihao.mp3",
+    "updatedAt": 1795209511816
+  },
+  "lecon-5/merci": {
+    "url": "audio/lecon-1/xiexie.mp3",
+    "updatedAt": 1795209511968
+  },
+  "lecon-5/revoir": {
+    "url": "audio/lecon-1/zaijian.mp3",
+    "updatedAt": 1795209512074
+  },
+  "lecon-5/prof": {
+    "url": "audio/lecon-3/laoshi.mp3",
+    "updatedAt": 1795209514900
+  },
+  "lecon-4/poli": {
+    "url": "audio/lecon-3/laoshi-ninhao.mp3",
+    "updatedAt": 1795209515848
+  },
+  "lecon-4/question-nom": {
+    "url": "audio/lecon-4/question-nom-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-4/nom": {
+    "url": "audio/lecon-4/nom-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-4/xinyi": {
+    "url": "audio/lecon-4/xinyi-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-4/et-toi": {
+    "url": "audio/lecon-4/et-toi-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-4/dialogue-prise": {
+    "url": "audio/lecon-4/dialogue-prise-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-5/vous": {
+    "url": "audio/lecon-5/vous-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-5/francais": {
+    "url": "audio/lecon-5/francais-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-5/question-pays": {
+    "url": "audio/lecon-5/question-pays-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-5/presentation": {
+    "url": "audio/lecon-5/presentation-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-6/pays-fr": {
+    "url": "audio/lecon-6/pays-fr-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-6/pays-cn": {
+    "url": "audio/lecon-6/pays-cn-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-6/pays-us": {
+    "url": "audio/lecon-6/pays-us-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-6/pays-gb": {
+    "url": "audio/lecon-6/pays-gb-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-6/pays-de": {
+    "url": "audio/lecon-6/pays-de-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-6/pays-jp": {
+    "url": "audio/lecon-6/pays-jp-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-6/origine-fr": {
+    "url": "audio/lecon-6/origine-fr-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-6/origine-cn": {
+    "url": "audio/lecon-6/origine-cn-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-6/origine-us": {
+    "url": "audio/lecon-6/origine-us-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-6/origine-gb": {
+    "url": "audio/lecon-6/origine-gb-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-6/origine-de": {
+    "url": "audio/lecon-6/origine-de-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-6/origine-jp": {
+    "url": "audio/lecon-6/origine-jp-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-6/question-origine": {
+    "url": "audio/lecon-6/question-origine-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-6/reponse-origine": {
+    "url": "audio/lecon-6/reponse-origine-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-6/presentation": {
+    "url": "audio/lecon-6/presentation-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-6/extra-korea": {
+    "url": "audio/lecon-6/extra-korea-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-6/extra-canada": {
+    "url": "audio/lecon-6/extra-canada-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-0": {
+    "url": "audio/lecon-7/number-0-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-1": {
+    "url": "audio/lecon-7/number-1-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-2": {
+    "url": "audio/lecon-7/number-2-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-3": {
+    "url": "audio/lecon-7/number-3-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-4": {
+    "url": "audio/lecon-7/number-4-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-5": {
+    "url": "audio/lecon-7/number-5-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-6": {
+    "url": "audio/lecon-7/number-6-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-7": {
+    "url": "audio/lecon-7/number-7-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-8": {
+    "url": "audio/lecon-7/number-8-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-9": {
+    "url": "audio/lecon-7/number-9-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-10": {
+    "url": "audio/lecon-7/number-10-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-11": {
+    "url": "audio/lecon-7/number-11-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-12": {
+    "url": "audio/lecon-7/number-12-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-13": {
+    "url": "audio/lecon-7/number-13-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-14": {
+    "url": "audio/lecon-7/number-14-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-15": {
+    "url": "audio/lecon-7/number-15-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-16": {
+    "url": "audio/lecon-7/number-16-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-17": {
+    "url": "audio/lecon-7/number-17-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-18": {
+    "url": "audio/lecon-7/number-18-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-19": {
+    "url": "audio/lecon-7/number-19-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-20": {
+    "url": "audio/lecon-7/number-20-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-30": {
+    "url": "audio/lecon-7/number-30-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-40": {
+    "url": "audio/lecon-7/number-40-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-50": {
+    "url": "audio/lecon-7/number-50-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-60": {
+    "url": "audio/lecon-7/number-60-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-70": {
+    "url": "audio/lecon-7/number-70-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-80": {
+    "url": "audio/lecon-7/number-80-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-90": {
+    "url": "audio/lecon-7/number-90-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-100": {
+    "url": "audio/lecon-7/number-100-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-combo-0": {
+    "url": "audio/lecon-7/number-combo-0-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-combo-1": {
+    "url": "audio/lecon-7/number-combo-1-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-combo-2": {
+    "url": "audio/lecon-7/number-combo-2-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-combo-3": {
+    "url": "audio/lecon-7/number-combo-3-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-combo-4": {
+    "url": "audio/lecon-7/number-combo-4-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/number-combo-5": {
+    "url": "audio/lecon-7/number-combo-5-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/year-0": {
+    "url": "audio/lecon-7/year-0-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/year-1": {
+    "url": "audio/lecon-7/year-1-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/year-2": {
+    "url": "audio/lecon-7/year-2-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/year-3": {
+    "url": "audio/lecon-7/year-3-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/month-1": {
+    "url": "audio/lecon-7/month-1-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/month-2": {
+    "url": "audio/lecon-7/month-2-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/month-3": {
+    "url": "audio/lecon-7/month-3-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/month-4": {
+    "url": "audio/lecon-7/month-4-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/month-5": {
+    "url": "audio/lecon-7/month-5-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/month-6": {
+    "url": "audio/lecon-7/month-6-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/month-7": {
+    "url": "audio/lecon-7/month-7-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/month-8": {
+    "url": "audio/lecon-7/month-8-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/month-9": {
+    "url": "audio/lecon-7/month-9-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/month-10": {
+    "url": "audio/lecon-7/month-10-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/month-11": {
+    "url": "audio/lecon-7/month-11-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/month-12": {
+    "url": "audio/lecon-7/month-12-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/day-0": {
+    "url": "audio/lecon-7/day-0-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/day-1": {
+    "url": "audio/lecon-7/day-1-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/day-2": {
+    "url": "audio/lecon-7/day-2-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/day-3": {
+    "url": "audio/lecon-7/day-3-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/day-4": {
+    "url": "audio/lecon-7/day-4-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/weekday-0": {
+    "url": "audio/lecon-7/weekday-0-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/weekday-1": {
+    "url": "audio/lecon-7/weekday-1-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/weekday-2": {
+    "url": "audio/lecon-7/weekday-2-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/weekday-3": {
+    "url": "audio/lecon-7/weekday-3-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/weekday-4": {
+    "url": "audio/lecon-7/weekday-4-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/weekday-5": {
+    "url": "audio/lecon-7/weekday-5-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/weekday-6": {
+    "url": "audio/lecon-7/weekday-6-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/weekday-7": {
+    "url": "audio/lecon-7/weekday-7-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/date-model-0": {
+    "url": "audio/lecon-7/date-model-0-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/date-model-1": {
+    "url": "audio/lecon-7/date-model-1-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/date-model-2": {
+    "url": "audio/lecon-7/date-model-2-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/date-model-3": {
+    "url": "audio/lecon-7/date-model-3-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-7/full-date": {
+    "url": "audio/lecon-7/full-date-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/ji": {
+    "url": "audio/lecon-8/ji-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/age-question": {
+    "url": "audio/lecon-8/age-question-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/age-child": {
+    "url": "audio/lecon-8/age-child-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/age-example": {
+    "url": "audio/lecon-8/age-example-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/age-18": {
+    "url": "audio/lecon-8/age-18-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/age-24": {
+    "url": "audio/lecon-8/age-24-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/age-27": {
+    "url": "audio/lecon-8/age-27-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/age-31": {
+    "url": "audio/lecon-8/age-31-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/age-35": {
+    "url": "audio/lecon-8/age-35-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/age-42": {
+    "url": "audio/lecon-8/age-42-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/today": {
+    "url": "audio/lecon-8/today-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/tomorrow": {
+    "url": "audio/lecon-8/tomorrow-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/yesterday": {
+    "url": "audio/lecon-8/yesterday-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/date-question": {
+    "url": "audio/lecon-8/date-question-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/date-answer": {
+    "url": "audio/lecon-8/date-answer-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/weekday-question": {
+    "url": "audio/lecon-8/weekday-question-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/weekday-answer": {
+    "url": "audio/lecon-8/weekday-answer-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/tomorrow-question": {
+    "url": "audio/lecon-8/tomorrow-question-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/tomorrow-answer": {
+    "url": "audio/lecon-8/tomorrow-answer-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/yesterday-question": {
+    "url": "audio/lecon-8/yesterday-question-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/yesterday-answer": {
+    "url": "audio/lecon-8/yesterday-answer-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/today-model-0": {
+    "url": "audio/lecon-8/today-model-0-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/today-model-1": {
+    "url": "audio/lecon-8/today-model-1-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/today-model-2": {
+    "url": "audio/lecon-8/today-model-2-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/today-model-3": {
+    "url": "audio/lecon-8/today-model-3-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/birthday-word": {
+    "url": "audio/lecon-8/birthday-word-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/my": {
+    "url": "audio/lecon-8/my-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/your": {
+    "url": "audio/lecon-8/your-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/birthday-question": {
+    "url": "audio/lecon-8/birthday-question-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/birthday-answer": {
+    "url": "audio/lecon-8/birthday-answer-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/birthday-wish": {
+    "url": "audio/lecon-8/birthday-wish-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/birthday-0": {
+    "url": "audio/lecon-8/birthday-0-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/birthday-1": {
+    "url": "audio/lecon-8/birthday-1-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/birthday-2": {
+    "url": "audio/lecon-8/birthday-2-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-8/birthday-3": {
+    "url": "audio/lecon-8/birthday-3-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-5/question-nom": {
+    "url": "audio/lecon-4/question-nom-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-6/question-nom": {
+    "url": "audio/lecon-4/question-nom-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-5/nom": {
+    "url": "audio/lecon-4/nom-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-5/relance": {
+    "url": "audio/lecon-4/et-toi-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-6/nationalite": {
+    "url": "audio/lecon-5/francais-20261203.mp3",
+    "updatedAt": 1796316616494
   }
 }
+

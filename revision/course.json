@@ -1,5 +1,5 @@
 {
-  "revision": 8,
+  "revision": 9,
   "lessons": [
     {
       "id": "lecon-1",
@@ -870,7 +870,7 @@
           "hanzi": "你好！我叫……。你呢？",
           "pinyin": "Nǐ hǎo! Wǒ jiào… Nǐ ne?",
           "fr": "Bonjour ! Je m’appelle… Et toi ?",
-          "note": "Enregistrez votre réplique, puis refaites-la sans regarder."
+          "note": "Le modèle utilise Clément comme prénom. Remplacez-le par le vôtre, puis essayez sans regarder."
         }
       ],
       "sections": [
@@ -1386,6 +1386,22 @@
           "pinyin": "Nǐ hǎo! Wǒ jiào Clément. Wǒ láizì Fǎguó. Nǐ ne?",
           "fr": "Bonjour ! Je m’appelle Clément. Je viens de France. Et toi ?",
           "note": "Utilisez vos vraies informations. Enregistrez-vous, puis essayez sans lire."
+        },
+        {
+          "id": "extra-korea",
+          "kind": "extension",
+          "hanzi": "我来自韩国。",
+          "pinyin": "Wǒ láizì Hánguó.",
+          "fr": "Je viens de Corée du Sud.",
+          "note": "Extension facultative : écoutez, puis remplacez le pays dans 我来自…"
+        },
+        {
+          "id": "extra-canada",
+          "kind": "extension",
+          "hanzi": "我来自加拿大。",
+          "pinyin": "Wǒ láizì Jiānádà.",
+          "fr": "Je viens du Canada.",
+          "note": "Extension facultative : écoutez, puis remplacez le pays dans 我来自…"
         }
       ],
       "sections": [
@@ -1435,6 +1451,14 @@
               "cue": "le Royaume-Uni",
               "flag": "gb",
               "answerId": "origine-gb"
+            },
+            {
+              "cue": "la Corée du Sud · extension",
+              "answerId": "extra-korea"
+            },
+            {
+              "cue": "le Canada · extension",
+              "answerId": "extra-canada"
             }
           ],
           "panels": [
