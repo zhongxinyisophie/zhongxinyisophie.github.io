@@ -1,5 +1,5 @@
 {
-  "revision": 6,
+  "revision": 8,
   "lessons": [
     {
       "id": "lecon-1",
@@ -1702,6 +1702,1487 @@
           "explanation": "Ajoutez 你呢？ pour dire « Et toi ? »."
         }
       ]
+    },
+    {
+      "id": "lecon-7",
+      "number": 7,
+      "published": true,
+      "title": "Les nombres et les dates",
+      "titleZh": "第七课 · 数字与日期",
+      "heroZh": "数字",
+      "description": "Lire les nombres de 0 à 100, les années, les mois, les dates et les jours de la semaine. Essayez avant de regarder le pinyin.",
+      "items": [
+        {
+          "id": "number-0",
+          "kind": "number",
+          "hanzi": "零",
+          "pinyin": "líng",
+          "fr": "0 · zéro",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-1",
+          "kind": "number",
+          "hanzi": "一",
+          "pinyin": "yī",
+          "fr": "1 · un",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-2",
+          "kind": "number",
+          "hanzi": "二",
+          "pinyin": "èr",
+          "fr": "2 · deux",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-3",
+          "kind": "number",
+          "hanzi": "三",
+          "pinyin": "sān",
+          "fr": "3 · trois",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-4",
+          "kind": "number",
+          "hanzi": "四",
+          "pinyin": "sì",
+          "fr": "4 · quatre",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-5",
+          "kind": "number",
+          "hanzi": "五",
+          "pinyin": "wǔ",
+          "fr": "5 · cinq",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-6",
+          "kind": "number",
+          "hanzi": "六",
+          "pinyin": "liù",
+          "fr": "6 · six",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-7",
+          "kind": "number",
+          "hanzi": "七",
+          "pinyin": "qī",
+          "fr": "7 · sept",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-8",
+          "kind": "number",
+          "hanzi": "八",
+          "pinyin": "bā",
+          "fr": "8 · huit",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-9",
+          "kind": "number",
+          "hanzi": "九",
+          "pinyin": "jiǔ",
+          "fr": "9 · neuf",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-10",
+          "kind": "number",
+          "hanzi": "十",
+          "pinyin": "shí",
+          "fr": "10 · dix",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-11",
+          "kind": "number",
+          "hanzi": "十一",
+          "pinyin": "shíyī",
+          "fr": "11 · onze",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-12",
+          "kind": "number",
+          "hanzi": "十二",
+          "pinyin": "shí’èr",
+          "fr": "12 · douze",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-13",
+          "kind": "number",
+          "hanzi": "十三",
+          "pinyin": "shísān",
+          "fr": "13 · treize",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-14",
+          "kind": "number",
+          "hanzi": "十四",
+          "pinyin": "shísì",
+          "fr": "14 · quatorze",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-15",
+          "kind": "number",
+          "hanzi": "十五",
+          "pinyin": "shíwǔ",
+          "fr": "15 · quinze",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-16",
+          "kind": "number",
+          "hanzi": "十六",
+          "pinyin": "shíliù",
+          "fr": "16 · seize",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-17",
+          "kind": "number",
+          "hanzi": "十七",
+          "pinyin": "shíqī",
+          "fr": "17 · dix-sept",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-18",
+          "kind": "number",
+          "hanzi": "十八",
+          "pinyin": "shíbā",
+          "fr": "18 · dix-huit",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-19",
+          "kind": "number",
+          "hanzi": "十九",
+          "pinyin": "shíjiǔ",
+          "fr": "19 · dix-neuf",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-20",
+          "kind": "number",
+          "hanzi": "二十",
+          "pinyin": "èrshí",
+          "fr": "20 · vingt",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-30",
+          "kind": "number",
+          "hanzi": "三十",
+          "pinyin": "sānshí",
+          "fr": "30 · trente",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-40",
+          "kind": "number",
+          "hanzi": "四十",
+          "pinyin": "sìshí",
+          "fr": "40 · quarante",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-50",
+          "kind": "number",
+          "hanzi": "五十",
+          "pinyin": "wǔshí",
+          "fr": "50 · cinquante",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-60",
+          "kind": "number",
+          "hanzi": "六十",
+          "pinyin": "liùshí",
+          "fr": "60 · soixante",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-70",
+          "kind": "number",
+          "hanzi": "七十",
+          "pinyin": "qīshí",
+          "fr": "70 · soixante-dix",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-80",
+          "kind": "number",
+          "hanzi": "八十",
+          "pinyin": "bāshí",
+          "fr": "80 · quatre-vingts",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-90",
+          "kind": "number",
+          "hanzi": "九十",
+          "pinyin": "jiǔshí",
+          "fr": "90 · quatre-vingt-dix",
+          "note": "Retrouvez le nombre avant de lire le pinyin."
+        },
+        {
+          "id": "number-100",
+          "kind": "number",
+          "hanzi": "一百",
+          "pinyin": "yì bǎi",
+          "fr": "100 · cent",
+          "note": "Dans 一百, 一 se prononce yì : yì bǎi."
+        },
+        {
+          "id": "number-combo-0",
+          "kind": "number",
+          "hanzi": "二十一",
+          "pinyin": "èrshíyī",
+          "fr": "21 · vingt et un",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "number-combo-1",
+          "kind": "number",
+          "hanzi": "二十八",
+          "pinyin": "èrshíbā",
+          "fr": "28 · vingt-huit",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "number-combo-2",
+          "kind": "number",
+          "hanzi": "三十五",
+          "pinyin": "sānshíwǔ",
+          "fr": "35 · trente-cinq",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "number-combo-3",
+          "kind": "number",
+          "hanzi": "四十六",
+          "pinyin": "sìshíliù",
+          "fr": "46 · quarante-six",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "number-combo-4",
+          "kind": "number",
+          "hanzi": "七十二",
+          "pinyin": "qīshí’èr",
+          "fr": "72 · soixante-douze",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "number-combo-5",
+          "kind": "number",
+          "hanzi": "九十九",
+          "pinyin": "jiǔshíjiǔ",
+          "fr": "99 · quatre-vingt-dix-neuf",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "year-0",
+          "kind": "year",
+          "hanzi": "一九九五年",
+          "pinyin": "yī jiǔ jiǔ wǔ nián",
+          "fr": "1995年 · année",
+          "note": "Pour les années, lisez les chiffres un par un, puis ajoutez 年 nián."
+        },
+        {
+          "id": "year-1",
+          "kind": "year",
+          "hanzi": "二零零零年",
+          "pinyin": "èr líng líng líng nián",
+          "fr": "2000年 · année",
+          "note": "Pour les années, lisez les chiffres un par un, puis ajoutez 年 nián."
+        },
+        {
+          "id": "year-2",
+          "kind": "year",
+          "hanzi": "二零二六年",
+          "pinyin": "èr líng èr liù nián",
+          "fr": "2026年 · année",
+          "note": "Pour les années, lisez les chiffres un par un, puis ajoutez 年 nián."
+        },
+        {
+          "id": "year-3",
+          "kind": "year",
+          "hanzi": "二零二七年",
+          "pinyin": "èr líng èr qī nián",
+          "fr": "2027年 · année",
+          "note": "Pour les années, lisez les chiffres un par un, puis ajoutez 年 nián."
+        },
+        {
+          "id": "month-1",
+          "kind": "month",
+          "hanzi": "一月",
+          "pinyin": "yī yuè",
+          "fr": "janvier",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "month-2",
+          "kind": "month",
+          "hanzi": "二月",
+          "pinyin": "èr yuè",
+          "fr": "février",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "month-3",
+          "kind": "month",
+          "hanzi": "三月",
+          "pinyin": "sān yuè",
+          "fr": "mars",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "month-4",
+          "kind": "month",
+          "hanzi": "四月",
+          "pinyin": "sì yuè",
+          "fr": "avril",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "month-5",
+          "kind": "month",
+          "hanzi": "五月",
+          "pinyin": "wǔ yuè",
+          "fr": "mai",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "month-6",
+          "kind": "month",
+          "hanzi": "六月",
+          "pinyin": "liù yuè",
+          "fr": "juin",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "month-7",
+          "kind": "month",
+          "hanzi": "七月",
+          "pinyin": "qī yuè",
+          "fr": "juillet",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "month-8",
+          "kind": "month",
+          "hanzi": "八月",
+          "pinyin": "bā yuè",
+          "fr": "août",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "month-9",
+          "kind": "month",
+          "hanzi": "九月",
+          "pinyin": "jiǔ yuè",
+          "fr": "septembre",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "month-10",
+          "kind": "month",
+          "hanzi": "十月",
+          "pinyin": "shí yuè",
+          "fr": "octobre",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "month-11",
+          "kind": "month",
+          "hanzi": "十一月",
+          "pinyin": "shíyī yuè",
+          "fr": "novembre",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "month-12",
+          "kind": "month",
+          "hanzi": "十二月",
+          "pinyin": "shí’èr yuè",
+          "fr": "décembre",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "day-0",
+          "kind": "date",
+          "hanzi": "一号",
+          "pinyin": "yī hào",
+          "fr": "le 1er",
+          "note": "号 hào est courant à l’oral ; 日 rì est fréquent à l’écrit ou dans un contexte formel."
+        },
+        {
+          "id": "day-1",
+          "kind": "date",
+          "hanzi": "二号",
+          "pinyin": "èr hào",
+          "fr": "le 2",
+          "note": "号 hào est courant à l’oral ; 日 rì est fréquent à l’écrit ou dans un contexte formel."
+        },
+        {
+          "id": "day-2",
+          "kind": "date",
+          "hanzi": "十五号",
+          "pinyin": "shíwǔ hào",
+          "fr": "le 15",
+          "note": "号 hào est courant à l’oral ; 日 rì est fréquent à l’écrit ou dans un contexte formel."
+        },
+        {
+          "id": "day-3",
+          "kind": "date",
+          "hanzi": "二十一号",
+          "pinyin": "èrshíyī hào",
+          "fr": "le 21",
+          "note": "号 hào est courant à l’oral ; 日 rì est fréquent à l’écrit ou dans un contexte formel."
+        },
+        {
+          "id": "day-4",
+          "kind": "date",
+          "hanzi": "三十一号",
+          "pinyin": "sānshíyī hào",
+          "fr": "le 31",
+          "note": "号 hào est courant à l’oral ; 日 rì est fréquent à l’écrit ou dans un contexte formel."
+        },
+        {
+          "id": "weekday-0",
+          "kind": "weekday",
+          "hanzi": "星期一",
+          "pinyin": "xīngqīyī",
+          "fr": "lundi",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "weekday-1",
+          "kind": "weekday",
+          "hanzi": "星期二",
+          "pinyin": "xīngqī’èr",
+          "fr": "mardi",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "weekday-2",
+          "kind": "weekday",
+          "hanzi": "星期三",
+          "pinyin": "xīngqīsān",
+          "fr": "mercredi",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "weekday-3",
+          "kind": "weekday",
+          "hanzi": "星期四",
+          "pinyin": "xīngqīsì",
+          "fr": "jeudi",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "weekday-4",
+          "kind": "weekday",
+          "hanzi": "星期五",
+          "pinyin": "xīngqīwǔ",
+          "fr": "vendredi",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "weekday-5",
+          "kind": "weekday",
+          "hanzi": "星期六",
+          "pinyin": "xīngqīliù",
+          "fr": "samedi",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "weekday-6",
+          "kind": "weekday",
+          "hanzi": "星期日",
+          "pinyin": "xīngqīrì",
+          "fr": "dimanche",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "weekday-7",
+          "kind": "weekday",
+          "hanzi": "星期天",
+          "pinyin": "xīngqītiān",
+          "fr": "dimanche",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "date-model-0",
+          "kind": "date-model",
+          "hanzi": "三月八号",
+          "pinyin": "sān yuè bā hào",
+          "fr": "le 8 mars",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "date-model-1",
+          "kind": "date-model",
+          "hanzi": "七月十四号",
+          "pinyin": "qī yuè shísì hào",
+          "fr": "le 14 juillet",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "date-model-2",
+          "kind": "date-model",
+          "hanzi": "九月二十一号",
+          "pinyin": "jiǔ yuè èrshíyī hào",
+          "fr": "le 21 septembre",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "date-model-3",
+          "kind": "date-model",
+          "hanzi": "十二月三十一号",
+          "pinyin": "shí’èr yuè sānshíyī hào",
+          "fr": "le 31 décembre",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "full-date",
+          "kind": "full-date",
+          "hanzi": "二零二六年十二月二日。",
+          "pinyin": "Èr líng èr liù nián shí’èr yuè èr rì.",
+          "fr": "Le 2 décembre 2026.",
+          "note": "Ordre chinois : année, mois, puis jour. Exemple de date, pas une date actualisée."
+        }
+      ],
+      "sections": [
+        {
+          "id": "numbers",
+          "title": "Les nombres",
+          "heading": "De 0 à 100",
+          "description": "Commencez par 0–10, puis les dizaines et les combinaisons. Travaillez par petits groupes.",
+          "kinds": [
+            "number"
+          ],
+          "panels": [
+            {
+              "title": "十 + unités / dizaines + unités",
+              "text": "14 : 十四 shísì ; 40 : 四十 sìshí. 21 : 二十一 èrshíyī. L’ordre change le nombre. Comparez aussi 17 / 71 et 24 / 42."
+            }
+          ],
+          "homework": "Choisissez six nombres dans un ordre aléatoire. Dites-les sans repartir de zéro, puis enregistrez une prise."
+        },
+        {
+          "id": "calendar",
+          "title": "Années et mois",
+          "heading": "Du nombre au calendrier",
+          "description": "Une année se lit chiffre par chiffre. Pour le mois, ajoutez 月 yuè au nombre.",
+          "kinds": [
+            "year",
+            "month"
+          ],
+          "panels": [
+            {
+              "title": "年 nián / 月 yuè",
+              "text": "2027年 : 二零二七年 èr líng èr qī nián. 九月 jiǔ yuè : septembre. Dans les années et les noms de mois, 一 est présenté ici avec sa lecture yī."
+            }
+          ],
+          "homework": "Lisez 1995年, 2000年, 2026年 et 2027年. Retrouvez ensuite janvier, mars, septembre et décembre sans lire le pinyin."
+        },
+        {
+          "id": "dates",
+          "title": "Dates et jours",
+          "heading": "Lire une date et un jour de la semaine",
+          "description": "Distinguez le jour du mois, avec 号 ou 日, et le jour de la semaine, avec 星期.",
+          "kinds": [
+            "date",
+            "weekday",
+            "full-date"
+          ],
+          "panels": [
+            {
+              "title": "年 → 月 → 日 / 号",
+              "text": "L’ordre va de la plus grande unité à la plus petite. 星期日 xīngqīrì et 星期天 xīngqītiān signifient tous les deux dimanche."
+            }
+          ],
+          "prompts": [
+            {
+              "cue": "le 8 mars",
+              "answerId": "date-model-0"
+            },
+            {
+              "cue": "le 14 juillet",
+              "answerId": "date-model-1"
+            },
+            {
+              "cue": "le 21 septembre",
+              "answerId": "date-model-2"
+            },
+            {
+              "cue": "le 31 décembre",
+              "answerId": "date-model-3"
+            }
+          ],
+          "homework": "Dites quatre dates à partir du français, puis les jours de cours : 星期一、星期三、星期五. Enregistrez une année, deux dates et les trois jours."
+        },
+        {
+          "id": "scenes",
+          "title": "Je vérifie",
+          "heading": "Choisir la bonne lecture",
+          "description": "Ces exercices sont écrits. Ils ne mesurent pas la compréhension orale.",
+          "kinds": []
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "l7-14",
+          "prompt": "Quel nombre correspond à 14 ?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "十四",
+              "pinyin": "shísì"
+            },
+            {
+              "id": "b",
+              "hanzi": "四十",
+              "pinyin": "sìshí"
+            },
+            {
+              "id": "c",
+              "hanzi": "四",
+              "pinyin": "sì"
+            }
+          ],
+          "answer": "a",
+          "explanation": "14 = 十四 shísì ; 40 = 四十 sìshí."
+        },
+        {
+          "id": "l7-71",
+          "prompt": "Quel nombre correspond à 71 ?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "十七",
+              "pinyin": "shíqī"
+            },
+            {
+              "id": "b",
+              "hanzi": "七十一",
+              "pinyin": "qīshíyī"
+            },
+            {
+              "id": "c",
+              "hanzi": "七十",
+              "pinyin": "qīshí"
+            }
+          ],
+          "answer": "b",
+          "explanation": "七十一 = sept dizaines et une unité."
+        },
+        {
+          "id": "l7-100",
+          "prompt": "Comment dit-on 100 ?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "一十",
+              "pinyin": "yī shí"
+            },
+            {
+              "id": "b",
+              "hanzi": "一百",
+              "pinyin": "yì bǎi"
+            },
+            {
+              "id": "c",
+              "hanzi": "十一",
+              "pinyin": "shíyī"
+            }
+          ],
+          "answer": "b",
+          "explanation": "100 se dit 一百 ; 一 se prononce ici yì."
+        },
+        {
+          "id": "l7-year",
+          "prompt": "Quelle lecture correspond à l’année 2027 ?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "二零二七年",
+              "pinyin": "èr líng èr qī nián"
+            },
+            {
+              "id": "b",
+              "hanzi": "二零七二年",
+              "pinyin": "èr líng qī èr nián"
+            },
+            {
+              "id": "c",
+              "hanzi": "二零二六年",
+              "pinyin": "èr líng èr liù nián"
+            }
+          ],
+          "answer": "a",
+          "explanation": "Les années se lisent généralement chiffre par chiffre."
+        },
+        {
+          "id": "l7-month",
+          "prompt": "Comment dit-on septembre ?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "七月",
+              "pinyin": "qī yuè"
+            },
+            {
+              "id": "b",
+              "hanzi": "九月",
+              "pinyin": "jiǔ yuè"
+            },
+            {
+              "id": "c",
+              "hanzi": "十月",
+              "pinyin": "shí yuè"
+            }
+          ],
+          "answer": "b",
+          "explanation": "九月 est le neuvième mois : septembre."
+        },
+        {
+          "id": "l7-date",
+          "prompt": "Quelle expression signifie « le 14 juillet » ?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "四月十七号",
+              "pinyin": "sì yuè shíqī hào"
+            },
+            {
+              "id": "b",
+              "hanzi": "七月四号",
+              "pinyin": "qī yuè sì hào"
+            },
+            {
+              "id": "c",
+              "hanzi": "七月十四号",
+              "pinyin": "qī yuè shísì hào"
+            }
+          ],
+          "answer": "c",
+          "explanation": "Le mois vient avant le jour du mois."
+        },
+        {
+          "id": "l7-weekday",
+          "prompt": "Comment dit-on vendredi ?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "星期五",
+              "pinyin": "xīngqīwǔ"
+            },
+            {
+              "id": "b",
+              "hanzi": "五月",
+              "pinyin": "wǔ yuè"
+            },
+            {
+              "id": "c",
+              "hanzi": "五号",
+              "pinyin": "wǔ hào"
+            }
+          ],
+          "answer": "a",
+          "explanation": "星期五 = vendredi ; 五月 = mai ; 五号 = le 5."
+        },
+        {
+          "id": "l7-sunday",
+          "prompt": "Quelle expression signifie aussi dimanche ?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "星期天",
+              "pinyin": "xīngqītiān"
+            },
+            {
+              "id": "b",
+              "hanzi": "星期六",
+              "pinyin": "xīngqīliù"
+            },
+            {
+              "id": "c",
+              "hanzi": "星期一",
+              "pinyin": "xīngqīyī"
+            }
+          ],
+          "answer": "a",
+          "explanation": "星期天 et 星期日 signifient tous les deux dimanche."
+        }
+      ]
+    },
+    {
+      "id": "lecon-8",
+      "number": 8,
+      "published": true,
+      "title": "L’âge, les dates et les anniversaires",
+      "titleZh": "第八课 · 用数字交流",
+      "heroZh": "几",
+      "description": "Utiliser les nombres pour parler de l’âge, de la date, du jour et de l’anniversaire. Répondez, puis posez la question à votre tour.",
+      "items": [
+        {
+          "id": "ji",
+          "kind": "age",
+          "hanzi": "几",
+          "pinyin": "jǐ",
+          "fr": "combien / quel nombre, selon le contexte",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "age-question",
+          "kind": "age",
+          "hanzi": "你多大？",
+          "pinyin": "Nǐ duō dà?",
+          "fr": "Quel âge as-tu ?",
+          "note": "Entre adultes, entraînez-vous surtout avec cette question. L’âge se demande selon la relation et le contexte."
+        },
+        {
+          "id": "age-child",
+          "kind": "age",
+          "hanzi": "你几岁？",
+          "pinyin": "Nǐ jǐ suì?",
+          "fr": "Quel âge as-tu ? · souvent à un enfant",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "age-example",
+          "kind": "age",
+          "hanzi": "我二十四岁。你呢？",
+          "pinyin": "Wǒ èrshísì suì. Nǐ ne?",
+          "fr": "J’ai vingt-quatre ans. Et toi ?",
+          "note": "Exemple fictif. Dites 我 + nombre + 岁, sans ajouter 是."
+        },
+        {
+          "id": "age-18",
+          "kind": "age-model",
+          "hanzi": "我十八岁。",
+          "pinyin": "Wǒ shíbā suì.",
+          "fr": "J’ai 18 ans.",
+          "note": "Âge fictif pour l’exercice. Utilisez vos vraies informations dans une présentation personnelle."
+        },
+        {
+          "id": "age-24",
+          "kind": "age-model",
+          "hanzi": "我二十四岁。",
+          "pinyin": "Wǒ èrshísì suì.",
+          "fr": "J’ai 24 ans.",
+          "note": "Âge fictif pour l’exercice. Utilisez vos vraies informations dans une présentation personnelle."
+        },
+        {
+          "id": "age-27",
+          "kind": "age-model",
+          "hanzi": "我二十七岁。",
+          "pinyin": "Wǒ èrshíqī suì.",
+          "fr": "J’ai 27 ans.",
+          "note": "Âge fictif pour l’exercice. Utilisez vos vraies informations dans une présentation personnelle."
+        },
+        {
+          "id": "age-31",
+          "kind": "age-model",
+          "hanzi": "我三十一岁。",
+          "pinyin": "Wǒ sānshíyī suì.",
+          "fr": "J’ai 31 ans.",
+          "note": "Âge fictif pour l’exercice. Utilisez vos vraies informations dans une présentation personnelle."
+        },
+        {
+          "id": "age-35",
+          "kind": "age-model",
+          "hanzi": "我三十五岁。",
+          "pinyin": "Wǒ sānshíwǔ suì.",
+          "fr": "J’ai 35 ans.",
+          "note": "Âge fictif pour l’exercice. Utilisez vos vraies informations dans une présentation personnelle."
+        },
+        {
+          "id": "age-42",
+          "kind": "age-model",
+          "hanzi": "我四十二岁。",
+          "pinyin": "Wǒ sìshí’èr suì.",
+          "fr": "J’ai 42 ans.",
+          "note": "Âge fictif pour l’exercice. Utilisez vos vraies informations dans une présentation personnelle."
+        },
+        {
+          "id": "today",
+          "kind": "date-word",
+          "hanzi": "今天",
+          "pinyin": "jīntiān",
+          "fr": "aujourd’hui",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "tomorrow",
+          "kind": "date-word",
+          "hanzi": "明天",
+          "pinyin": "míngtiān",
+          "fr": "demain",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "yesterday",
+          "kind": "date-word",
+          "hanzi": "昨天",
+          "pinyin": "zuótiān",
+          "fr": "hier",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "date-question",
+          "kind": "date",
+          "hanzi": "今天几月几号？",
+          "pinyin": "Jīntiān jǐ yuè jǐ hào?",
+          "fr": "Quelle est la date d’aujourd’hui ?",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "date-answer",
+          "kind": "date",
+          "hanzi": "今天十二月二号。",
+          "pinyin": "Jīntiān shí’èr yuè èr hào.",
+          "fr": "Aujourd’hui, nous sommes le 2 décembre.",
+          "note": "Date fixe du calendrier d’exercice. Utilisez la vraie date pour parler d’aujourd’hui."
+        },
+        {
+          "id": "weekday-question",
+          "kind": "date",
+          "hanzi": "今天星期几？",
+          "pinyin": "Jīntiān xīngqī jǐ?",
+          "fr": "Quel jour sommes-nous aujourd’hui ?",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "weekday-answer",
+          "kind": "date",
+          "hanzi": "今天星期三。",
+          "pinyin": "Jīntiān xīngqīsān.",
+          "fr": "Aujourd’hui, nous sommes mercredi.",
+          "note": "Dans le calendrier d’exercice : mercredi 2 décembre 2026."
+        },
+        {
+          "id": "tomorrow-question",
+          "kind": "extension",
+          "hanzi": "明天几月几号？",
+          "pinyin": "Míngtiān jǐ yuè jǐ hào?",
+          "fr": "Quelle sera la date demain ?",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "tomorrow-answer",
+          "kind": "extension",
+          "hanzi": "明天十二月三号。",
+          "pinyin": "Míngtiān shí’èr yuè sān hào.",
+          "fr": "Demain, nous serons le 3 décembre.",
+          "note": "À partir du calendrier d’exercice du 2 décembre 2026."
+        },
+        {
+          "id": "yesterday-question",
+          "kind": "extension",
+          "hanzi": "昨天星期几？",
+          "pinyin": "Zuótiān xīngqī jǐ?",
+          "fr": "Quel jour étions-nous hier ?",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "yesterday-answer",
+          "kind": "extension",
+          "hanzi": "昨天星期二。",
+          "pinyin": "Zuótiān xīngqī’èr.",
+          "fr": "Hier, nous étions mardi.",
+          "note": "À partir du calendrier d’exercice du 2 décembre 2026."
+        },
+        {
+          "id": "today-model-0",
+          "kind": "today-model",
+          "hanzi": "今天三月八号。",
+          "pinyin": "Jīntiān sān yuè bā hào.",
+          "fr": "Aujourd’hui, nous sommes le 8 mars.",
+          "note": "Calendrier fictif pour l’exercice."
+        },
+        {
+          "id": "today-model-1",
+          "kind": "today-model",
+          "hanzi": "今天七月十四号。",
+          "pinyin": "Jīntiān qī yuè shísì hào.",
+          "fr": "Aujourd’hui, nous sommes le 14 juillet.",
+          "note": "Calendrier fictif pour l’exercice."
+        },
+        {
+          "id": "today-model-2",
+          "kind": "today-model",
+          "hanzi": "今天九月二十一号。",
+          "pinyin": "Jīntiān jiǔ yuè èrshíyī hào.",
+          "fr": "Aujourd’hui, nous sommes le 21 septembre.",
+          "note": "Calendrier fictif pour l’exercice."
+        },
+        {
+          "id": "today-model-3",
+          "kind": "today-model",
+          "hanzi": "今天十二月三十一号。",
+          "pinyin": "Jīntiān shí’èr yuè sānshíyī hào.",
+          "fr": "Aujourd’hui, nous sommes le 31 décembre.",
+          "note": "Calendrier fictif pour l’exercice."
+        },
+        {
+          "id": "birthday-word",
+          "kind": "birthday",
+          "hanzi": "生日",
+          "pinyin": "shēngrì",
+          "fr": "anniversaire",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "my",
+          "kind": "birthday",
+          "hanzi": "我的",
+          "pinyin": "wǒ de",
+          "fr": "mon, ma, mes",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "your",
+          "kind": "birthday",
+          "hanzi": "你的",
+          "pinyin": "nǐ de",
+          "fr": "ton, ta, tes",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "birthday-question",
+          "kind": "birthday",
+          "hanzi": "你的生日是几月几号？",
+          "pinyin": "Nǐ de shēngrì shì jǐ yuè jǐ hào?",
+          "fr": "Quelle est la date de ton anniversaire ?",
+          "note": "Dites-le, enregistrez-vous, puis réécoutez votre prise."
+        },
+        {
+          "id": "birthday-answer",
+          "kind": "birthday",
+          "hanzi": "我的生日是五月十二号。你呢？",
+          "pinyin": "Wǒ de shēngrì shì wǔ yuè shí’èr hào. Nǐ ne?",
+          "fr": "Mon anniversaire est le 12 mai. Et toi ?",
+          "note": "Date fictive. Utilisez votre vraie date si vous souhaitez la partager."
+        },
+        {
+          "id": "birthday-wish",
+          "kind": "birthday-extra",
+          "hanzi": "生日快乐！",
+          "pinyin": "Shēngrì kuàilè!",
+          "fr": "Joyeux anniversaire !",
+          "note": "À dire le moment venu, pas à chaque fois que quelqu’un donne sa date d’anniversaire."
+        },
+        {
+          "id": "birthday-0",
+          "kind": "birthday-model",
+          "hanzi": "我的生日是一月六号。",
+          "pinyin": "Wǒ de shēngrì shì yī yuè liù hào.",
+          "fr": "Mon anniversaire est le 6 janvier.",
+          "note": "Date fictive. Changez la date pour parler de vous."
+        },
+        {
+          "id": "birthday-1",
+          "kind": "birthday-model",
+          "hanzi": "我的生日是四月十八号。",
+          "pinyin": "Wǒ de shēngrì shì sì yuè shíbā hào.",
+          "fr": "Mon anniversaire est le 18 avril.",
+          "note": "Date fictive. Changez la date pour parler de vous."
+        },
+        {
+          "id": "birthday-2",
+          "kind": "birthday-model",
+          "hanzi": "我的生日是八月二十三号。",
+          "pinyin": "Wǒ de shēngrì shì bā yuè èrshísān hào.",
+          "fr": "Mon anniversaire est le 23 août.",
+          "note": "Date fictive. Changez la date pour parler de vous."
+        },
+        {
+          "id": "birthday-3",
+          "kind": "birthday-model",
+          "hanzi": "我的生日是十一月三十号。",
+          "pinyin": "Wǒ de shēngrì shì shíyī yuè sānshí hào.",
+          "fr": "Mon anniversaire est le 30 novembre.",
+          "note": "Date fictive. Changez la date pour parler de vous."
+        }
+      ],
+      "sections": [
+        {
+          "id": "age",
+          "title": "L’âge",
+          "heading": "Question, réponse, puis 你呢？",
+          "description": "Lisez le modèle, changez l’âge, puis répondez sans lire. Les cartes utilisent des âges fictifs.",
+          "kinds": [
+            "age"
+          ],
+          "prompts": [
+            {
+              "cue": "J’ai 18 ans. · rôle fictif",
+              "answerId": "age-18"
+            },
+            {
+              "cue": "J’ai 24 ans. · rôle fictif",
+              "answerId": "age-24"
+            },
+            {
+              "cue": "J’ai 27 ans. · rôle fictif",
+              "answerId": "age-27"
+            },
+            {
+              "cue": "J’ai 31 ans. · rôle fictif",
+              "answerId": "age-31"
+            },
+            {
+              "cue": "J’ai 35 ans. · rôle fictif",
+              "answerId": "age-35"
+            },
+            {
+              "cue": "J’ai 42 ans. · rôle fictif",
+              "answerId": "age-42"
+            }
+          ],
+          "dialogue": [
+            [
+              "A",
+              "你多大？",
+              "Nǐ duō dà?",
+              "Quel âge as-tu ?"
+            ],
+            [
+              "B",
+              "我二十四岁。你呢？",
+              "Wǒ èrshísì suì. Nǐ ne?",
+              "J’ai vingt-quatre ans. Et toi ?"
+            ],
+            [
+              "A",
+              "我二十七岁。",
+              "Wǒ èrshíqī suì.",
+              "J’ai vingt-sept ans."
+            ]
+          ],
+          "homework": "Faites trois substitutions avec des âges fictifs. Ensuite, posez 你多大？ et répondez avec les informations de votre rôle."
+        },
+        {
+          "id": "date",
+          "title": "Dates et jours",
+          "heading": "Reconnaître le type de question",
+          "description": "几月几号 demande une date ; 星期几 demande un jour de la semaine.",
+          "kinds": [
+            "date-word",
+            "date",
+            "extension"
+          ],
+          "panels": [
+            {
+              "title": "Calendrier d’exercice · 练习日历",
+              "text": "Mercredi 2 décembre 2026 : 2026年12月2日，星期三. Les exemples « aujourd’hui, demain, hier » partent tous de cette date fixe. Pour votre pratique réelle, utilisez le calendrier du jour."
+            }
+          ],
+          "prompts": [
+            {
+              "cue": "Aujourd’hui, nous sommes le 8 mars. · calendrier fictif",
+              "answerId": "today-model-0"
+            },
+            {
+              "cue": "Aujourd’hui, nous sommes le 14 juillet. · calendrier fictif",
+              "answerId": "today-model-1"
+            },
+            {
+              "cue": "Aujourd’hui, nous sommes le 21 septembre. · calendrier fictif",
+              "answerId": "today-model-2"
+            },
+            {
+              "cue": "Aujourd’hui, nous sommes le 31 décembre. · calendrier fictif",
+              "answerId": "today-model-3"
+            }
+          ],
+          "dialogue": [
+            [
+              "A",
+              "今天几月几号？",
+              "Jīntiān jǐ yuè jǐ hào?",
+              "Quelle est la date d’aujourd’hui ?"
+            ],
+            [
+              "B",
+              "今天十二月二号。",
+              "Jīntiān shí’èr yuè èr hào.",
+              "Nous sommes le 2 décembre."
+            ],
+            [
+              "A",
+              "今天星期几？",
+              "Jīntiān xīngqī jǐ?",
+              "Quel jour sommes-nous ?"
+            ],
+            [
+              "B",
+              "今天星期三。",
+              "Jīntiān xīngqīsān.",
+              "Nous sommes mercredi."
+            ]
+          ],
+          "homework": "Avec le vrai calendrier, dites la date et le jour. Puis essayez la date du lendemain. Comparez les questions avant de répondre."
+        },
+        {
+          "id": "birthday",
+          "title": "L’anniversaire",
+          "heading": "Mon anniversaire est… Et toi ?",
+          "description": "Lisez par groupes : 你的生日 / 是几月几号？ Puis remplacez la date.",
+          "kinds": [
+            "birthday",
+            "birthday-extra"
+          ],
+          "prompts": [
+            {
+              "cue": "Mon anniversaire est le 6 janvier. · rôle fictif",
+              "answerId": "birthday-0"
+            },
+            {
+              "cue": "Mon anniversaire est le 18 avril. · rôle fictif",
+              "answerId": "birthday-1"
+            },
+            {
+              "cue": "Mon anniversaire est le 23 août. · rôle fictif",
+              "answerId": "birthday-2"
+            },
+            {
+              "cue": "Mon anniversaire est le 30 novembre. · rôle fictif",
+              "answerId": "birthday-3"
+            }
+          ],
+          "dialogue": [
+            [
+              "A",
+              "你的生日是几月几号？",
+              "Nǐ de shēngrì shì jǐ yuè jǐ hào?",
+              "Quelle est la date de ton anniversaire ?"
+            ],
+            [
+              "B",
+              "我的生日是五月十二号。你呢？",
+              "Wǒ de shēngrì shì wǔ yuè shí’èr hào. Nǐ ne?",
+              "Mon anniversaire est le 12 mai. Et toi ?"
+            ],
+            [
+              "A",
+              "我的生日是九月八号。",
+              "Wǒ de shēngrì shì jiǔ yuè bā hào.",
+              "Mon anniversaire est le 8 septembre."
+            ]
+          ],
+          "homework": "Enregistrez une question et une réponse avec une date choisie. Le lendemain, refaites l’échange sans lire les phrases complètes."
+        },
+        {
+          "id": "scenes",
+          "title": "Questions mélangées",
+          "heading": "Comprendre avant de répondre",
+          "description": "Choisissez le type de réponse qui convient, puis dites-la à voix haute. Exercice écrit, sans évaluation automatique de l’écoute.",
+          "kinds": []
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "l8-age",
+          "prompt": "On vous demande : 你多大？ Votre rôle a 24 ans.",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "我二十四岁。",
+              "pinyin": "Wǒ èrshísì suì."
+            },
+            {
+              "id": "b",
+              "hanzi": "今天星期三。",
+              "pinyin": "Jīntiān xīngqīsān."
+            },
+            {
+              "id": "c",
+              "hanzi": "我叫 Clément。",
+              "pinyin": "Wǒ jiào Clément."
+            }
+          ],
+          "answer": "a",
+          "explanation": "Une question sur l’âge appelle un nombre suivi de 岁."
+        },
+        {
+          "id": "l8-age-structure",
+          "prompt": "Quelle phrase donne correctement un âge ?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "我是二十四岁。",
+              "pinyin": "Wǒ shì èrshísì suì."
+            },
+            {
+              "id": "b",
+              "hanzi": "我二十四岁。",
+              "pinyin": "Wǒ èrshísì suì."
+            },
+            {
+              "id": "c",
+              "hanzi": "我二十四号。",
+              "pinyin": "Wǒ èrshísì hào."
+            }
+          ],
+          "answer": "b",
+          "explanation": "Dans cette construction, dites 我…岁 sans 是."
+        },
+        {
+          "id": "l8-date",
+          "prompt": "Calendrier fictif : 2 décembre. On demande 今天几月几号？",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "今天星期三。",
+              "pinyin": "Jīntiān xīngqīsān."
+            },
+            {
+              "id": "b",
+              "hanzi": "我二十四岁。",
+              "pinyin": "Wǒ èrshísì suì."
+            },
+            {
+              "id": "c",
+              "hanzi": "今天十二月二号。",
+              "pinyin": "Jīntiān shí’èr yuè èr hào."
+            }
+          ],
+          "answer": "c",
+          "explanation": "几月几号 demande le mois et le jour du mois."
+        },
+        {
+          "id": "l8-weekday",
+          "prompt": "Calendrier fictif : mercredi. On demande 今天星期几？",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "今天星期三。",
+              "pinyin": "Jīntiān xīngqīsān."
+            },
+            {
+              "id": "b",
+              "hanzi": "今天十二月二号。",
+              "pinyin": "Jīntiān shí’èr yuè èr hào."
+            },
+            {
+              "id": "c",
+              "hanzi": "我的生日是五月十二号。",
+              "pinyin": "Wǒ de shēngrì shì wǔ yuè shí’èr hào."
+            }
+          ],
+          "answer": "a",
+          "explanation": "星期几 demande le jour de la semaine."
+        },
+        {
+          "id": "l8-birthday",
+          "prompt": "Votre rôle fête son anniversaire le 12 mai. On demande 你的生日是几月几号？",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "我二十四岁。",
+              "pinyin": "Wǒ èrshísì suì."
+            },
+            {
+              "id": "b",
+              "hanzi": "我的生日是五月十二号。",
+              "pinyin": "Wǒ de shēngrì shì wǔ yuè shí’èr hào."
+            },
+            {
+              "id": "c",
+              "hanzi": "今天星期五。",
+              "pinyin": "Jīntiān xīngqīwǔ."
+            }
+          ],
+          "answer": "b",
+          "explanation": "我的生日是… donne la date de votre anniversaire."
+        },
+        {
+          "id": "l8-back",
+          "prompt": "Après avoir donné votre anniversaire, comment renvoyer la question ?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "你呢？",
+              "pinyin": "Nǐ ne?"
+            },
+            {
+              "id": "b",
+              "hanzi": "谢谢！",
+              "pinyin": "Xièxie!"
+            },
+            {
+              "id": "c",
+              "hanzi": "再见！",
+              "pinyin": "Zàijiàn!"
+            }
+          ],
+          "answer": "a",
+          "explanation": "你呢？ signifie « Et toi ? ». "
+        },
+        {
+          "id": "l8-yesterday",
+          "prompt": "Calendrier d’exercice : aujourd’hui mercredi 2 décembre 2026. 昨天星期几？",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "昨天星期四。",
+              "pinyin": "Zuótiān xīngqīsì."
+            },
+            {
+              "id": "b",
+              "hanzi": "昨天星期二。",
+              "pinyin": "Zuótiān xīngqī’èr."
+            },
+            {
+              "id": "c",
+              "hanzi": "昨天星期五。",
+              "pinyin": "Zuótiān xīngqīwǔ."
+            }
+          ],
+          "answer": "b",
+          "explanation": "La veille du mercredi est le mardi : 星期二."
+        },
+        {
+          "id": "l8-wish",
+          "prompt": "C’est l’anniversaire de votre ami aujourd’hui. Que dites-vous ?",
+          "choices": [
+            {
+              "id": "a",
+              "hanzi": "生日快乐！",
+              "pinyin": "Shēngrì kuàilè!"
+            },
+            {
+              "id": "b",
+              "hanzi": "你几岁？",
+              "pinyin": "Nǐ jǐ suì?"
+            },
+            {
+              "id": "c",
+              "hanzi": "再见！",
+              "pinyin": "Zàijiàn!"
+            }
+          ],
+          "answer": "a",
+          "explanation": "生日快乐！ signifie « Joyeux anniversaire ! »."
+        }
+      ]
     }
   ]
 }
+
