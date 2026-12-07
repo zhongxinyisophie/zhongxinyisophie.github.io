@@ -2290,6 +2290,305 @@
   "lecon-6/nationalite": {
     "url": "audio/lecon-5/francais-20261203.mp3",
     "updatedAt": 1796316616494
+  },
+  "lecon-9/apple": {
+    "url": "audio/lecon-9/apple-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/banana": {
+    "url": "audio/lecon-9/banana-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/orange": {
+    "url": "audio/lecon-9/orange-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/strawberry": {
+    "url": "audio/lecon-9/strawberry-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/watermelon": {
+    "url": "audio/lecon-9/watermelon-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/grapes": {
+    "url": "audio/lecon-9/grapes-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/rice": {
+    "url": "audio/lecon-9/rice-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/noodles": {
+    "url": "audio/lecon-9/noodles-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/tea": {
+    "url": "audio/lecon-9/tea-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/coffee": {
+    "url": "audio/lecon-9/coffee-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/chinese-food": {
+    "url": "audio/lecon-9/chinese-food-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/french-food": {
+    "url": "audio/lecon-9/french-food-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/run": {
+    "url": "audio/lecon-9/run-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/swim": {
+    "url": "audio/lecon-9/swim-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/music": {
+    "url": "audio/lecon-9/music-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/movie": {
+    "url": "audio/lecon-9/movie-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/fig": {
+    "url": "audio/lecon-9/fig-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/lemon": {
+    "url": "audio/lecon-9/lemon-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/pomegranate": {
+    "url": "audio/lecon-9/pomegranate-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/pineapple": {
+    "url": "audio/lecon-9/pineapple-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/lychee": {
+    "url": "audio/lecon-9/lychee-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/like-apple": {
+    "url": "audio/lecon-9/like-apple-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/like-banana": {
+    "url": "audio/lecon-9/like-banana-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/like-orange": {
+    "url": "audio/lecon-9/like-orange-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/like-strawberry": {
+    "url": "audio/lecon-9/like-strawberry-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/like-watermelon": {
+    "url": "audio/lecon-9/like-watermelon-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/like-grapes": {
+    "url": "audio/lecon-9/like-grapes-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/like-rice": {
+    "url": "audio/lecon-9/like-rice-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/like-noodles": {
+    "url": "audio/lecon-9/like-noodles-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/like-tea": {
+    "url": "audio/lecon-9/like-tea-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/like-coffee": {
+    "url": "audio/lecon-9/like-coffee-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/like-chinese-food": {
+    "url": "audio/lecon-9/like-chinese-food-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/like-french-food": {
+    "url": "audio/lecon-9/like-french-food-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/like-run": {
+    "url": "audio/lecon-9/like-run-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/like-swim": {
+    "url": "audio/lecon-9/like-swim-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/like-music": {
+    "url": "audio/lecon-9/like-music-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/like-movie": {
+    "url": "audio/lecon-9/like-movie-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/like-question": {
+    "url": "audio/lecon-9/like-question-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-9/like-answer": {
+    "url": "audio/lecon-9/like-answer-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/drink-water": {
+    "url": "audio/lecon-10/drink-water-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/drink-tea": {
+    "url": "audio/lecon-10/drink-tea-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/drink-coffee": {
+    "url": "audio/lecon-10/drink-coffee-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/eat-apple": {
+    "url": "audio/lecon-10/eat-apple-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/eat-noodles": {
+    "url": "audio/lecon-10/eat-noodles-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/eat-chinese": {
+    "url": "audio/lecon-10/eat-chinese-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/rest": {
+    "url": "audio/lecon-10/rest-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/go-beijing": {
+    "url": "audio/lecon-10/go-beijing-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/go-china": {
+    "url": "audio/lecon-10/go-china-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/learn": {
+    "url": "audio/lecon-10/learn-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/speak": {
+    "url": "audio/lecon-10/speak-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/want-drink-water": {
+    "url": "audio/lecon-10/want-drink-water-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/want-drink-tea": {
+    "url": "audio/lecon-10/want-drink-tea-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/want-drink-coffee": {
+    "url": "audio/lecon-10/want-drink-coffee-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/want-eat-apple": {
+    "url": "audio/lecon-10/want-eat-apple-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/want-eat-noodles": {
+    "url": "audio/lecon-10/want-eat-noodles-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/want-eat-chinese": {
+    "url": "audio/lecon-10/want-eat-chinese-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/want-run": {
+    "url": "audio/lecon-10/want-run-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/want-swim": {
+    "url": "audio/lecon-10/want-swim-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/want-music": {
+    "url": "audio/lecon-10/want-music-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/want-movie": {
+    "url": "audio/lecon-10/want-movie-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/want-rest": {
+    "url": "audio/lecon-10/want-rest-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/want-go-beijing": {
+    "url": "audio/lecon-10/want-go-beijing-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/want-go-china": {
+    "url": "audio/lecon-10/want-go-china-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/want-learn": {
+    "url": "audio/lecon-10/want-learn-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/want-speak": {
+    "url": "audio/lecon-10/want-speak-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/want-eat-banana": {
+    "url": "audio/lecon-10/want-eat-banana-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/want-eat-strawberry": {
+    "url": "audio/lecon-10/want-eat-strawberry-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/want-eat-watermelon": {
+    "url": "audio/lecon-10/want-eat-watermelon-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/want-eat-grapes": {
+    "url": "audio/lecon-10/want-eat-grapes-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/want-question": {
+    "url": "audio/lecon-10/want-question-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/want-answer": {
+    "url": "audio/lecon-10/want-answer-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/run": {
+    "url": "audio/lecon-9/run-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/swim": {
+    "url": "audio/lecon-9/swim-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/music": {
+    "url": "audio/lecon-9/music-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-10/movie": {
+    "url": "audio/lecon-9/movie-20261207.mp3",
+    "updatedAt": 1796642228854
   }
 }
-
