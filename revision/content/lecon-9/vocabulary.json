@@ -144,6 +144,51 @@
       "fr": "regarder des films",
       "image": "images/movie.svg",
       "imageAlt": "regarder des films"
+    },
+    {
+      "id": "fig",
+      "kind": "fruit",
+      "hanzi": "无花果",
+      "pinyin": "wúhuāguǒ",
+      "fr": "les figues",
+      "image": "images/fig.svg",
+      "imageAlt": "les figues"
+    },
+    {
+      "id": "lemon",
+      "kind": "fruit",
+      "hanzi": "柠檬",
+      "pinyin": "níngméng",
+      "fr": "les citrons",
+      "image": "images/lemon.svg",
+      "imageAlt": "les citrons"
+    },
+    {
+      "id": "pomegranate",
+      "kind": "fruit",
+      "hanzi": "石榴",
+      "pinyin": "shíliu",
+      "fr": "les grenades",
+      "image": "images/pomegranate.svg",
+      "imageAlt": "les grenades"
+    },
+    {
+      "id": "pineapple",
+      "kind": "fruit",
+      "hanzi": "菠萝",
+      "pinyin": "bōluó",
+      "fr": "les ananas",
+      "image": "images/pineapple.svg",
+      "imageAlt": "les ananas"
+    },
+    {
+      "id": "lychee",
+      "kind": "fruit",
+      "hanzi": "荔枝",
+      "pinyin": "lìzhī",
+      "fr": "les litchis",
+      "image": "images/lychee.svg",
+      "imageAlt": "les litchis"
     }
   ],
   "sections": [
@@ -158,7 +203,12 @@
         "orange",
         "strawberry",
         "watermelon",
-        "grapes"
+        "grapes",
+        "fig",
+        "lemon",
+        "pomegranate",
+        "pineapple",
+        "lychee"
       ]
     },
     {
