@@ -1,5 +1,5 @@
 {
-  "revision": 9,
+  "revision": 11,
   "lessons": [
     {
       "id": "lecon-1",
@@ -3106,6 +3106,1311 @@
           "explanation": "生日快乐！ signifie « Joyeux anniversaire ! »."
         }
       ]
+    },
+    {
+      "id": "lecon-9",
+      "number": 9,
+      "published": true,
+      "title": "J’aime…",
+      "titleZh": "第九课 · 我喜欢……",
+      "heroZh": "喜欢",
+      "description": "Une structure, plusieurs mots. Regardez, dites, puis vérifiez.",
+      "items": [
+        {
+          "id": "apple",
+          "kind": "fruit",
+          "hanzi": "苹果",
+          "pinyin": "píngguǒ",
+          "fr": "les pommes",
+          "image": "images/apple.svg",
+          "imageAlt": "les pommes"
+        },
+        {
+          "id": "banana",
+          "kind": "fruit",
+          "hanzi": "香蕉",
+          "pinyin": "xiāngjiāo",
+          "fr": "les bananes",
+          "image": "images/banana.svg",
+          "imageAlt": "les bananes"
+        },
+        {
+          "id": "orange",
+          "kind": "fruit",
+          "hanzi": "橙子",
+          "pinyin": "chéngzi",
+          "fr": "les oranges",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Orange-Whole-%26-Split.jpg",
+          "imageAlt": "les oranges"
+        },
+        {
+          "id": "strawberry",
+          "kind": "fruit",
+          "hanzi": "草莓",
+          "pinyin": "cǎoméi",
+          "fr": "les fraises",
+          "image": "images/strawberry.svg",
+          "imageAlt": "les fraises"
+        },
+        {
+          "id": "watermelon",
+          "kind": "fruit",
+          "hanzi": "西瓜",
+          "pinyin": "xīguā",
+          "fr": "la pastèque",
+          "image": "images/watermelon.svg",
+          "imageAlt": "la pastèque"
+        },
+        {
+          "id": "grapes",
+          "kind": "fruit",
+          "hanzi": "葡萄",
+          "pinyin": "pútao",
+          "fr": "le raisin",
+          "image": "images/grapes.svg",
+          "imageAlt": "le raisin"
+        },
+        {
+          "id": "rice",
+          "kind": "food",
+          "hanzi": "米饭",
+          "pinyin": "mǐfàn",
+          "fr": "le riz",
+          "image": "images/rice.svg",
+          "imageAlt": "le riz"
+        },
+        {
+          "id": "noodles",
+          "kind": "food",
+          "hanzi": "面条",
+          "pinyin": "miàntiáo",
+          "fr": "les nouilles",
+          "image": "images/noodles.svg",
+          "imageAlt": "les nouilles"
+        },
+        {
+          "id": "tea",
+          "kind": "food",
+          "hanzi": "茶",
+          "pinyin": "chá",
+          "fr": "le thé",
+          "image": "images/tea.svg",
+          "imageAlt": "le thé"
+        },
+        {
+          "id": "coffee",
+          "kind": "food",
+          "hanzi": "咖啡",
+          "pinyin": "kāfēi",
+          "fr": "le café",
+          "image": "images/coffee.svg",
+          "imageAlt": "le café"
+        },
+        {
+          "id": "chinese-food",
+          "kind": "food",
+          "hanzi": "中国菜",
+          "pinyin": "Zhōngguó cài",
+          "fr": "la cuisine chinoise",
+          "image": "flags/cn.svg",
+          "imageAlt": "la cuisine chinoise"
+        },
+        {
+          "id": "french-food",
+          "kind": "food",
+          "hanzi": "法国菜",
+          "pinyin": "Fǎguó cài",
+          "fr": "la cuisine française",
+          "image": "flags/fr.svg",
+          "imageAlt": "la cuisine française"
+        },
+        {
+          "id": "run",
+          "kind": "activity",
+          "hanzi": "跑步",
+          "pinyin": "pǎobù",
+          "fr": "courir",
+          "image": "images/run.svg",
+          "imageAlt": "courir"
+        },
+        {
+          "id": "swim",
+          "kind": "activity",
+          "hanzi": "游泳",
+          "pinyin": "yóuyǒng",
+          "fr": "nager",
+          "image": "images/swim.svg",
+          "imageAlt": "nager"
+        },
+        {
+          "id": "music",
+          "kind": "activity",
+          "hanzi": "听音乐",
+          "pinyin": "tīng yīnyuè",
+          "fr": "écouter de la musique",
+          "image": "images/music.svg",
+          "imageAlt": "écouter de la musique"
+        },
+        {
+          "id": "movie",
+          "kind": "activity",
+          "hanzi": "看电影",
+          "pinyin": "kàn diànyǐng",
+          "fr": "regarder des films",
+          "image": "images/movie.svg",
+          "imageAlt": "regarder des films"
+        },
+        {
+          "id": "like-apple",
+          "kind": "like-model",
+          "hanzi": "我喜欢苹果。",
+          "pinyin": "Wǒ xǐhuan píngguǒ.",
+          "fr": "J’aime les pommes.",
+          "image": "images/apple.svg",
+          "imageAlt": "J’aime les pommes."
+        },
+        {
+          "id": "like-banana",
+          "kind": "like-model",
+          "hanzi": "我喜欢香蕉。",
+          "pinyin": "Wǒ xǐhuan xiāngjiāo.",
+          "fr": "J’aime les bananes.",
+          "image": "images/banana.svg",
+          "imageAlt": "J’aime les bananes."
+        },
+        {
+          "id": "like-orange",
+          "kind": "like-model",
+          "hanzi": "我喜欢橙子。",
+          "pinyin": "Wǒ xǐhuan chéngzi.",
+          "fr": "J’aime les oranges.",
+          "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Orange-Whole-%26-Split.jpg",
+          "imageAlt": "J’aime les oranges."
+        },
+        {
+          "id": "like-strawberry",
+          "kind": "like-model",
+          "hanzi": "我喜欢草莓。",
+          "pinyin": "Wǒ xǐhuan cǎoméi.",
+          "fr": "J’aime les fraises.",
+          "image": "images/strawberry.svg",
+          "imageAlt": "J’aime les fraises."
+        },
+        {
+          "id": "like-watermelon",
+          "kind": "like-model",
+          "hanzi": "我喜欢西瓜。",
+          "pinyin": "Wǒ xǐhuan xīguā.",
+          "fr": "J’aime la pastèque.",
+          "image": "images/watermelon.svg",
+          "imageAlt": "J’aime la pastèque."
+        },
+        {
+          "id": "like-grapes",
+          "kind": "like-model",
+          "hanzi": "我喜欢葡萄。",
+          "pinyin": "Wǒ xǐhuan pútao.",
+          "fr": "J’aime le raisin.",
+          "image": "images/grapes.svg",
+          "imageAlt": "J’aime le raisin."
+        },
+        {
+          "id": "like-rice",
+          "kind": "like-model",
+          "hanzi": "我喜欢米饭。",
+          "pinyin": "Wǒ xǐhuan mǐfàn.",
+          "fr": "J’aime le riz.",
+          "image": "images/rice.svg",
+          "imageAlt": "J’aime le riz."
+        },
+        {
+          "id": "like-noodles",
+          "kind": "like-model",
+          "hanzi": "我喜欢面条。",
+          "pinyin": "Wǒ xǐhuan miàntiáo.",
+          "fr": "J’aime les nouilles.",
+          "image": "images/noodles.svg",
+          "imageAlt": "J’aime les nouilles."
+        },
+        {
+          "id": "like-tea",
+          "kind": "like-model",
+          "hanzi": "我喜欢茶。",
+          "pinyin": "Wǒ xǐhuan chá.",
+          "fr": "J’aime le thé.",
+          "image": "images/tea.svg",
+          "imageAlt": "J’aime le thé."
+        },
+        {
+          "id": "like-coffee",
+          "kind": "like-model",
+          "hanzi": "我喜欢咖啡。",
+          "pinyin": "Wǒ xǐhuan kāfēi.",
+          "fr": "J’aime le café.",
+          "image": "images/coffee.svg",
+          "imageAlt": "J’aime le café."
+        },
+        {
+          "id": "like-chinese-food",
+          "kind": "like-model",
+          "hanzi": "我喜欢中国菜。",
+          "pinyin": "Wǒ xǐhuan Zhōngguó cài.",
+          "fr": "J’aime la cuisine chinoise.",
+          "image": "flags/cn.svg",
+          "imageAlt": "J’aime la cuisine chinoise."
+        },
+        {
+          "id": "like-french-food",
+          "kind": "like-model",
+          "hanzi": "我喜欢法国菜。",
+          "pinyin": "Wǒ xǐhuan Fǎguó cài.",
+          "fr": "J’aime la cuisine française.",
+          "image": "flags/fr.svg",
+          "imageAlt": "J’aime la cuisine française."
+        },
+        {
+          "id": "like-run",
+          "kind": "like-model",
+          "hanzi": "我喜欢跑步。",
+          "pinyin": "Wǒ xǐhuan pǎobù.",
+          "fr": "J’aime courir.",
+          "image": "images/run.svg",
+          "imageAlt": "J’aime courir."
+        },
+        {
+          "id": "like-swim",
+          "kind": "like-model",
+          "hanzi": "我喜欢游泳。",
+          "pinyin": "Wǒ xǐhuan yóuyǒng.",
+          "fr": "J’aime nager.",
+          "image": "images/swim.svg",
+          "imageAlt": "J’aime nager."
+        },
+        {
+          "id": "like-music",
+          "kind": "like-model",
+          "hanzi": "我喜欢听音乐。",
+          "pinyin": "Wǒ xǐhuan tīng yīnyuè.",
+          "fr": "J’aime écouter de la musique.",
+          "image": "images/music.svg",
+          "imageAlt": "J’aime écouter de la musique."
+        },
+        {
+          "id": "like-movie",
+          "kind": "like-model",
+          "hanzi": "我喜欢看电影。",
+          "pinyin": "Wǒ xǐhuan kàn diànyǐng.",
+          "fr": "J’aime regarder des films.",
+          "image": "images/movie.svg",
+          "imageAlt": "J’aime regarder des films."
+        },
+        {
+          "id": "like-question",
+          "kind": "question",
+          "hanzi": "你喜欢什么？",
+          "pinyin": "Nǐ xǐhuan shénme?",
+          "fr": "Qu’est-ce que tu aimes ?"
+        },
+        {
+          "id": "like-answer",
+          "kind": "question",
+          "hanzi": "我喜欢跑步。你呢？",
+          "pinyin": "Wǒ xǐhuan pǎobù. Nǐ ne?",
+          "fr": "J’aime courir. Et toi ?",
+          "image": "images/run.svg",
+          "imageAlt": "J’aime courir. Et toi ?"
+        }
+      ],
+      "sections": [
+        {
+          "id": "fruits",
+          "title": "Les fruits",
+          "heading": "我喜欢……",
+          "description": "Wǒ xǐhuan… · J’aime…",
+          "kinds": [
+            "fruit"
+          ],
+          "panels": [
+            {
+              "title": "我喜欢苹果。",
+              "text": "Wǒ xǐhuan píngguǒ. — J’aime les pommes. Dans xǐhuan, huan est léger."
+            }
+          ],
+          "prompts": [
+            {
+              "cue": "les pommes",
+              "image": "images/apple.svg",
+              "answerId": "like-apple"
+            },
+            {
+              "cue": "les bananes",
+              "image": "images/banana.svg",
+              "answerId": "like-banana"
+            },
+            {
+              "cue": "les oranges",
+              "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Orange-Whole-%26-Split.jpg",
+              "answerId": "like-orange"
+            },
+            {
+              "cue": "les fraises",
+              "image": "images/strawberry.svg",
+              "answerId": "like-strawberry"
+            },
+            {
+              "cue": "la pastèque",
+              "image": "images/watermelon.svg",
+              "answerId": "like-watermelon"
+            },
+            {
+              "cue": "le raisin",
+              "image": "images/grapes.svg",
+              "answerId": "like-grapes"
+            }
+          ],
+          "homework": "Choisissez six images. Dites une phrase entière par image, puis mélangez l’ordre."
+        },
+        {
+          "id": "table",
+          "title": "À table",
+          "heading": "La même structure",
+          "description": "Gardez 我喜欢 ; changez l’aliment ou la boisson.",
+          "kinds": [
+            "food"
+          ],
+          "prompts": [
+            {
+              "cue": "le riz",
+              "image": "images/rice.svg",
+              "answerId": "like-rice"
+            },
+            {
+              "cue": "le thé",
+              "image": "images/tea.svg",
+              "answerId": "like-tea"
+            },
+            {
+              "cue": "la cuisine chinoise",
+              "image": "flags/cn.svg",
+              "answerId": "like-chinese-food"
+            },
+            {
+              "cue": "le café",
+              "image": "images/coffee.svg",
+              "answerId": "like-coffee"
+            },
+            {
+              "cue": "les nouilles",
+              "image": "images/noodles.svg",
+              "answerId": "like-noodles"
+            },
+            {
+              "cue": "la cuisine française",
+              "image": "flags/fr.svg",
+              "answerId": "like-french-food"
+            }
+          ],
+          "homework": "Faites six phrases à partir des images, puis à partir du français, sans lire les modèles."
+        },
+        {
+          "id": "activities",
+          "title": "Les activités",
+          "heading": "J’aime faire…",
+          "description": "Remplacez tout le groupe : 跑步, 游泳, 听音乐, 看电影.",
+          "kinds": [
+            "activity",
+            "question"
+          ],
+          "prompts": [
+            {
+              "cue": "courir",
+              "image": "images/run.svg",
+              "answerId": "like-run"
+            },
+            {
+              "cue": "nager",
+              "image": "images/swim.svg",
+              "answerId": "like-swim"
+            },
+            {
+              "cue": "écouter de la musique",
+              "image": "images/music.svg",
+              "answerId": "like-music"
+            },
+            {
+              "cue": "regarder des films",
+              "image": "images/movie.svg",
+              "answerId": "like-movie"
+            },
+            {
+              "cue": "les pommes",
+              "image": "images/apple.svg",
+              "answerId": "like-apple"
+            },
+            {
+              "cue": "le café",
+              "image": "images/coffee.svg",
+              "answerId": "like-coffee"
+            },
+            {
+              "cue": "la pastèque",
+              "image": "images/watermelon.svg",
+              "answerId": "like-watermelon"
+            },
+            {
+              "cue": "la cuisine chinoise",
+              "image": "flags/cn.svg",
+              "answerId": "like-chinese-food"
+            }
+          ],
+          "dialogue": [
+            [
+              "A",
+              "你喜欢什么？",
+              "Nǐ xǐhuan shénme?",
+              "Qu’est-ce que tu aimes ?"
+            ],
+            [
+              "B",
+              "我喜欢跑步。你呢？",
+              "Wǒ xǐhuan pǎobù. Nǐ ne?",
+              "J’aime courir. Et toi ?"
+            ],
+            [
+              "A",
+              "我喜欢听音乐。",
+              "Wǒ xǐhuan tīng yīnyuè.",
+              "J’aime écouter de la musique."
+            ]
+          ],
+          "homework": "Sans lire, dites trois phrases sur vos goûts : un aliment, une boisson et une activité. Enregistrez-vous, puis posez 你喜欢什么？"
+        },
+        {
+          "id": "scenes",
+          "title": "Je vérifie",
+          "heading": "Choisir, puis parler",
+          "description": "Dites une phrase avant de choisir.",
+          "kinds": []
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "l9-apple",
+          "prompt": "Vous aimez les pommes.",
+          "choices": [
+            {
+              "id": "like-apple",
+              "hanzi": "我喜欢苹果。",
+              "pinyin": "Wǒ xǐhuan píngguǒ."
+            },
+            {
+              "id": "like-banana",
+              "hanzi": "我喜欢香蕉。",
+              "pinyin": "Wǒ xǐhuan xiāngjiāo."
+            },
+            {
+              "id": "like-strawberry",
+              "hanzi": "我喜欢草莓。",
+              "pinyin": "Wǒ xǐhuan cǎoméi."
+            }
+          ],
+          "answer": "like-apple",
+          "explanation": "我喜欢苹果。 — J’aime les pommes."
+        },
+        {
+          "id": "l9-coffee",
+          "prompt": "Vous aimez le café.",
+          "choices": [
+            {
+              "id": "like-tea",
+              "hanzi": "我喜欢茶。",
+              "pinyin": "Wǒ xǐhuan chá."
+            },
+            {
+              "id": "like-coffee",
+              "hanzi": "我喜欢咖啡。",
+              "pinyin": "Wǒ xǐhuan kāfēi."
+            },
+            {
+              "id": "like-rice",
+              "hanzi": "我喜欢米饭。",
+              "pinyin": "Wǒ xǐhuan mǐfàn."
+            }
+          ],
+          "answer": "like-coffee",
+          "explanation": "我喜欢咖啡。 — J’aime le café."
+        },
+        {
+          "id": "l9-run",
+          "prompt": "Vous aimez courir.",
+          "choices": [
+            {
+              "id": "like-run",
+              "hanzi": "我喜欢跑步。",
+              "pinyin": "Wǒ xǐhuan pǎobù."
+            },
+            {
+              "id": "like-swim",
+              "hanzi": "我喜欢游泳。",
+              "pinyin": "Wǒ xǐhuan yóuyǒng."
+            },
+            {
+              "id": "like-movie",
+              "hanzi": "我喜欢看电影。",
+              "pinyin": "Wǒ xǐhuan kàn diànyǐng."
+            }
+          ],
+          "answer": "like-run",
+          "explanation": "我喜欢跑步。 — J’aime courir."
+        },
+        {
+          "id": "l9-music",
+          "prompt": "Vous aimez écouter de la musique.",
+          "choices": [
+            {
+              "id": "like-movie",
+              "hanzi": "我喜欢看电影。",
+              "pinyin": "Wǒ xǐhuan kàn diànyǐng."
+            },
+            {
+              "id": "like-music",
+              "hanzi": "我喜欢听音乐。",
+              "pinyin": "Wǒ xǐhuan tīng yīnyuè."
+            },
+            {
+              "id": "like-swim",
+              "hanzi": "我喜欢游泳。",
+              "pinyin": "Wǒ xǐhuan yóuyǒng."
+            }
+          ],
+          "answer": "like-music",
+          "explanation": "我喜欢听音乐。 — J’aime écouter de la musique."
+        },
+        {
+          "id": "l9-question",
+          "prompt": "Vous voulez connaître les goûts de votre interlocuteur.",
+          "choices": [
+            {
+              "id": "q",
+              "hanzi": "你喜欢什么？",
+              "pinyin": "Nǐ xǐhuan shénme?"
+            },
+            {
+              "id": "name",
+              "hanzi": "你叫什么名字？",
+              "pinyin": "Nǐ jiào shénme míngzi?"
+            },
+            {
+              "id": "origin",
+              "hanzi": "你来自哪里？",
+              "pinyin": "Nǐ láizì nǎlǐ?"
+            }
+          ],
+          "answer": "q",
+          "explanation": "你喜欢什么？ — Qu’est-ce que tu aimes ?"
+        },
+        {
+          "id": "l9-freetalk",
+          "prompt": "On demande 你喜欢什么？ Vous aimez la cuisine chinoise.",
+          "choices": [
+            {
+              "id": "like-french-food",
+              "hanzi": "我喜欢法国菜。",
+              "pinyin": "Wǒ xǐhuan Fǎguó cài."
+            },
+            {
+              "id": "like-chinese-food",
+              "hanzi": "我喜欢中国菜。",
+              "pinyin": "Wǒ xǐhuan Zhōngguó cài."
+            },
+            {
+              "id": "like-noodles",
+              "hanzi": "我喜欢面条。",
+              "pinyin": "Wǒ xǐhuan miàntiáo."
+            }
+          ],
+          "answer": "like-chinese-food",
+          "explanation": "我喜欢中国菜。 — J’aime la cuisine chinoise."
+        }
+      ]
+    },
+    {
+      "id": "lecon-10",
+      "number": 10,
+      "published": true,
+      "title": "J’ai envie de…",
+      "titleZh": "第十课 · 我想……",
+      "heroZh": "我想",
+      "description": "Gardez 我想 ; changez l’action. Boire, manger, bouger et parler de vos envies.",
+      "items": [
+        {
+          "id": "drink-water",
+          "kind": "drink",
+          "hanzi": "喝水",
+          "pinyin": "hē shuǐ",
+          "fr": "boire de l’eau",
+          "image": "images/water.svg",
+          "imageAlt": "boire de l’eau"
+        },
+        {
+          "id": "drink-tea",
+          "kind": "drink",
+          "hanzi": "喝茶",
+          "pinyin": "hē chá",
+          "fr": "boire du thé",
+          "image": "images/tea.svg",
+          "imageAlt": "boire du thé"
+        },
+        {
+          "id": "drink-coffee",
+          "kind": "drink",
+          "hanzi": "喝咖啡",
+          "pinyin": "hē kāfēi",
+          "fr": "boire du café",
+          "image": "images/coffee.svg",
+          "imageAlt": "boire du café"
+        },
+        {
+          "id": "eat-apple",
+          "kind": "eat",
+          "hanzi": "吃苹果",
+          "pinyin": "chī píngguǒ",
+          "fr": "manger une pomme",
+          "image": "images/apple.svg",
+          "imageAlt": "manger une pomme"
+        },
+        {
+          "id": "eat-noodles",
+          "kind": "eat",
+          "hanzi": "吃面条",
+          "pinyin": "chī miàntiáo",
+          "fr": "manger des nouilles",
+          "image": "images/noodles.svg",
+          "imageAlt": "manger des nouilles"
+        },
+        {
+          "id": "eat-chinese",
+          "kind": "eat",
+          "hanzi": "吃中国菜",
+          "pinyin": "chī Zhōngguó cài",
+          "fr": "manger chinois",
+          "image": "flags/cn.svg",
+          "imageAlt": "manger chinois"
+        },
+        {
+          "id": "run",
+          "kind": "action",
+          "hanzi": "跑步",
+          "pinyin": "pǎobù",
+          "fr": "courir",
+          "image": "images/run.svg",
+          "imageAlt": "courir"
+        },
+        {
+          "id": "swim",
+          "kind": "action",
+          "hanzi": "游泳",
+          "pinyin": "yóuyǒng",
+          "fr": "nager",
+          "image": "images/swim.svg",
+          "imageAlt": "nager"
+        },
+        {
+          "id": "music",
+          "kind": "action",
+          "hanzi": "听音乐",
+          "pinyin": "tīng yīnyuè",
+          "fr": "écouter de la musique",
+          "image": "images/music.svg",
+          "imageAlt": "écouter de la musique"
+        },
+        {
+          "id": "movie",
+          "kind": "action",
+          "hanzi": "看电影",
+          "pinyin": "kàn diànyǐng",
+          "fr": "regarder un film",
+          "image": "images/movie.svg",
+          "imageAlt": "regarder un film"
+        },
+        {
+          "id": "rest",
+          "kind": "action",
+          "hanzi": "休息",
+          "pinyin": "xiūxi",
+          "fr": "se reposer",
+          "image": "images/rest.svg",
+          "imageAlt": "se reposer"
+        },
+        {
+          "id": "go-beijing",
+          "kind": "wish",
+          "hanzi": "去北京",
+          "pinyin": "qù Běijīng",
+          "fr": "aller à Pékin",
+          "image": "flags/cn.svg",
+          "imageAlt": "aller à Pékin"
+        },
+        {
+          "id": "go-china",
+          "kind": "wish",
+          "hanzi": "去中国",
+          "pinyin": "qù Zhōngguó",
+          "fr": "aller en Chine",
+          "image": "flags/cn.svg",
+          "imageAlt": "aller en Chine"
+        },
+        {
+          "id": "learn",
+          "kind": "wish",
+          "hanzi": "学中文",
+          "pinyin": "xué Zhōngwén",
+          "fr": "apprendre le chinois",
+          "image": "images/learn.svg",
+          "imageAlt": "apprendre le chinois"
+        },
+        {
+          "id": "speak",
+          "kind": "wish",
+          "hanzi": "说中文",
+          "pinyin": "shuō Zhōngwén",
+          "fr": "parler chinois",
+          "image": "images/speak.svg",
+          "imageAlt": "parler chinois"
+        },
+        {
+          "id": "want-drink-water",
+          "kind": "want-model",
+          "hanzi": "我想喝水。",
+          "pinyin": "Wǒ xiǎng hē shuǐ.",
+          "fr": "J’ai envie de boire de l’eau.",
+          "image": "images/water.svg",
+          "imageAlt": "J’ai envie de boire de l’eau."
+        },
+        {
+          "id": "want-drink-tea",
+          "kind": "want-model",
+          "hanzi": "我想喝茶。",
+          "pinyin": "Wǒ xiǎng hē chá.",
+          "fr": "J’ai envie de boire du thé.",
+          "image": "images/tea.svg",
+          "imageAlt": "J’ai envie de boire du thé."
+        },
+        {
+          "id": "want-drink-coffee",
+          "kind": "want-model",
+          "hanzi": "我想喝咖啡。",
+          "pinyin": "Wǒ xiǎng hē kāfēi.",
+          "fr": "J’ai envie de boire du café.",
+          "image": "images/coffee.svg",
+          "imageAlt": "J’ai envie de boire du café."
+        },
+        {
+          "id": "want-eat-apple",
+          "kind": "want-model",
+          "hanzi": "我想吃苹果。",
+          "pinyin": "Wǒ xiǎng chī píngguǒ.",
+          "fr": "J’ai envie de manger une pomme.",
+          "image": "images/apple.svg",
+          "imageAlt": "J’ai envie de manger une pomme."
+        },
+        {
+          "id": "want-eat-noodles",
+          "kind": "want-model",
+          "hanzi": "我想吃面条。",
+          "pinyin": "Wǒ xiǎng chī miàntiáo.",
+          "fr": "J’ai envie de manger des nouilles.",
+          "image": "images/noodles.svg",
+          "imageAlt": "J’ai envie de manger des nouilles."
+        },
+        {
+          "id": "want-eat-chinese",
+          "kind": "want-model",
+          "hanzi": "我想吃中国菜。",
+          "pinyin": "Wǒ xiǎng chī Zhōngguó cài.",
+          "fr": "J’ai envie de manger chinois.",
+          "image": "flags/cn.svg",
+          "imageAlt": "J’ai envie de manger chinois."
+        },
+        {
+          "id": "want-run",
+          "kind": "want-model",
+          "hanzi": "我想跑步。",
+          "pinyin": "Wǒ xiǎng pǎobù.",
+          "fr": "J’ai envie de courir.",
+          "image": "images/run.svg",
+          "imageAlt": "J’ai envie de courir."
+        },
+        {
+          "id": "want-swim",
+          "kind": "want-model",
+          "hanzi": "我想游泳。",
+          "pinyin": "Wǒ xiǎng yóuyǒng.",
+          "fr": "J’ai envie de nager.",
+          "image": "images/swim.svg",
+          "imageAlt": "J’ai envie de nager."
+        },
+        {
+          "id": "want-music",
+          "kind": "want-model",
+          "hanzi": "我想听音乐。",
+          "pinyin": "Wǒ xiǎng tīng yīnyuè.",
+          "fr": "J’ai envie d’écouter de la musique.",
+          "image": "images/music.svg",
+          "imageAlt": "J’ai envie d’écouter de la musique."
+        },
+        {
+          "id": "want-movie",
+          "kind": "want-model",
+          "hanzi": "我想看电影。",
+          "pinyin": "Wǒ xiǎng kàn diànyǐng.",
+          "fr": "J’ai envie de regarder un film.",
+          "image": "images/movie.svg",
+          "imageAlt": "J’ai envie de regarder un film."
+        },
+        {
+          "id": "want-rest",
+          "kind": "want-model",
+          "hanzi": "我想休息。",
+          "pinyin": "Wǒ xiǎng xiūxi.",
+          "fr": "J’ai envie de me reposer.",
+          "image": "images/rest.svg",
+          "imageAlt": "J’ai envie de me reposer."
+        },
+        {
+          "id": "want-go-beijing",
+          "kind": "want-model",
+          "hanzi": "我想去北京。",
+          "pinyin": "Wǒ xiǎng qù Běijīng.",
+          "fr": "J’ai envie d’aller à Pékin.",
+          "image": "flags/cn.svg",
+          "imageAlt": "J’ai envie d’aller à Pékin."
+        },
+        {
+          "id": "want-go-china",
+          "kind": "want-model",
+          "hanzi": "我想去中国。",
+          "pinyin": "Wǒ xiǎng qù Zhōngguó.",
+          "fr": "J’ai envie d’aller en Chine.",
+          "image": "flags/cn.svg",
+          "imageAlt": "J’ai envie d’aller en Chine."
+        },
+        {
+          "id": "want-learn",
+          "kind": "want-model",
+          "hanzi": "我想学中文。",
+          "pinyin": "Wǒ xiǎng xué Zhōngwén.",
+          "fr": "J’ai envie d’apprendre le chinois.",
+          "image": "images/learn.svg",
+          "imageAlt": "J’ai envie d’apprendre le chinois."
+        },
+        {
+          "id": "want-speak",
+          "kind": "want-model",
+          "hanzi": "我想说中文。",
+          "pinyin": "Wǒ xiǎng shuō Zhōngwén.",
+          "fr": "J’ai envie de parler chinois.",
+          "image": "images/speak.svg",
+          "imageAlt": "J’ai envie de parler chinois."
+        },
+        {
+          "id": "want-eat-banana",
+          "kind": "extra-model",
+          "hanzi": "我想吃香蕉。",
+          "pinyin": "Wǒ xiǎng chī xiāngjiāo.",
+          "fr": "J’ai envie de manger une banane.",
+          "image": "images/banana.svg",
+          "imageAlt": "J’ai envie de manger une banane."
+        },
+        {
+          "id": "want-eat-strawberry",
+          "kind": "extra-model",
+          "hanzi": "我想吃草莓。",
+          "pinyin": "Wǒ xiǎng chī cǎoméi.",
+          "fr": "J’ai envie de manger des fraises.",
+          "image": "images/strawberry.svg",
+          "imageAlt": "J’ai envie de manger des fraises."
+        },
+        {
+          "id": "want-eat-watermelon",
+          "kind": "extra-model",
+          "hanzi": "我想吃西瓜。",
+          "pinyin": "Wǒ xiǎng chī xīguā.",
+          "fr": "J’ai envie de manger de la pastèque.",
+          "image": "images/watermelon.svg",
+          "imageAlt": "J’ai envie de manger de la pastèque."
+        },
+        {
+          "id": "want-eat-grapes",
+          "kind": "extra-model",
+          "hanzi": "我想吃葡萄。",
+          "pinyin": "Wǒ xiǎng chī pútao.",
+          "fr": "J’ai envie de manger du raisin.",
+          "image": "images/grapes.svg",
+          "imageAlt": "J’ai envie de manger du raisin."
+        },
+        {
+          "id": "want-question",
+          "kind": "question",
+          "hanzi": "你想做什么？",
+          "pinyin": "Nǐ xiǎng zuò shénme?",
+          "fr": "Qu’est-ce que tu as envie de faire ?"
+        },
+        {
+          "id": "want-answer",
+          "kind": "question",
+          "hanzi": "我想听音乐。你呢？",
+          "pinyin": "Wǒ xiǎng tīng yīnyuè. Nǐ ne?",
+          "fr": "J’ai envie d’écouter de la musique. Et toi ?",
+          "image": "images/music.svg",
+          "imageAlt": "J’ai envie d’écouter de la musique. Et toi ?"
+        }
+      ],
+      "sections": [
+        {
+          "id": "food",
+          "title": "Boire et manger",
+          "heading": "我想＋动作",
+          "description": "Wǒ xiǎng + action · J’ai envie de…",
+          "kinds": [
+            "drink",
+            "eat"
+          ],
+          "panels": [
+            {
+              "title": "我想喝水。",
+              "text": "Wǒ xiǎng hē shuǐ. — J’ai envie de boire de l’eau. Gardez 我想喝 ou 我想吃 et changez le dernier mot."
+            }
+          ],
+          "prompts": [
+            {
+              "cue": "boire de l’eau",
+              "image": "images/water.svg",
+              "answerId": "want-drink-water"
+            },
+            {
+              "cue": "boire du thé",
+              "image": "images/tea.svg",
+              "answerId": "want-drink-tea"
+            },
+            {
+              "cue": "boire du café",
+              "image": "images/coffee.svg",
+              "answerId": "want-drink-coffee"
+            },
+            {
+              "cue": "manger une pomme",
+              "image": "images/apple.svg",
+              "answerId": "want-eat-apple"
+            },
+            {
+              "cue": "manger des nouilles",
+              "image": "images/noodles.svg",
+              "answerId": "want-eat-noodles"
+            },
+            {
+              "cue": "manger chinois",
+              "image": "flags/cn.svg",
+              "answerId": "want-eat-chinese"
+            },
+            {
+              "cue": "manger une banane",
+              "image": "images/banana.svg",
+              "answerId": "want-eat-banana"
+            },
+            {
+              "cue": "manger des fraises",
+              "image": "images/strawberry.svg",
+              "answerId": "want-eat-strawberry"
+            },
+            {
+              "cue": "manger de la pastèque",
+              "image": "images/watermelon.svg",
+              "answerId": "want-eat-watermelon"
+            },
+            {
+              "cue": "manger du raisin",
+              "image": "images/grapes.svg",
+              "answerId": "want-eat-grapes"
+            }
+          ],
+          "homework": "Mélangez les aliments et les boissons. Choisissez 吃 ou 喝, puis dites la phrase entière."
+        },
+        {
+          "id": "actions",
+          "title": "Les activités",
+          "heading": "Du goût à l’envie",
+          "description": "Réutilisez les activités de la leçon 9.",
+          "kinds": [
+            "action"
+          ],
+          "panels": [
+            {
+              "title": "我喜欢游泳。 / 我想游泳。",
+              "text": "Wǒ xǐhuan yóuyǒng. — J’aime nager. Wǒ xiǎng yóuyǒng. — J’ai envie de nager."
+            }
+          ],
+          "prompts": [
+            {
+              "cue": "courir",
+              "image": "images/run.svg",
+              "answerId": "want-run"
+            },
+            {
+              "cue": "se reposer",
+              "image": "images/rest.svg",
+              "answerId": "want-rest"
+            },
+            {
+              "cue": "nager",
+              "image": "images/swim.svg",
+              "answerId": "want-swim"
+            },
+            {
+              "cue": "écouter de la musique",
+              "image": "images/music.svg",
+              "answerId": "want-music"
+            },
+            {
+              "cue": "regarder un film",
+              "image": "images/movie.svg",
+              "answerId": "want-movie"
+            }
+          ],
+          "homework": "Avec les mêmes images, dites d’abord 我喜欢…, puis 我想… . Gardez le sens de chaque structure."
+        },
+        {
+          "id": "wishes",
+          "title": "Mes envies",
+          "heading": "Je veux faire quoi ?",
+          "description": "Pour les lieux et le chinois, gardez aussi le repère en français.",
+          "kinds": [
+            "wish",
+            "question"
+          ],
+          "prompts": [
+            {
+              "cue": "aller à Pékin",
+              "image": "flags/cn.svg",
+              "answerId": "want-go-beijing"
+            },
+            {
+              "cue": "aller en Chine",
+              "image": "flags/cn.svg",
+              "answerId": "want-go-china"
+            },
+            {
+              "cue": "apprendre le chinois",
+              "image": "images/learn.svg",
+              "answerId": "want-learn"
+            },
+            {
+              "cue": "parler chinois",
+              "image": "images/speak.svg",
+              "answerId": "want-speak"
+            },
+            {
+              "cue": "boire de l’eau",
+              "image": "images/water.svg",
+              "answerId": "want-drink-water"
+            },
+            {
+              "cue": "courir",
+              "image": "images/run.svg",
+              "answerId": "want-run"
+            },
+            {
+              "cue": "manger des nouilles",
+              "image": "images/noodles.svg",
+              "answerId": "want-eat-noodles"
+            },
+            {
+              "cue": "se reposer",
+              "image": "images/rest.svg",
+              "answerId": "want-rest"
+            },
+            {
+              "cue": "écouter de la musique",
+              "image": "images/music.svg",
+              "answerId": "want-music"
+            },
+            {
+              "cue": "regarder un film",
+              "image": "images/movie.svg",
+              "answerId": "want-movie"
+            }
+          ],
+          "dialogue": [
+            [
+              "A",
+              "你想做什么？",
+              "Nǐ xiǎng zuò shénme?",
+              "Qu’est-ce que tu as envie de faire ?"
+            ],
+            [
+              "B",
+              "我想听音乐。你呢？",
+              "Wǒ xiǎng tīng yīnyuè. Nǐ ne?",
+              "J’ai envie d’écouter de la musique. Et toi ?"
+            ],
+            [
+              "A",
+              "我想休息。",
+              "Wǒ xiǎng xiūxi.",
+              "J’ai envie de me reposer."
+            ]
+          ],
+          "homework": "Enregistrez deux phrases personnelles, puis posez 你想做什么？ Le lendemain, changez les indices et recommencez."
+        },
+        {
+          "id": "scenes",
+          "title": "Je vérifie",
+          "heading": "Choisir, puis parler",
+          "description": "Dites une phrase avant de choisir.",
+          "kinds": []
+        }
+      ],
+      "scenarios": [
+        {
+          "id": "l10-water",
+          "prompt": "Vous avez envie de boire de l’eau.",
+          "choices": [
+            {
+              "id": "want-drink-water",
+              "hanzi": "我想喝水。",
+              "pinyin": "Wǒ xiǎng hē shuǐ."
+            },
+            {
+              "id": "want-eat-apple",
+              "hanzi": "我想吃苹果。",
+              "pinyin": "Wǒ xiǎng chī píngguǒ."
+            },
+            {
+              "id": "want-drink-coffee",
+              "hanzi": "我想喝咖啡。",
+              "pinyin": "Wǒ xiǎng hē kāfēi."
+            }
+          ],
+          "answer": "want-drink-water",
+          "explanation": "我想喝水。 — J’ai envie de boire de l’eau."
+        },
+        {
+          "id": "l10-noodles",
+          "prompt": "Vous avez envie de manger des nouilles.",
+          "choices": [
+            {
+              "id": "want-drink-tea",
+              "hanzi": "我想喝茶。",
+              "pinyin": "Wǒ xiǎng hē chá."
+            },
+            {
+              "id": "want-eat-noodles",
+              "hanzi": "我想吃面条。",
+              "pinyin": "Wǒ xiǎng chī miàntiáo."
+            },
+            {
+              "id": "want-run",
+              "hanzi": "我想跑步。",
+              "pinyin": "Wǒ xiǎng pǎobù."
+            }
+          ],
+          "answer": "want-eat-noodles",
+          "explanation": "我想吃面条。 — J’ai envie de manger des nouilles."
+        },
+        {
+          "id": "l10-rest",
+          "prompt": "Vous avez envie de vous reposer.",
+          "choices": [
+            {
+              "id": "want-rest",
+              "hanzi": "我想休息。",
+              "pinyin": "Wǒ xiǎng xiūxi."
+            },
+            {
+              "id": "want-run",
+              "hanzi": "我想跑步。",
+              "pinyin": "Wǒ xiǎng pǎobù."
+            },
+            {
+              "id": "want-movie",
+              "hanzi": "我想看电影。",
+              "pinyin": "Wǒ xiǎng kàn diànyǐng."
+            }
+          ],
+          "answer": "want-rest",
+          "explanation": "我想休息。 — J’ai envie de me reposer."
+        },
+        {
+          "id": "l10-beijing",
+          "prompt": "Vous avez envie d’aller à Pékin.",
+          "choices": [
+            {
+              "id": "want-go-china",
+              "hanzi": "我想去中国。",
+              "pinyin": "Wǒ xiǎng qù Zhōngguó."
+            },
+            {
+              "id": "want-go-beijing",
+              "hanzi": "我想去北京。",
+              "pinyin": "Wǒ xiǎng qù Běijīng."
+            },
+            {
+              "id": "want-learn",
+              "hanzi": "我想学中文。",
+              "pinyin": "Wǒ xiǎng xué Zhōngwén."
+            }
+          ],
+          "answer": "want-go-beijing",
+          "explanation": "我想去北京。 — J’ai envie d’aller à Pékin."
+        },
+        {
+          "id": "l10-chinese",
+          "prompt": "Vous avez envie de parler chinois.",
+          "choices": [
+            {
+              "id": "want-learn",
+              "hanzi": "我想学中文。",
+              "pinyin": "Wǒ xiǎng xué Zhōngwén."
+            },
+            {
+              "id": "want-speak",
+              "hanzi": "我想说中文。",
+              "pinyin": "Wǒ xiǎng shuō Zhōngwén."
+            },
+            {
+              "id": "want-go-beijing",
+              "hanzi": "我想去北京。",
+              "pinyin": "Wǒ xiǎng qù Běijīng."
+            }
+          ],
+          "answer": "want-speak",
+          "explanation": "我想说中文。 — J’ai envie de parler chinois."
+        },
+        {
+          "id": "l10-meaning",
+          "prompt": "Quelle phrase exprime une envie de nager ?",
+          "choices": [
+            {
+              "id": "like",
+              "hanzi": "我喜欢游泳。",
+              "pinyin": "Wǒ xǐhuan yóuyǒng."
+            },
+            {
+              "id": "want",
+              "hanzi": "我想游泳。",
+              "pinyin": "Wǒ xiǎng yóuyǒng."
+            },
+            {
+              "id": "run",
+              "hanzi": "我想跑步。",
+              "pinyin": "Wǒ xiǎng pǎobù."
+            }
+          ],
+          "answer": "want",
+          "explanation": "喜欢 exprime un goût ; 想 + action exprime ce qu’on a envie de faire."
+        }
+      ]
     }
   ]
 }
+
