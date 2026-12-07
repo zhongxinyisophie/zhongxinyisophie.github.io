@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "items": [],
+  "sections": [
+    {
+      "id": "scenes",
+      "title": "Je vérifie",
+      "heading": "Vérifier les repères",
+      "description": "Ces questions portent sur les repères de prononciation. Ce ne sont pas des exercices de reconnaissance audio.",
+      "itemIds": []
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "l2-q1",
+      "prompt": "Quelle série demande un souffle plus net ?",
+      "choices": [
+        {
+          "id": "a",
+          "hanzi": "",
+          "pinyin": "b · d · g"
+        },
+        {
+          "id": "b",
+          "hanzi": "",
+          "pinyin": "p · t · k"
+        }
+      ],
+      "answer": "b",
+      "explanation": "p, t et k sont aspirés : le souffle est plus net que pour b, d et g."
+    },
+    {
+      "id": "l2-q2",
+      "prompt": "Le c du pinyin correspond-il au c français de café ou de cinéma ?",
+      "choices": [
+        {
+          "id": "a",
+          "pinyin": "Oui"
+        },
+        {
+          "id": "b",
+          "pinyin": "Non"
+        }
+      ],
+      "answer": "b",
+      "explanation": "Le c du pinyin est une affriquée aspirée : une fermeture très brève suivie d’un frottement et de souffle."
+    },
+    {
+      "id": "l2-q3",
+      "prompt": "Le i se prononce-t-il de la même façon dans qī, shī et sī ?",
+      "choices": [
+        {
+          "id": "a",
+          "pinyin": "Oui"
+        },
+        {
+          "id": "b",
+          "pinyin": "Non"
+        }
+      ],
+      "answer": "b",
+      "explanation": "L’écriture i recouvre ici des réalisations différentes. Réécoutez chaque série dans la vidéo."
+    },
+    {
+      "id": "l2-q4",
+      "prompt": "Quel caractère signifie « sept » ?",
+      "options": [
+        "qi",
+        "si",
+        "shi"
+      ],
+      "answer": "qi",
+      "explanation": "七 qī signifie sept. 四 sì : quatre ; 十 shí : dix."
+    }
+  ]
+}

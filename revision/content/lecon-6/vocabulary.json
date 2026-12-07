@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "pays-fr",
+      "kind": "pays",
+      "hanzi": "法国",
+      "pinyin": "Fǎguó",
+      "fr": "la France",
+      "flag": "fr"
+    },
+    {
+      "id": "pays-cn",
+      "kind": "pays",
+      "hanzi": "中国",
+      "pinyin": "Zhōngguó",
+      "fr": "la Chine",
+      "flag": "cn"
+    },
+    {
+      "id": "pays-us",
+      "kind": "pays",
+      "hanzi": "美国",
+      "pinyin": "Měiguó",
+      "fr": "les États-Unis",
+      "flag": "us"
+    },
+    {
+      "id": "pays-gb",
+      "kind": "pays",
+      "hanzi": "英国",
+      "pinyin": "Yīngguó",
+      "fr": "le Royaume-Uni",
+      "flag": "gb"
+    },
+    {
+      "id": "pays-de",
+      "kind": "pays",
+      "hanzi": "德国",
+      "pinyin": "Déguó",
+      "fr": "l’Allemagne",
+      "flag": "de"
+    },
+    {
+      "id": "pays-jp",
+      "kind": "pays",
+      "hanzi": "日本",
+      "pinyin": "Rìběn",
+      "fr": "le Japon",
+      "flag": "jp"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pays",
+      "title": "Les pays",
+      "heading": "Six pays à retrouver",
+      "description": "Regardez le drapeau. Dites le nom chinois, puis vérifiez le pinyin.",
+      "itemIds": [
+        "pays-fr",
+        "pays-cn",
+        "pays-us",
+        "pays-gb",
+        "pays-de",
+        "pays-jp"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,531 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "want-drink-water",
+      "kind": "want-model",
+      "hanzi": "我想喝水。",
+      "pinyin": "Wǒ xiǎng hē shuǐ.",
+      "fr": "J’ai envie de boire de l’eau.",
+      "image": "images/water.svg",
+      "imageAlt": "J’ai envie de boire de l’eau."
+    },
+    {
+      "id": "want-drink-tea",
+      "kind": "want-model",
+      "hanzi": "我想喝茶。",
+      "pinyin": "Wǒ xiǎng hē chá.",
+      "fr": "J’ai envie de boire du thé.",
+      "image": "images/tea.svg",
+      "imageAlt": "J’ai envie de boire du thé."
+    },
+    {
+      "id": "want-drink-coffee",
+      "kind": "want-model",
+      "hanzi": "我想喝咖啡。",
+      "pinyin": "Wǒ xiǎng hē kāfēi.",
+      "fr": "J’ai envie de boire du café.",
+      "image": "images/coffee.svg",
+      "imageAlt": "J’ai envie de boire du café."
+    },
+    {
+      "id": "want-eat-apple",
+      "kind": "want-model",
+      "hanzi": "我想吃苹果。",
+      "pinyin": "Wǒ xiǎng chī píngguǒ.",
+      "fr": "J’ai envie de manger une pomme.",
+      "image": "images/apple.svg",
+      "imageAlt": "J’ai envie de manger une pomme."
+    },
+    {
+      "id": "want-eat-noodles",
+      "kind": "want-model",
+      "hanzi": "我想吃面条。",
+      "pinyin": "Wǒ xiǎng chī miàntiáo.",
+      "fr": "J’ai envie de manger des nouilles.",
+      "image": "images/noodles.svg",
+      "imageAlt": "J’ai envie de manger des nouilles."
+    },
+    {
+      "id": "want-eat-chinese",
+      "kind": "want-model",
+      "hanzi": "我想吃中国菜。",
+      "pinyin": "Wǒ xiǎng chī Zhōngguó cài.",
+      "fr": "J’ai envie de manger chinois.",
+      "image": "flags/cn.svg",
+      "imageAlt": "J’ai envie de manger chinois."
+    },
+    {
+      "id": "want-run",
+      "kind": "want-model",
+      "hanzi": "我想跑步。",
+      "pinyin": "Wǒ xiǎng pǎobù.",
+      "fr": "J’ai envie de courir.",
+      "image": "images/run.svg",
+      "imageAlt": "J’ai envie de courir."
+    },
+    {
+      "id": "want-swim",
+      "kind": "want-model",
+      "hanzi": "我想游泳。",
+      "pinyin": "Wǒ xiǎng yóuyǒng.",
+      "fr": "J’ai envie de nager.",
+      "image": "images/swim.svg",
+      "imageAlt": "J’ai envie de nager."
+    },
+    {
+      "id": "want-music",
+      "kind": "want-model",
+      "hanzi": "我想听音乐。",
+      "pinyin": "Wǒ xiǎng tīng yīnyuè.",
+      "fr": "J’ai envie d’écouter de la musique.",
+      "image": "images/music.svg",
+      "imageAlt": "J’ai envie d’écouter de la musique."
+    },
+    {
+      "id": "want-movie",
+      "kind": "want-model",
+      "hanzi": "我想看电影。",
+      "pinyin": "Wǒ xiǎng kàn diànyǐng.",
+      "fr": "J’ai envie de regarder un film.",
+      "image": "images/movie.svg",
+      "imageAlt": "J’ai envie de regarder un film."
+    },
+    {
+      "id": "want-rest",
+      "kind": "want-model",
+      "hanzi": "我想休息。",
+      "pinyin": "Wǒ xiǎng xiūxi.",
+      "fr": "J’ai envie de me reposer.",
+      "image": "images/rest.svg",
+      "imageAlt": "J’ai envie de me reposer."
+    },
+    {
+      "id": "want-go-beijing",
+      "kind": "want-model",
+      "hanzi": "我想去北京。",
+      "pinyin": "Wǒ xiǎng qù Běijīng.",
+      "fr": "J’ai envie d’aller à Pékin.",
+      "image": "flags/cn.svg",
+      "imageAlt": "J’ai envie d’aller à Pékin."
+    },
+    {
+      "id": "want-go-china",
+      "kind": "want-model",
+      "hanzi": "我想去中国。",
+      "pinyin": "Wǒ xiǎng qù Zhōngguó.",
+      "fr": "J’ai envie d’aller en Chine.",
+      "image": "flags/cn.svg",
+      "imageAlt": "J’ai envie d’aller en Chine."
+    },
+    {
+      "id": "want-learn",
+      "kind": "want-model",
+      "hanzi": "我想学中文。",
+      "pinyin": "Wǒ xiǎng xué Zhōngwén.",
+      "fr": "J’ai envie d’apprendre le chinois.",
+      "image": "images/learn.svg",
+      "imageAlt": "J’ai envie d’apprendre le chinois."
+    },
+    {
+      "id": "want-speak",
+      "kind": "want-model",
+      "hanzi": "我想说中文。",
+      "pinyin": "Wǒ xiǎng shuō Zhōngwén.",
+      "fr": "J’ai envie de parler chinois.",
+      "image": "images/speak.svg",
+      "imageAlt": "J’ai envie de parler chinois."
+    },
+    {
+      "id": "want-eat-banana",
+      "kind": "extra-model",
+      "hanzi": "我想吃香蕉。",
+      "pinyin": "Wǒ xiǎng chī xiāngjiāo.",
+      "fr": "J’ai envie de manger une banane.",
+      "image": "images/banana.svg",
+      "imageAlt": "J’ai envie de manger une banane."
+    },
+    {
+      "id": "want-eat-strawberry",
+      "kind": "extra-model",
+      "hanzi": "我想吃草莓。",
+      "pinyin": "Wǒ xiǎng chī cǎoméi.",
+      "fr": "J’ai envie de manger des fraises.",
+      "image": "images/strawberry.svg",
+      "imageAlt": "J’ai envie de manger des fraises."
+    },
+    {
+      "id": "want-eat-watermelon",
+      "kind": "extra-model",
+      "hanzi": "我想吃西瓜。",
+      "pinyin": "Wǒ xiǎng chī xīguā.",
+      "fr": "J’ai envie de manger de la pastèque.",
+      "image": "images/watermelon.svg",
+      "imageAlt": "J’ai envie de manger de la pastèque."
+    },
+    {
+      "id": "want-eat-grapes",
+      "kind": "extra-model",
+      "hanzi": "我想吃葡萄。",
+      "pinyin": "Wǒ xiǎng chī pútao.",
+      "fr": "J’ai envie de manger du raisin.",
+      "image": "images/grapes.svg",
+      "imageAlt": "J’ai envie de manger du raisin."
+    },
+    {
+      "id": "want-question",
+      "kind": "question",
+      "hanzi": "你想做什么？",
+      "pinyin": "Nǐ xiǎng zuò shénme?",
+      "fr": "Qu’est-ce que tu as envie de faire ?"
+    },
+    {
+      "id": "want-answer",
+      "kind": "question",
+      "hanzi": "我想听音乐。你呢？",
+      "pinyin": "Wǒ xiǎng tīng yīnyuè. Nǐ ne?",
+      "fr": "J’ai envie d’écouter de la musique. Et toi ?",
+      "image": "images/music.svg",
+      "imageAlt": "J’ai envie d’écouter de la musique. Et toi ?"
+    }
+  ],
+  "sections": [
+    {
+      "id": "food",
+      "title": "Boire et manger",
+      "heading": "我想＋动作",
+      "description": "Wǒ xiǎng + action · J’ai envie de…",
+      "panels": [
+        {
+          "title": "我想喝水。",
+          "text": "Wǒ xiǎng hē shuǐ. — J’ai envie de boire de l’eau. Gardez 我想喝 ou 我想吃 et changez le dernier mot."
+        }
+      ],
+      "prompts": [
+        {
+          "cue": "boire de l’eau",
+          "image": "images/water.svg",
+          "answerId": "want-drink-water"
+        },
+        {
+          "cue": "boire du thé",
+          "image": "images/tea.svg",
+          "answerId": "want-drink-tea"
+        },
+        {
+          "cue": "boire du café",
+          "image": "images/coffee.svg",
+          "answerId": "want-drink-coffee"
+        },
+        {
+          "cue": "manger une pomme",
+          "image": "images/apple.svg",
+          "answerId": "want-eat-apple"
+        },
+        {
+          "cue": "manger des nouilles",
+          "image": "images/noodles.svg",
+          "answerId": "want-eat-noodles"
+        },
+        {
+          "cue": "manger chinois",
+          "image": "flags/cn.svg",
+          "answerId": "want-eat-chinese"
+        },
+        {
+          "cue": "manger une banane",
+          "image": "images/banana.svg",
+          "answerId": "want-eat-banana"
+        },
+        {
+          "cue": "manger des fraises",
+          "image": "images/strawberry.svg",
+          "answerId": "want-eat-strawberry"
+        },
+        {
+          "cue": "manger de la pastèque",
+          "image": "images/watermelon.svg",
+          "answerId": "want-eat-watermelon"
+        },
+        {
+          "cue": "manger du raisin",
+          "image": "images/grapes.svg",
+          "answerId": "want-eat-grapes"
+        }
+      ],
+      "homework": "Mélangez les aliments et les boissons. Choisissez 吃 ou 喝, puis dites la phrase entière.",
+      "itemIds": []
+    },
+    {
+      "id": "actions",
+      "title": "Les activités",
+      "heading": "Du goût à l’envie",
+      "description": "Réutilisez les activités de la leçon 9.",
+      "panels": [
+        {
+          "title": "我喜欢游泳。 / 我想游泳。",
+          "text": "Wǒ xǐhuan yóuyǒng. — J’aime nager. Wǒ xiǎng yóuyǒng. — J’ai envie de nager."
+        }
+      ],
+      "prompts": [
+        {
+          "cue": "courir",
+          "image": "images/run.svg",
+          "answerId": "want-run"
+        },
+        {
+          "cue": "se reposer",
+          "image": "images/rest.svg",
+          "answerId": "want-rest"
+        },
+        {
+          "cue": "nager",
+          "image": "images/swim.svg",
+          "answerId": "want-swim"
+        },
+        {
+          "cue": "écouter de la musique",
+          "image": "images/music.svg",
+          "answerId": "want-music"
+        },
+        {
+          "cue": "regarder un film",
+          "image": "images/movie.svg",
+          "answerId": "want-movie"
+        }
+      ],
+      "homework": "Avec les mêmes images, dites d’abord 我喜欢…, puis 我想… . Gardez le sens de chaque structure.",
+      "itemIds": []
+    },
+    {
+      "id": "wishes",
+      "title": "Mes envies",
+      "heading": "Je veux faire quoi ?",
+      "description": "Pour les lieux et le chinois, gardez aussi le repère en français.",
+      "prompts": [
+        {
+          "cue": "aller à Pékin",
+          "image": "flags/cn.svg",
+          "answerId": "want-go-beijing"
+        },
+        {
+          "cue": "aller en Chine",
+          "image": "flags/cn.svg",
+          "answerId": "want-go-china"
+        },
+        {
+          "cue": "apprendre le chinois",
+          "image": "images/learn.svg",
+          "answerId": "want-learn"
+        },
+        {
+          "cue": "parler chinois",
+          "image": "images/speak.svg",
+          "answerId": "want-speak"
+        },
+        {
+          "cue": "boire de l’eau",
+          "image": "images/water.svg",
+          "answerId": "want-drink-water"
+        },
+        {
+          "cue": "courir",
+          "image": "images/run.svg",
+          "answerId": "want-run"
+        },
+        {
+          "cue": "manger des nouilles",
+          "image": "images/noodles.svg",
+          "answerId": "want-eat-noodles"
+        },
+        {
+          "cue": "se reposer",
+          "image": "images/rest.svg",
+          "answerId": "want-rest"
+        },
+        {
+          "cue": "écouter de la musique",
+          "image": "images/music.svg",
+          "answerId": "want-music"
+        },
+        {
+          "cue": "regarder un film",
+          "image": "images/movie.svg",
+          "answerId": "want-movie"
+        }
+      ],
+      "dialogue": [
+        [
+          "A",
+          "你想做什么？",
+          "Nǐ xiǎng zuò shénme?",
+          "Qu’est-ce que tu as envie de faire ?"
+        ],
+        [
+          "B",
+          "我想听音乐。你呢？",
+          "Wǒ xiǎng tīng yīnyuè. Nǐ ne?",
+          "J’ai envie d’écouter de la musique. Et toi ?"
+        ],
+        [
+          "A",
+          "我想休息。",
+          "Wǒ xiǎng xiūxi.",
+          "J’ai envie de me reposer."
+        ]
+      ],
+      "homework": "Enregistrez deux phrases personnelles, puis posez 你想做什么？ Le lendemain, changez les indices et recommencez.",
+      "itemIds": [
+        "want-question",
+        "want-answer"
+      ]
+    },
+    {
+      "id": "scenes",
+      "title": "Je vérifie",
+      "heading": "Choisir, puis parler",
+      "description": "Dites une phrase avant de choisir.",
+      "itemIds": []
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "l10-water",
+      "prompt": "Vous avez envie de boire de l’eau.",
+      "choices": [
+        {
+          "id": "want-drink-water",
+          "hanzi": "我想喝水。",
+          "pinyin": "Wǒ xiǎng hē shuǐ."
+        },
+        {
+          "id": "want-eat-apple",
+          "hanzi": "我想吃苹果。",
+          "pinyin": "Wǒ xiǎng chī píngguǒ."
+        },
+        {
+          "id": "want-drink-coffee",
+          "hanzi": "我想喝咖啡。",
+          "pinyin": "Wǒ xiǎng hē kāfēi."
+        }
+      ],
+      "answer": "want-drink-water",
+      "explanation": "我想喝水。 — J’ai envie de boire de l’eau."
+    },
+    {
+      "id": "l10-noodles",
+      "prompt": "Vous avez envie de manger des nouilles.",
+      "choices": [
+        {
+          "id": "want-drink-tea",
+          "hanzi": "我想喝茶。",
+          "pinyin": "Wǒ xiǎng hē chá."
+        },
+        {
+          "id": "want-eat-noodles",
+          "hanzi": "我想吃面条。",
+          "pinyin": "Wǒ xiǎng chī miàntiáo."
+        },
+        {
+          "id": "want-run",
+          "hanzi": "我想跑步。",
+          "pinyin": "Wǒ xiǎng pǎobù."
+        }
+      ],
+      "answer": "want-eat-noodles",
+      "explanation": "我想吃面条。 — J’ai envie de manger des nouilles."
+    },
+    {
+      "id": "l10-rest",
+      "prompt": "Vous avez envie de vous reposer.",
+      "choices": [
+        {
+          "id": "want-rest",
+          "hanzi": "我想休息。",
+          "pinyin": "Wǒ xiǎng xiūxi."
+        },
+        {
+          "id": "want-run",
+          "hanzi": "我想跑步。",
+          "pinyin": "Wǒ xiǎng pǎobù."
+        },
+        {
+          "id": "want-movie",
+          "hanzi": "我想看电影。",
+          "pinyin": "Wǒ xiǎng kàn diànyǐng."
+        }
+      ],
+      "answer": "want-rest",
+      "explanation": "我想休息。 — J’ai envie de me reposer."
+    },
+    {
+      "id": "l10-beijing",
+      "prompt": "Vous avez envie d’aller à Pékin.",
+      "choices": [
+        {
+          "id": "want-go-china",
+          "hanzi": "我想去中国。",
+          "pinyin": "Wǒ xiǎng qù Zhōngguó."
+        },
+        {
+          "id": "want-go-beijing",
+          "hanzi": "我想去北京。",
+          "pinyin": "Wǒ xiǎng qù Běijīng."
+        },
+        {
+          "id": "want-learn",
+          "hanzi": "我想学中文。",
+          "pinyin": "Wǒ xiǎng xué Zhōngwén."
+        }
+      ],
+      "answer": "want-go-beijing",
+      "explanation": "我想去北京。 — J’ai envie d’aller à Pékin."
+    },
+    {
+      "id": "l10-chinese",
+      "prompt": "Vous avez envie de parler chinois.",
+      "choices": [
+        {
+          "id": "want-learn",
+          "hanzi": "我想学中文。",
+          "pinyin": "Wǒ xiǎng xué Zhōngwén."
+        },
+        {
+          "id": "want-speak",
+          "hanzi": "我想说中文。",
+          "pinyin": "Wǒ xiǎng shuō Zhōngwén."
+        },
+        {
+          "id": "want-go-beijing",
+          "hanzi": "我想去北京。",
+          "pinyin": "Wǒ xiǎng qù Běijīng."
+        }
+      ],
+      "answer": "want-speak",
+      "explanation": "我想说中文。 — J’ai envie de parler chinois."
+    },
+    {
+      "id": "l10-meaning",
+      "prompt": "Quelle phrase exprime une envie de nager ?",
+      "choices": [
+        {
+          "id": "like",
+          "hanzi": "我喜欢游泳。",
+          "pinyin": "Wǒ xǐhuan yóuyǒng."
+        },
+        {
+          "id": "want",
+          "hanzi": "我想游泳。",
+          "pinyin": "Wǒ xiǎng yóuyǒng."
+        },
+        {
+          "id": "run",
+          "hanzi": "我想跑步。",
+          "pinyin": "Wǒ xiǎng pǎobù."
+        }
+      ],
+      "answer": "want",
+      "explanation": "喜欢 exprime un goût ; 想 + action exprime ce qu’on a envie de faire."
+    }
+  ]
+}

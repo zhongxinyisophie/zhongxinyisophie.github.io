@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "bonjour",
+      "kind": "salutation",
+      "hanzi": "你好！",
+      "pinyin": "Nǐ hǎo!",
+      "fr": "Bonjour !"
+    },
+    {
+      "id": "merci",
+      "kind": "salutation",
+      "hanzi": "谢谢！",
+      "pinyin": "Xièxie!",
+      "fr": "Merci !"
+    },
+    {
+      "id": "revoir",
+      "kind": "salutation",
+      "hanzi": "再见！",
+      "pinyin": "Zàijiàn!",
+      "fr": "Au revoir !"
+    },
+    {
+      "id": "prof",
+      "kind": "salutation",
+      "hanzi": "老师",
+      "pinyin": "lǎoshī",
+      "fr": "professeur"
+    }
+  ],
+  "sections": [
+    {
+      "id": "saluer",
+      "title": "Saluer",
+      "heading": "Un premier contact",
+      "description": "Choisissez la formule selon la personne et le moment.",
+      "itemIds": [
+        "bonjour",
+        "merci",
+        "revoir",
+        "prof"
+      ]
+    }
+  ]
+}

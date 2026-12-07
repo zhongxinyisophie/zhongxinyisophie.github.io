@@ -1,0 +1,601 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "age-question",
+      "kind": "age",
+      "hanzi": "你多大？",
+      "pinyin": "Nǐ duō dà?",
+      "fr": "Quel âge as-tu ?",
+      "note": "Entre adultes, entraînez-vous surtout avec cette question. L’âge se demande selon la relation et le contexte."
+    },
+    {
+      "id": "age-child",
+      "kind": "age",
+      "hanzi": "你几岁？",
+      "pinyin": "Nǐ jǐ suì?",
+      "fr": "Quel âge as-tu ? · souvent à un enfant"
+    },
+    {
+      "id": "age-example",
+      "kind": "age",
+      "hanzi": "我二十四岁。你呢？",
+      "pinyin": "Wǒ èrshísì suì. Nǐ ne?",
+      "fr": "J’ai vingt-quatre ans. Et toi ?",
+      "note": "Exemple fictif. Dites 我 + nombre + 岁, sans ajouter 是."
+    },
+    {
+      "id": "age-18",
+      "kind": "age-model",
+      "hanzi": "我十八岁。",
+      "pinyin": "Wǒ shíbā suì.",
+      "fr": "J’ai 18 ans.",
+      "note": "Âge fictif pour l’exercice. Utilisez vos vraies informations dans une présentation personnelle."
+    },
+    {
+      "id": "age-24",
+      "kind": "age-model",
+      "hanzi": "我二十四岁。",
+      "pinyin": "Wǒ èrshísì suì.",
+      "fr": "J’ai 24 ans.",
+      "note": "Âge fictif pour l’exercice. Utilisez vos vraies informations dans une présentation personnelle."
+    },
+    {
+      "id": "age-27",
+      "kind": "age-model",
+      "hanzi": "我二十七岁。",
+      "pinyin": "Wǒ èrshíqī suì.",
+      "fr": "J’ai 27 ans.",
+      "note": "Âge fictif pour l’exercice. Utilisez vos vraies informations dans une présentation personnelle."
+    },
+    {
+      "id": "age-31",
+      "kind": "age-model",
+      "hanzi": "我三十一岁。",
+      "pinyin": "Wǒ sānshíyī suì.",
+      "fr": "J’ai 31 ans.",
+      "note": "Âge fictif pour l’exercice. Utilisez vos vraies informations dans une présentation personnelle."
+    },
+    {
+      "id": "age-35",
+      "kind": "age-model",
+      "hanzi": "我三十五岁。",
+      "pinyin": "Wǒ sānshíwǔ suì.",
+      "fr": "J’ai 35 ans.",
+      "note": "Âge fictif pour l’exercice. Utilisez vos vraies informations dans une présentation personnelle."
+    },
+    {
+      "id": "age-42",
+      "kind": "age-model",
+      "hanzi": "我四十二岁。",
+      "pinyin": "Wǒ sìshí’èr suì.",
+      "fr": "J’ai 42 ans.",
+      "note": "Âge fictif pour l’exercice. Utilisez vos vraies informations dans une présentation personnelle."
+    },
+    {
+      "id": "date-question",
+      "kind": "date",
+      "hanzi": "今天几月几号？",
+      "pinyin": "Jīntiān jǐ yuè jǐ hào?",
+      "fr": "Quelle est la date d’aujourd’hui ?"
+    },
+    {
+      "id": "date-answer",
+      "kind": "date",
+      "hanzi": "今天十二月二号。",
+      "pinyin": "Jīntiān shí’èr yuè èr hào.",
+      "fr": "Aujourd’hui, nous sommes le 2 décembre.",
+      "note": "Date fixe du calendrier d’exercice. Utilisez la vraie date pour parler d’aujourd’hui."
+    },
+    {
+      "id": "weekday-question",
+      "kind": "date",
+      "hanzi": "今天星期几？",
+      "pinyin": "Jīntiān xīngqī jǐ?",
+      "fr": "Quel jour sommes-nous aujourd’hui ?"
+    },
+    {
+      "id": "weekday-answer",
+      "kind": "date",
+      "hanzi": "今天星期三。",
+      "pinyin": "Jīntiān xīngqīsān.",
+      "fr": "Aujourd’hui, nous sommes mercredi.",
+      "note": "Dans le calendrier d’exercice : mercredi 2 décembre 2026."
+    },
+    {
+      "id": "tomorrow-question",
+      "kind": "extension",
+      "hanzi": "明天几月几号？",
+      "pinyin": "Míngtiān jǐ yuè jǐ hào?",
+      "fr": "Quelle sera la date demain ?"
+    },
+    {
+      "id": "tomorrow-answer",
+      "kind": "extension",
+      "hanzi": "明天十二月三号。",
+      "pinyin": "Míngtiān shí’èr yuè sān hào.",
+      "fr": "Demain, nous serons le 3 décembre.",
+      "note": "À partir du calendrier d’exercice du 2 décembre 2026."
+    },
+    {
+      "id": "yesterday-question",
+      "kind": "extension",
+      "hanzi": "昨天星期几？",
+      "pinyin": "Zuótiān xīngqī jǐ?",
+      "fr": "Quel jour étions-nous hier ?"
+    },
+    {
+      "id": "yesterday-answer",
+      "kind": "extension",
+      "hanzi": "昨天星期二。",
+      "pinyin": "Zuótiān xīngqī’èr.",
+      "fr": "Hier, nous étions mardi.",
+      "note": "À partir du calendrier d’exercice du 2 décembre 2026."
+    },
+    {
+      "id": "today-model-0",
+      "kind": "today-model",
+      "hanzi": "今天三月八号。",
+      "pinyin": "Jīntiān sān yuè bā hào.",
+      "fr": "Aujourd’hui, nous sommes le 8 mars.",
+      "note": "Calendrier fictif pour l’exercice."
+    },
+    {
+      "id": "today-model-1",
+      "kind": "today-model",
+      "hanzi": "今天七月十四号。",
+      "pinyin": "Jīntiān qī yuè shísì hào.",
+      "fr": "Aujourd’hui, nous sommes le 14 juillet.",
+      "note": "Calendrier fictif pour l’exercice."
+    },
+    {
+      "id": "today-model-2",
+      "kind": "today-model",
+      "hanzi": "今天九月二十一号。",
+      "pinyin": "Jīntiān jiǔ yuè èrshíyī hào.",
+      "fr": "Aujourd’hui, nous sommes le 21 septembre.",
+      "note": "Calendrier fictif pour l’exercice."
+    },
+    {
+      "id": "today-model-3",
+      "kind": "today-model",
+      "hanzi": "今天十二月三十一号。",
+      "pinyin": "Jīntiān shí’èr yuè sānshíyī hào.",
+      "fr": "Aujourd’hui, nous sommes le 31 décembre.",
+      "note": "Calendrier fictif pour l’exercice."
+    },
+    {
+      "id": "my",
+      "kind": "birthday",
+      "hanzi": "我的",
+      "pinyin": "wǒ de",
+      "fr": "mon, ma, mes"
+    },
+    {
+      "id": "birthday-question",
+      "kind": "birthday",
+      "hanzi": "你的生日是几月几号？",
+      "pinyin": "Nǐ de shēngrì shì jǐ yuè jǐ hào?",
+      "fr": "Quelle est la date de ton anniversaire ?"
+    },
+    {
+      "id": "birthday-answer",
+      "kind": "birthday",
+      "hanzi": "我的生日是五月十二号。你呢？",
+      "pinyin": "Wǒ de shēngrì shì wǔ yuè shí’èr hào. Nǐ ne?",
+      "fr": "Mon anniversaire est le 12 mai. Et toi ?",
+      "note": "Date fictive. Utilisez votre vraie date si vous souhaitez la partager."
+    },
+    {
+      "id": "birthday-wish",
+      "kind": "birthday-extra",
+      "hanzi": "生日快乐！",
+      "pinyin": "Shēngrì kuàilè!",
+      "fr": "Joyeux anniversaire !",
+      "note": "À dire le moment venu, pas à chaque fois que quelqu’un donne sa date d’anniversaire."
+    },
+    {
+      "id": "birthday-0",
+      "kind": "birthday-model",
+      "hanzi": "我的生日是一月六号。",
+      "pinyin": "Wǒ de shēngrì shì yī yuè liù hào.",
+      "fr": "Mon anniversaire est le 6 janvier.",
+      "note": "Date fictive. Changez la date pour parler de vous."
+    },
+    {
+      "id": "birthday-1",
+      "kind": "birthday-model",
+      "hanzi": "我的生日是四月十八号。",
+      "pinyin": "Wǒ de shēngrì shì sì yuè shíbā hào.",
+      "fr": "Mon anniversaire est le 18 avril.",
+      "note": "Date fictive. Changez la date pour parler de vous."
+    },
+    {
+      "id": "birthday-2",
+      "kind": "birthday-model",
+      "hanzi": "我的生日是八月二十三号。",
+      "pinyin": "Wǒ de shēngrì shì bā yuè èrshísān hào.",
+      "fr": "Mon anniversaire est le 23 août.",
+      "note": "Date fictive. Changez la date pour parler de vous."
+    },
+    {
+      "id": "birthday-3",
+      "kind": "birthday-model",
+      "hanzi": "我的生日是十一月三十号。",
+      "pinyin": "Wǒ de shēngrì shì shíyī yuè sānshí hào.",
+      "fr": "Mon anniversaire est le 30 novembre.",
+      "note": "Date fictive. Changez la date pour parler de vous."
+    }
+  ],
+  "sections": [
+    {
+      "id": "age",
+      "title": "L’âge",
+      "heading": "Question, réponse, puis 你呢？",
+      "description": "Lisez le modèle, changez l’âge, puis répondez sans lire. Les cartes utilisent des âges fictifs.",
+      "prompts": [
+        {
+          "cue": "J’ai 18 ans.",
+          "answerId": "age-18"
+        },
+        {
+          "cue": "J’ai 24 ans.",
+          "answerId": "age-24"
+        },
+        {
+          "cue": "J’ai 27 ans.",
+          "answerId": "age-27"
+        },
+        {
+          "cue": "J’ai 31 ans.",
+          "answerId": "age-31"
+        },
+        {
+          "cue": "J’ai 35 ans.",
+          "answerId": "age-35"
+        },
+        {
+          "cue": "J’ai 42 ans.",
+          "answerId": "age-42"
+        }
+      ],
+      "dialogue": [
+        [
+          "A",
+          "你多大？",
+          "Nǐ duō dà?",
+          "Quel âge as-tu ?"
+        ],
+        [
+          "B",
+          "我二十四岁。你呢？",
+          "Wǒ èrshísì suì. Nǐ ne?",
+          "J’ai vingt-quatre ans. Et toi ?"
+        ],
+        [
+          "A",
+          "我二十七岁。",
+          "Wǒ èrshíqī suì.",
+          "J’ai vingt-sept ans."
+        ]
+      ],
+      "homework": "Faites trois substitutions avec des âges fictifs. Ensuite, posez 你多大？ et répondez avec les informations de votre rôle.",
+      "itemIds": [
+        "age-question",
+        "age-child",
+        "age-example"
+      ]
+    },
+    {
+      "id": "date",
+      "title": "Dates et jours",
+      "heading": "Reconnaître le type de question",
+      "description": "几月几号 demande une date ; 星期几 demande un jour de la semaine.",
+      "panels": [
+        {
+          "title": "Calendrier d’exercice · 练习日历",
+          "text": "Mercredi 2 décembre 2026 : 2026年12月2日，星期三. Les exemples « aujourd’hui, demain, hier » partent tous de cette date fixe. Pour votre pratique réelle, utilisez le calendrier du jour."
+        }
+      ],
+      "prompts": [
+        {
+          "cue": "Aujourd’hui, nous sommes le 8 mars.",
+          "answerId": "today-model-0"
+        },
+        {
+          "cue": "Aujourd’hui, nous sommes le 14 juillet.",
+          "answerId": "today-model-1"
+        },
+        {
+          "cue": "Aujourd’hui, nous sommes le 21 septembre.",
+          "answerId": "today-model-2"
+        },
+        {
+          "cue": "Aujourd’hui, nous sommes le 31 décembre.",
+          "answerId": "today-model-3"
+        }
+      ],
+      "dialogue": [
+        [
+          "A",
+          "今天几月几号？",
+          "Jīntiān jǐ yuè jǐ hào?",
+          "Quelle est la date d’aujourd’hui ?"
+        ],
+        [
+          "B",
+          "今天十二月二号。",
+          "Jīntiān shí’èr yuè èr hào.",
+          "Nous sommes le 2 décembre."
+        ],
+        [
+          "A",
+          "今天星期几？",
+          "Jīntiān xīngqī jǐ?",
+          "Quel jour sommes-nous ?"
+        ],
+        [
+          "B",
+          "今天星期三。",
+          "Jīntiān xīngqīsān.",
+          "Nous sommes mercredi."
+        ]
+      ],
+      "homework": "Avec le vrai calendrier, dites la date et le jour. Puis essayez la date du lendemain. Comparez les questions avant de répondre.",
+      "itemIds": [
+        "date-question",
+        "date-answer",
+        "weekday-question",
+        "weekday-answer",
+        "tomorrow-question",
+        "tomorrow-answer",
+        "yesterday-question",
+        "yesterday-answer"
+      ]
+    },
+    {
+      "id": "birthday",
+      "title": "L’anniversaire",
+      "heading": "Mon anniversaire est… Et toi ?",
+      "description": "Lisez par groupes : 你的生日 / 是几月几号？ Puis remplacez la date.",
+      "prompts": [
+        {
+          "cue": "Mon anniversaire est le 6 janvier.",
+          "answerId": "birthday-0"
+        },
+        {
+          "cue": "Mon anniversaire est le 18 avril.",
+          "answerId": "birthday-1"
+        },
+        {
+          "cue": "Mon anniversaire est le 23 août.",
+          "answerId": "birthday-2"
+        },
+        {
+          "cue": "Mon anniversaire est le 30 novembre.",
+          "answerId": "birthday-3"
+        }
+      ],
+      "dialogue": [
+        [
+          "A",
+          "你的生日是几月几号？",
+          "Nǐ de shēngrì shì jǐ yuè jǐ hào?",
+          "Quelle est la date de ton anniversaire ?"
+        ],
+        [
+          "B",
+          "我的生日是五月十二号。你呢？",
+          "Wǒ de shēngrì shì wǔ yuè shí’èr hào. Nǐ ne?",
+          "Mon anniversaire est le 12 mai. Et toi ?"
+        ],
+        [
+          "A",
+          "我的生日是九月八号。",
+          "Wǒ de shēngrì shì jiǔ yuè bā hào.",
+          "Mon anniversaire est le 8 septembre."
+        ]
+      ],
+      "homework": "Enregistrez une question et une réponse avec une date choisie. Le lendemain, refaites l’échange sans lire les phrases complètes.",
+      "itemIds": [
+        "my",
+        "birthday-question",
+        "birthday-answer",
+        "birthday-wish"
+      ]
+    },
+    {
+      "id": "scenes",
+      "title": "Questions mélangées",
+      "heading": "Comprendre avant de répondre",
+      "description": "Choisissez le type de réponse qui convient, puis dites-la à voix haute. Exercice écrit, sans évaluation automatique de l’écoute.",
+      "itemIds": []
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "l8-age",
+      "prompt": "On vous demande : 你多大？ Votre rôle a 24 ans.",
+      "choices": [
+        {
+          "id": "a",
+          "hanzi": "我二十四岁。",
+          "pinyin": "Wǒ èrshísì suì."
+        },
+        {
+          "id": "b",
+          "hanzi": "今天星期三。",
+          "pinyin": "Jīntiān xīngqīsān."
+        },
+        {
+          "id": "c",
+          "hanzi": "我叫 Clément。",
+          "pinyin": "Wǒ jiào Clément."
+        }
+      ],
+      "answer": "a",
+      "explanation": "Une question sur l’âge appelle un nombre suivi de 岁."
+    },
+    {
+      "id": "l8-age-structure",
+      "prompt": "Quelle phrase donne correctement un âge ?",
+      "choices": [
+        {
+          "id": "a",
+          "hanzi": "我是二十四岁。",
+          "pinyin": "Wǒ shì èrshísì suì."
+        },
+        {
+          "id": "b",
+          "hanzi": "我二十四岁。",
+          "pinyin": "Wǒ èrshísì suì."
+        },
+        {
+          "id": "c",
+          "hanzi": "我二十四号。",
+          "pinyin": "Wǒ èrshísì hào."
+        }
+      ],
+      "answer": "b",
+      "explanation": "Dans cette construction, dites 我…岁 sans 是."
+    },
+    {
+      "id": "l8-date",
+      "prompt": "Calendrier fictif : 2 décembre. On demande 今天几月几号？",
+      "choices": [
+        {
+          "id": "a",
+          "hanzi": "今天星期三。",
+          "pinyin": "Jīntiān xīngqīsān."
+        },
+        {
+          "id": "b",
+          "hanzi": "我二十四岁。",
+          "pinyin": "Wǒ èrshísì suì."
+        },
+        {
+          "id": "c",
+          "hanzi": "今天十二月二号。",
+          "pinyin": "Jīntiān shí’èr yuè èr hào."
+        }
+      ],
+      "answer": "c",
+      "explanation": "几月几号 demande le mois et le jour du mois."
+    },
+    {
+      "id": "l8-weekday",
+      "prompt": "Calendrier fictif : mercredi. On demande 今天星期几？",
+      "choices": [
+        {
+          "id": "a",
+          "hanzi": "今天星期三。",
+          "pinyin": "Jīntiān xīngqīsān."
+        },
+        {
+          "id": "b",
+          "hanzi": "今天十二月二号。",
+          "pinyin": "Jīntiān shí’èr yuè èr hào."
+        },
+        {
+          "id": "c",
+          "hanzi": "我的生日是五月十二号。",
+          "pinyin": "Wǒ de shēngrì shì wǔ yuè shí’èr hào."
+        }
+      ],
+      "answer": "a",
+      "explanation": "星期几 demande le jour de la semaine."
+    },
+    {
+      "id": "l8-birthday",
+      "prompt": "Votre rôle fête son anniversaire le 12 mai. On demande 你的生日是几月几号？",
+      "choices": [
+        {
+          "id": "a",
+          "hanzi": "我二十四岁。",
+          "pinyin": "Wǒ èrshísì suì."
+        },
+        {
+          "id": "b",
+          "hanzi": "我的生日是五月十二号。",
+          "pinyin": "Wǒ de shēngrì shì wǔ yuè shí’èr hào."
+        },
+        {
+          "id": "c",
+          "hanzi": "今天星期五。",
+          "pinyin": "Jīntiān xīngqīwǔ."
+        }
+      ],
+      "answer": "b",
+      "explanation": "我的生日是… donne la date de votre anniversaire."
+    },
+    {
+      "id": "l8-back",
+      "prompt": "Après avoir donné votre anniversaire, comment renvoyer la question ?",
+      "choices": [
+        {
+          "id": "a",
+          "hanzi": "你呢？",
+          "pinyin": "Nǐ ne?"
+        },
+        {
+          "id": "b",
+          "hanzi": "谢谢！",
+          "pinyin": "Xièxie!"
+        },
+        {
+          "id": "c",
+          "hanzi": "再见！",
+          "pinyin": "Zàijiàn!"
+        }
+      ],
+      "answer": "a",
+      "explanation": "你呢？ signifie « Et toi ? ». "
+    },
+    {
+      "id": "l8-yesterday",
+      "prompt": "Calendrier d’exercice : aujourd’hui mercredi 2 décembre 2026. 昨天星期几？",
+      "choices": [
+        {
+          "id": "a",
+          "hanzi": "昨天星期四。",
+          "pinyin": "Zuótiān xīngqīsì."
+        },
+        {
+          "id": "b",
+          "hanzi": "昨天星期二。",
+          "pinyin": "Zuótiān xīngqī’èr."
+        },
+        {
+          "id": "c",
+          "hanzi": "昨天星期五。",
+          "pinyin": "Zuótiān xīngqīwǔ."
+        }
+      ],
+      "answer": "b",
+      "explanation": "La veille du mercredi est le mardi : 星期二."
+    },
+    {
+      "id": "l8-wish",
+      "prompt": "C’est l’anniversaire de votre ami aujourd’hui. Que dites-vous ?",
+      "choices": [
+        {
+          "id": "a",
+          "hanzi": "生日快乐！",
+          "pinyin": "Shēngrì kuàilè!"
+        },
+        {
+          "id": "b",
+          "hanzi": "你几岁？",
+          "pinyin": "Nǐ jǐ suì?"
+        },
+        {
+          "id": "c",
+          "hanzi": "再见！",
+          "pinyin": "Zàijiàn!"
+        }
+      ],
+      "answer": "a",
+      "explanation": "生日快乐！ signifie « Joyeux anniversaire ! »."
+    }
+  ]
+}

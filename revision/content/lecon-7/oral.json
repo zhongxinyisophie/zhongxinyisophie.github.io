@@ -1,0 +1,270 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "date-model-0",
+      "kind": "date-model",
+      "hanzi": "三月八号",
+      "pinyin": "sān yuè bā hào",
+      "fr": "le 8 mars"
+    },
+    {
+      "id": "date-model-1",
+      "kind": "date-model",
+      "hanzi": "七月十四号",
+      "pinyin": "qī yuè shísì hào",
+      "fr": "le 14 juillet"
+    },
+    {
+      "id": "date-model-2",
+      "kind": "date-model",
+      "hanzi": "九月二十一号",
+      "pinyin": "jiǔ yuè èrshíyī hào",
+      "fr": "le 21 septembre"
+    },
+    {
+      "id": "date-model-3",
+      "kind": "date-model",
+      "hanzi": "十二月三十一号",
+      "pinyin": "shí’èr yuè sānshíyī hào",
+      "fr": "le 31 décembre"
+    },
+    {
+      "id": "full-date",
+      "kind": "full-date",
+      "hanzi": "二零二六年十二月二日。",
+      "pinyin": "Èr líng èr liù nián shí’èr yuè èr rì.",
+      "fr": "Le 2 décembre 2026.",
+      "note": "Ordre chinois : année, mois, puis jour. Exemple de date, pas une date actualisée."
+    }
+  ],
+  "sections": [
+    {
+      "id": "dates",
+      "title": "Dates et jours",
+      "heading": "Lire une date et un jour de la semaine",
+      "description": "Distinguez le jour du mois, avec 号 ou 日, et le jour de la semaine, avec 星期.",
+      "panels": [
+        {
+          "title": "年 → 月 → 日 / 号",
+          "text": "L’ordre va de la plus grande unité à la plus petite. 星期日 xīngqīrì et 星期天 xīngqītiān signifient tous les deux dimanche."
+        }
+      ],
+      "prompts": [
+        {
+          "cue": "le 8 mars",
+          "answerId": "date-model-0"
+        },
+        {
+          "cue": "le 14 juillet",
+          "answerId": "date-model-1"
+        },
+        {
+          "cue": "le 21 septembre",
+          "answerId": "date-model-2"
+        },
+        {
+          "cue": "le 31 décembre",
+          "answerId": "date-model-3"
+        }
+      ],
+      "homework": "Dites quatre dates à partir du français, puis les jours de cours : 星期一、星期三、星期五. Enregistrez une année, deux dates et les trois jours.",
+      "itemIds": [
+        "full-date"
+      ]
+    },
+    {
+      "id": "scenes",
+      "title": "Je vérifie",
+      "heading": "Choisir la bonne lecture",
+      "description": "Ces exercices sont écrits. Ils ne mesurent pas la compréhension orale.",
+      "itemIds": []
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "l7-14",
+      "prompt": "Quel nombre correspond à 14 ?",
+      "choices": [
+        {
+          "id": "a",
+          "hanzi": "十四",
+          "pinyin": "shísì"
+        },
+        {
+          "id": "b",
+          "hanzi": "四十",
+          "pinyin": "sìshí"
+        },
+        {
+          "id": "c",
+          "hanzi": "四",
+          "pinyin": "sì"
+        }
+      ],
+      "answer": "a",
+      "explanation": "14 = 十四 shísì ; 40 = 四十 sìshí."
+    },
+    {
+      "id": "l7-71",
+      "prompt": "Quel nombre correspond à 71 ?",
+      "choices": [
+        {
+          "id": "a",
+          "hanzi": "十七",
+          "pinyin": "shíqī"
+        },
+        {
+          "id": "b",
+          "hanzi": "七十一",
+          "pinyin": "qīshíyī"
+        },
+        {
+          "id": "c",
+          "hanzi": "七十",
+          "pinyin": "qīshí"
+        }
+      ],
+      "answer": "b",
+      "explanation": "七十一 = sept dizaines et une unité."
+    },
+    {
+      "id": "l7-100",
+      "prompt": "Comment dit-on 100 ?",
+      "choices": [
+        {
+          "id": "a",
+          "hanzi": "一十",
+          "pinyin": "yī shí"
+        },
+        {
+          "id": "b",
+          "hanzi": "一百",
+          "pinyin": "yì bǎi"
+        },
+        {
+          "id": "c",
+          "hanzi": "十一",
+          "pinyin": "shíyī"
+        }
+      ],
+      "answer": "b",
+      "explanation": "100 se dit 一百 ; 一 se prononce ici yì."
+    },
+    {
+      "id": "l7-year",
+      "prompt": "Quelle lecture correspond à l’année 2027 ?",
+      "choices": [
+        {
+          "id": "a",
+          "hanzi": "二零二七年",
+          "pinyin": "èr líng èr qī nián"
+        },
+        {
+          "id": "b",
+          "hanzi": "二零七二年",
+          "pinyin": "èr líng qī èr nián"
+        },
+        {
+          "id": "c",
+          "hanzi": "二零二六年",
+          "pinyin": "èr líng èr liù nián"
+        }
+      ],
+      "answer": "a",
+      "explanation": "Les années se lisent généralement chiffre par chiffre."
+    },
+    {
+      "id": "l7-month",
+      "prompt": "Comment dit-on septembre ?",
+      "choices": [
+        {
+          "id": "a",
+          "hanzi": "七月",
+          "pinyin": "qī yuè"
+        },
+        {
+          "id": "b",
+          "hanzi": "九月",
+          "pinyin": "jiǔ yuè"
+        },
+        {
+          "id": "c",
+          "hanzi": "十月",
+          "pinyin": "shí yuè"
+        }
+      ],
+      "answer": "b",
+      "explanation": "九月 est le neuvième mois : septembre."
+    },
+    {
+      "id": "l7-date",
+      "prompt": "Quelle expression signifie « le 14 juillet » ?",
+      "choices": [
+        {
+          "id": "a",
+          "hanzi": "四月十七号",
+          "pinyin": "sì yuè shíqī hào"
+        },
+        {
+          "id": "b",
+          "hanzi": "七月四号",
+          "pinyin": "qī yuè sì hào"
+        },
+        {
+          "id": "c",
+          "hanzi": "七月十四号",
+          "pinyin": "qī yuè shísì hào"
+        }
+      ],
+      "answer": "c",
+      "explanation": "Le mois vient avant le jour du mois."
+    },
+    {
+      "id": "l7-weekday",
+      "prompt": "Comment dit-on vendredi ?",
+      "choices": [
+        {
+          "id": "a",
+          "hanzi": "星期五",
+          "pinyin": "xīngqīwǔ"
+        },
+        {
+          "id": "b",
+          "hanzi": "五月",
+          "pinyin": "wǔ yuè"
+        },
+        {
+          "id": "c",
+          "hanzi": "五号",
+          "pinyin": "wǔ hào"
+        }
+      ],
+      "answer": "a",
+      "explanation": "星期五 = vendredi ; 五月 = mai ; 五号 = le 5."
+    },
+    {
+      "id": "l7-sunday",
+      "prompt": "Quelle expression signifie aussi dimanche ?",
+      "choices": [
+        {
+          "id": "a",
+          "hanzi": "星期天",
+          "pinyin": "xīngqītiān"
+        },
+        {
+          "id": "b",
+          "hanzi": "星期六",
+          "pinyin": "xīngqīliù"
+        },
+        {
+          "id": "c",
+          "hanzi": "星期一",
+          "pinyin": "xīngqīyī"
+        }
+      ],
+      "answer": "a",
+      "explanation": "星期天 et 星期日 signifient tous les deux dimanche."
+    }
+  ]
+}

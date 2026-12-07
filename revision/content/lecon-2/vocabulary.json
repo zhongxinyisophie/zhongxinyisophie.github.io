@@ -1,0 +1,285 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "initial-b",
+      "kind": "group",
+      "hanzi": "",
+      "pinyin": "bō",
+      "fr": "b + o"
+    },
+    {
+      "id": "initial-p",
+      "kind": "group",
+      "hanzi": "",
+      "pinyin": "pō",
+      "fr": "p + o"
+    },
+    {
+      "id": "initial-m",
+      "kind": "group",
+      "hanzi": "",
+      "pinyin": "mō",
+      "fr": "m + o"
+    },
+    {
+      "id": "initial-f",
+      "kind": "group",
+      "hanzi": "",
+      "pinyin": "fō",
+      "fr": "f + o"
+    },
+    {
+      "id": "initial-d",
+      "kind": "group",
+      "hanzi": "",
+      "pinyin": "dē",
+      "fr": "d + e",
+      "note": "Une syllabe d’entraînement : écoutez, puis répétez. Le e ne se lit pas comme le é français."
+    },
+    {
+      "id": "initial-t",
+      "kind": "group",
+      "hanzi": "",
+      "pinyin": "tē",
+      "fr": "t + e",
+      "note": "Une syllabe d’entraînement : écoutez, puis répétez. Le e ne se lit pas comme le é français."
+    },
+    {
+      "id": "initial-n",
+      "kind": "group",
+      "hanzi": "",
+      "pinyin": "nē",
+      "fr": "n + e",
+      "note": "Une syllabe d’entraînement : écoutez, puis répétez. Le e ne se lit pas comme le é français."
+    },
+    {
+      "id": "initial-l",
+      "kind": "group",
+      "hanzi": "",
+      "pinyin": "lē",
+      "fr": "l + e",
+      "note": "Une syllabe d’entraînement : écoutez, puis répétez. Le e ne se lit pas comme le é français."
+    },
+    {
+      "id": "initial-g",
+      "kind": "group",
+      "hanzi": "",
+      "pinyin": "gē",
+      "fr": "g + e",
+      "note": "Une syllabe d’entraînement : écoutez, puis répétez. Le e ne se lit pas comme le é français."
+    },
+    {
+      "id": "initial-k",
+      "kind": "group",
+      "hanzi": "",
+      "pinyin": "kē",
+      "fr": "k + e",
+      "note": "Une syllabe d’entraînement : écoutez, puis répétez. Le e ne se lit pas comme le é français."
+    },
+    {
+      "id": "initial-h",
+      "kind": "group",
+      "hanzi": "",
+      "pinyin": "hē",
+      "fr": "h + e",
+      "note": "Une syllabe d’entraînement : écoutez, puis répétez. Le e ne se lit pas comme le é français."
+    },
+    {
+      "id": "initial-j",
+      "kind": "group",
+      "hanzi": "",
+      "pinyin": "jī",
+      "fr": "j + i"
+    },
+    {
+      "id": "initial-q",
+      "kind": "group",
+      "hanzi": "",
+      "pinyin": "qī",
+      "fr": "q + i"
+    },
+    {
+      "id": "initial-x",
+      "kind": "group",
+      "hanzi": "",
+      "pinyin": "xī",
+      "fr": "x + i"
+    },
+    {
+      "id": "initial-zh",
+      "kind": "group",
+      "hanzi": "",
+      "pinyin": "zhī",
+      "fr": "zh + i",
+      "note": "Une syllabe d’entraînement : écoutez, puis répétez. Ce i ne se prononce pas comme le i français."
+    },
+    {
+      "id": "initial-ch",
+      "kind": "group",
+      "hanzi": "",
+      "pinyin": "chī",
+      "fr": "ch + i",
+      "note": "Une syllabe d’entraînement : écoutez, puis répétez. Ce i ne se prononce pas comme le i français."
+    },
+    {
+      "id": "initial-sh",
+      "kind": "group",
+      "hanzi": "",
+      "pinyin": "shī",
+      "fr": "sh + i",
+      "note": "Une syllabe d’entraînement : écoutez, puis répétez. Ce i ne se prononce pas comme le i français."
+    },
+    {
+      "id": "initial-r",
+      "kind": "group",
+      "hanzi": "",
+      "pinyin": "rī",
+      "fr": "r + i",
+      "note": "Une syllabe d’entraînement : écoutez, puis répétez. Ce i ne se prononce pas comme le i français."
+    },
+    {
+      "id": "initial-z",
+      "kind": "group",
+      "hanzi": "",
+      "pinyin": "zī",
+      "fr": "z + i",
+      "note": "Une syllabe d’entraînement : écoutez, puis répétez. Ce i ne se prononce pas comme le i français."
+    },
+    {
+      "id": "initial-c",
+      "kind": "group",
+      "hanzi": "",
+      "pinyin": "cī",
+      "fr": "c + i",
+      "note": "Une syllabe d’entraînement : écoutez, puis répétez. Ce i ne se prononce pas comme le i français."
+    },
+    {
+      "id": "initial-s",
+      "kind": "group",
+      "hanzi": "",
+      "pinyin": "sī",
+      "fr": "s + i",
+      "note": "Une syllabe d’entraînement : écoutez, puis répétez. Ce i ne se prononce pas comme le i français."
+    },
+    {
+      "id": "bo-po",
+      "kind": "drill",
+      "hanzi": "",
+      "pinyin": "bō · pō",
+      "fr": "Syllabes d’entraînement · pas des mots à mémoriser",
+      "note": "Les deux sons sont sourds. b : peu de souffle ; p : souffle plus net. Le b mandarin n’est pas le b français."
+    },
+    {
+      "id": "de-te",
+      "kind": "drill",
+      "hanzi": "",
+      "pinyin": "dē · tē",
+      "fr": "Syllabes d’entraînement · pas des mots à mémoriser",
+      "note": "d : peu de souffle ; t : souffle plus net. Les lettres servent ici à s’entraîner, sans sens à apprendre."
+    },
+    {
+      "id": "ge-ke",
+      "kind": "drill",
+      "hanzi": "",
+      "pinyin": "gē · kē",
+      "fr": "Syllabes d’entraînement · pas des mots à mémoriser",
+      "note": "g : peu de souffle ; k : souffle plus net. L’arrière de la langue travaille dans les deux cas."
+    },
+    {
+      "id": "zi-ci",
+      "kind": "drill",
+      "hanzi": "",
+      "pinyin": "zī · cī",
+      "fr": "Syllabes d’entraînement · pas des mots à mémoriser",
+      "note": "z : affriquée avec peu de souffle ; c : affriquée avec plus de souffle. Le c ne se lit ni comme le c de café ni comme celui de cinéma."
+    },
+    {
+      "id": "qi",
+      "kind": "word",
+      "hanzi": "七",
+      "pinyin": "qī",
+      "fr": "sept",
+      "note": "q comporte un souffle net. La partie avant de la langue se rapproche du palais ; la pointe reste vers les dents du bas."
+    },
+    {
+      "id": "si",
+      "kind": "word",
+      "hanzi": "四",
+      "pinyin": "sì",
+      "fr": "quatre",
+      "note": "Pointe de la langue vers les dents du bas ; laissez passer l’air dans un passage étroit."
+    },
+    {
+      "id": "shi",
+      "kind": "word",
+      "hanzi": "十",
+      "pinyin": "shí",
+      "fr": "dix",
+      "note": "Pour sh, la pointe de la langue est relevée vers la région située derrière les alvéoles, sans fermer le passage de l’air."
+    },
+    {
+      "id": "ge",
+      "kind": "word",
+      "hanzi": "哥",
+      "pinyin": "gē",
+      "fr": "grand frère",
+      "note": "Retrouvez le g avec peu de souffle. Un seul caractère peut ici former un mot."
+    }
+  ],
+  "sections": [
+    {
+      "id": "groups",
+      "title": "Son par son",
+      "heading": "Une syllabe à la fois",
+      "description": "Écoutez un son, répétez-le, puis enregistrez-vous. Chaque carte associe une initiale à une finale ; d’autres combinaisons existent.",
+      "itemIds": [
+        "initial-b",
+        "initial-p",
+        "initial-m",
+        "initial-f",
+        "initial-d",
+        "initial-t",
+        "initial-n",
+        "initial-l",
+        "initial-g",
+        "initial-k",
+        "initial-h",
+        "initial-j",
+        "initial-q",
+        "initial-x",
+        "initial-zh",
+        "initial-ch",
+        "initial-sh",
+        "initial-r",
+        "initial-z",
+        "initial-c",
+        "initial-s"
+      ]
+    },
+    {
+      "id": "contrasts",
+      "title": "Les contrastes",
+      "heading": "Sentir la différence",
+      "description": "Gardez le même ton dans chaque paire. Placez la main devant la bouche pour sentir le souffle, sans forcer.",
+      "itemIds": [
+        "bo-po",
+        "de-te",
+        "ge-ke",
+        "zi-ci",
+        "qi",
+        "si",
+        "shi",
+        "ge"
+      ]
+    },
+    {
+      "id": "video",
+      "title": "Avec la vidéo",
+      "heading": "Lire, écouter, recommencer",
+      "description": "Essayez d’abord de lire une ligne, puis écoutez la vidéo et répétez. Ne cherchez pas à suivre toute la vidéo d’un seul coup.",
+      "itemIds": [],
+      "video": true
+    }
+  ]
+}

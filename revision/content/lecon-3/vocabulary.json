@@ -1,0 +1,246 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "bo-po",
+      "kind": "drill",
+      "hanzi": "",
+      "pinyin": "bō · pō",
+      "fr": "Syllabes d’entraînement · pas des mots à mémoriser",
+      "note": "b : peu de souffle ; p : souffle plus net. N’ajoutez pas un e à la fin."
+    },
+    {
+      "id": "de-te",
+      "kind": "drill",
+      "hanzi": "",
+      "pinyin": "dē · tē",
+      "fr": "Syllabes d’entraînement · pas des mots à mémoriser",
+      "note": "Même ton, même finale : seule l’initiale change. 得 dé et 特 tè ne feraient pas une paire au même ton."
+    },
+    {
+      "id": "zi-ci",
+      "kind": "drill",
+      "hanzi": "",
+      "pinyin": "zī · cī",
+      "fr": "Syllabes d’entraînement · pas des mots à mémoriser",
+      "note": "Pour c, gardez la brève fermeture suivie du frottement et ajoutez un souffle net."
+    },
+    {
+      "id": "qi-chi",
+      "kind": "drill",
+      "hanzi": "",
+      "pinyin": "qī · chī",
+      "fr": "Syllabes d’entraînement · pas des mots à mémoriser",
+      "note": "Les deux sont aspirés. q : pointe vers le bas, partie avant de la langue vers le palais ; ch : pointe relevée plus en arrière."
+    },
+    {
+      "id": "si-shi",
+      "kind": "drill",
+      "hanzi": "",
+      "pinyin": "sī · shī",
+      "fr": "Syllabes d’entraînement · pas des mots à mémoriser",
+      "note": "s : pointe vers le bas ; sh : pointe relevée plus en arrière, avec un passage pour l’air. Le i change aussi."
+    },
+    {
+      "id": "zi-zhi",
+      "kind": "drill",
+      "hanzi": "",
+      "pinyin": "zī · zhī",
+      "fr": "Syllabes d’entraînement · pas des mots à mémoriser",
+      "note": "z : articulation plus en avant ; zh : pointe relevée plus en arrière. Le i ne se prononce pas comme le i français dans ces séries."
+    },
+    {
+      "id": "ma-4",
+      "kind": "tone",
+      "hanzi": "骂",
+      "pinyin": "mà",
+      "fr": "gronder / insulter",
+      "note": "Écoutez le quatrième ton dans la voix réelle de Xinyi, puis essayez de retrouver le mouvement descendant.",
+      "tone": 4
+    },
+    {
+      "id": "si",
+      "kind": "fourth",
+      "hanzi": "四",
+      "pinyin": "sì",
+      "fr": "quatre",
+      "note": "Un quatrième ton : haut → bas."
+    },
+    {
+      "id": "shi",
+      "kind": "fourth",
+      "hanzi": "是",
+      "pinyin": "shì",
+      "fr": "être",
+      "note": "Même ton que sì ; l’initiale et la réalisation du i changent."
+    },
+    {
+      "id": "zi",
+      "kind": "fourth",
+      "hanzi": "字",
+      "pinyin": "zì",
+      "fr": "caractère écrit",
+      "note": "Un caractère écrit : 字. Un mot peut comporter un ou plusieurs caractères."
+    },
+    {
+      "id": "ci",
+      "kind": "fourth",
+      "hanzi": "次",
+      "pinyin": "cì",
+      "fr": "fois",
+      "note": "Retrouvez le souffle du c et la descente du quatrième ton."
+    },
+    {
+      "id": "qu",
+      "kind": "fourth",
+      "hanzi": "去",
+      "pinyin": "qù",
+      "fr": "aller",
+      "note": "Après q, le u écrit représente ici ü : lèvres arrondies et langue vers l’avant."
+    },
+    {
+      "id": "da",
+      "kind": "fourth",
+      "hanzi": "大",
+      "pinyin": "dà",
+      "fr": "grand / grande",
+      "note": "d avec peu de souffle ; puis une descente nette."
+    },
+    {
+      "id": "nihao",
+      "kind": "greeting",
+      "hanzi": "你好",
+      "pinyin": "nǐ hǎo",
+      "fr": "bonjour",
+      "note": "Le pinyin garde les tons de base. À l’oral, le premier troisième ton devient habituellement montant devant le suivant."
+    },
+    {
+      "id": "ninhao",
+      "kind": "greeting",
+      "hanzi": "您好",
+      "pinyin": "nín hǎo",
+      "fr": "bonjour · formule plus polie",
+      "note": "Pour s’adresser poliment à une personne."
+    },
+    {
+      "id": "laoshi",
+      "kind": "greeting",
+      "hanzi": "老师",
+      "pinyin": "lǎoshī",
+      "fr": "enseignant / enseignante",
+      "note": "Un mot de deux caractères. Ce mot seul désigne une personne ; ajoutez 好 pour la saluer."
+    },
+    {
+      "id": "laoshihao",
+      "kind": "greeting",
+      "hanzi": "老师好",
+      "pinyin": "Lǎoshī hǎo",
+      "fr": "Bonjour ! · à son enseignant",
+      "note": "Une courte salutation adressée à votre enseignant ou enseignante."
+    },
+    {
+      "id": "xiexie",
+      "kind": "greeting",
+      "hanzi": "谢谢",
+      "pinyin": "xièxie",
+      "fr": "merci",
+      "note": "Quatrième ton sur xiè, puis xie léger, sans marque de ton."
+    },
+    {
+      "id": "zaijian",
+      "kind": "greeting",
+      "hanzi": "再见",
+      "pinyin": "zàijiàn",
+      "fr": "au revoir",
+      "note": "Deux quatrièmes tons ; la première descente peut être plus courte dans la parole naturelle."
+    },
+    {
+      "id": "zaoshanghao",
+      "kind": "greeting",
+      "hanzi": "早上好",
+      "pinyin": "zǎoshang hǎo",
+      "fr": "bonjour · le matin",
+      "note": "shang est léger dans la prononciation courante présentée ici."
+    },
+    {
+      "id": "xiawuhao",
+      "kind": "greeting",
+      "hanzi": "下午好",
+      "pinyin": "xiàwǔ hǎo",
+      "fr": "bonjour · l’après-midi",
+      "note": "En français, on dit bonjour en arrivant l’après-midi. Bon après-midi s’emploie plutôt au moment de partir."
+    },
+    {
+      "id": "wanshanghao",
+      "kind": "greeting",
+      "hanzi": "晚上好",
+      "pinyin": "wǎnshang hǎo",
+      "fr": "bonsoir",
+      "note": "Pour saluer le soir ; shang est léger dans cette prononciation."
+    },
+    {
+      "id": "dazi",
+      "kind": "reading",
+      "hanzi": "大字",
+      "pinyin": "dàzì",
+      "fr": "gros caractères"
+    },
+    {
+      "id": "sici",
+      "kind": "reading",
+      "hanzi": "四次",
+      "pinyin": "sì cì",
+      "fr": "quatre fois"
+    }
+  ],
+  "sections": [
+    {
+      "id": "contrasts",
+      "title": "Les contrastes",
+      "heading": "Une différence à la fois",
+      "description": "Lisez chaque paire au premier ton pour vous concentrer sur les consonnes. Faites deux essais, puis réécoutez votre prise.",
+      "itemIds": [
+        "bo-po",
+        "de-te",
+        "zi-ci",
+        "qi-chi",
+        "si-shi",
+        "zi-zhi"
+      ]
+    },
+    {
+      "id": "fourth",
+      "title": "Le quatrième ton",
+      "heading": "Une voix qui descend",
+      "description": "Commencez assez haut, dans une zone confortable, puis descendez nettement. Pas besoin de crier ni de prendre une voix en colère.",
+      "itemIds": [
+        "ma-4",
+        "si",
+        "shi",
+        "zi",
+        "ci",
+        "qu",
+        "da"
+      ]
+    },
+    {
+      "id": "greetings",
+      "title": "Des mots aux phrases",
+      "heading": "Lire pour dire quelque chose",
+      "description": "Repérez les syllabes, lisez le mot entier, puis utilisez-le dans une courte réplique. Les traductions donnent le sens de l’expression entière.",
+      "itemIds": [
+        "nihao",
+        "ninhao",
+        "laoshi",
+        "laoshihao",
+        "xiexie",
+        "zaijian",
+        "zaoshanghao",
+        "xiawuhao",
+        "wanshanghao",
+        "dazi",
+        "sici"
+      ]
+    }
+  ]
+}

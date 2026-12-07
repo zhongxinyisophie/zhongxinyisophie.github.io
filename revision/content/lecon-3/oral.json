@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "laoshi-ninhao",
+      "kind": "reading",
+      "hanzi": "老师，您好。",
+      "pinyin": "Lǎoshī, nín hǎo.",
+      "fr": "Bonjour ! · à son enseignant, formule polie"
+    },
+    {
+      "id": "xiexie-laoshi",
+      "kind": "reading",
+      "hanzi": "谢谢，老师。",
+      "pinyin": "Xièxie, lǎoshī.",
+      "fr": "Merci ! · à son enseignant"
+    },
+    {
+      "id": "laoshi-zaijian",
+      "kind": "reading",
+      "hanzi": "老师，再见。",
+      "pinyin": "Lǎoshī, zàijiàn.",
+      "fr": "Au revoir ! · à son enseignant"
+    }
+  ],
+  "sections": [
+    {
+      "id": "greetings",
+      "title": "Des mots aux phrases",
+      "heading": "Lire pour dire quelque chose",
+      "description": "Repérez les syllabes, lisez le mot entier, puis utilisez-le dans une courte réplique. Les traductions donnent le sens de l’expression entière.",
+      "ladder": true,
+      "itemIds": [
+        "laoshi-ninhao",
+        "xiexie-laoshi",
+        "laoshi-zaijian",
+        "nihao",
+        "ninhao",
+        "laoshi",
+        "laoshihao",
+        "xiexie",
+        "zaijian",
+        "zaoshanghao",
+        "xiawuhao",
+        "wanshanghao",
+        "dazi",
+        "sici"
+      ]
+    },
+    {
+      "id": "scenes",
+      "title": "En situation",
+      "heading": "Choisir une réplique",
+      "description": "Lisez la situation, choisissez une réponse, puis dites-la sans regarder le pinyin.",
+      "itemIds": []
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "l3-s1",
+      "prompt": "Il est 19 heures. Vous arrivez et saluez une personne. Choisissez la formule qui mentionne le moment de la journée.",
+      "options": [
+        "zaoshanghao",
+        "xiawuhao",
+        "wanshanghao"
+      ],
+      "answer": "wanshanghao",
+      "explanation": "晚上好 wǎnshang hǎo : bonsoir."
+    },
+    {
+      "id": "l3-s2",
+      "prompt": "Votre enseignante vous rend un document et vous aide à le ranger. Vous la remerciez.",
+      "options": [
+        "xiexie",
+        "zaijian",
+        "laoshihao"
+      ],
+      "answer": "xiexie",
+      "explanation": "谢谢 xièxie : merci. La seconde syllabe est légère."
+    },
+    {
+      "id": "l3-s3",
+      "prompt": "Vous partez à la fin du cours. Que dites-vous ?",
+      "options": [
+        "nihao",
+        "zaijian",
+        "wanshanghao"
+      ],
+      "answer": "zaijian",
+      "explanation": "再见 zàijiàn : au revoir. Vous pouvez aussi dire 老师，再见 : au revoir à votre enseignante."
+    },
+    {
+      "id": "l3-s4",
+      "prompt": "Quel caractère signifie « caractère écrit » ?",
+      "options": [
+        "zi",
+        "si",
+        "ci"
+      ],
+      "answer": "zi",
+      "explanation": "字 zì : caractère écrit. 四 sì : quatre ; 次 cì : fois."
+    },
+    {
+      "id": "l3-s5",
+      "prompt": "Quelle expression contient une syllabe légère, sans marque de ton ?",
+      "options": [
+        "xiexie",
+        "zaijian",
+        "ninhao"
+      ],
+      "answer": "xiexie",
+      "explanation": "谢谢 xièxie : xiè au quatrième ton, puis xie au ton neutre."
+    }
+  ]
+}

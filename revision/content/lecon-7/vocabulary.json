@@ -1,0 +1,553 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "number-0",
+      "kind": "number",
+      "hanzi": "零",
+      "pinyin": "líng",
+      "fr": "0 · zéro"
+    },
+    {
+      "id": "number-1",
+      "kind": "number",
+      "hanzi": "一",
+      "pinyin": "yī",
+      "fr": "1 · un"
+    },
+    {
+      "id": "number-2",
+      "kind": "number",
+      "hanzi": "二",
+      "pinyin": "èr",
+      "fr": "2 · deux"
+    },
+    {
+      "id": "number-3",
+      "kind": "number",
+      "hanzi": "三",
+      "pinyin": "sān",
+      "fr": "3 · trois"
+    },
+    {
+      "id": "number-4",
+      "kind": "number",
+      "hanzi": "四",
+      "pinyin": "sì",
+      "fr": "4 · quatre"
+    },
+    {
+      "id": "number-5",
+      "kind": "number",
+      "hanzi": "五",
+      "pinyin": "wǔ",
+      "fr": "5 · cinq"
+    },
+    {
+      "id": "number-6",
+      "kind": "number",
+      "hanzi": "六",
+      "pinyin": "liù",
+      "fr": "6 · six"
+    },
+    {
+      "id": "number-7",
+      "kind": "number",
+      "hanzi": "七",
+      "pinyin": "qī",
+      "fr": "7 · sept"
+    },
+    {
+      "id": "number-8",
+      "kind": "number",
+      "hanzi": "八",
+      "pinyin": "bā",
+      "fr": "8 · huit"
+    },
+    {
+      "id": "number-9",
+      "kind": "number",
+      "hanzi": "九",
+      "pinyin": "jiǔ",
+      "fr": "9 · neuf"
+    },
+    {
+      "id": "number-10",
+      "kind": "number",
+      "hanzi": "十",
+      "pinyin": "shí",
+      "fr": "10 · dix"
+    },
+    {
+      "id": "number-11",
+      "kind": "number",
+      "hanzi": "十一",
+      "pinyin": "shíyī",
+      "fr": "11 · onze"
+    },
+    {
+      "id": "number-12",
+      "kind": "number",
+      "hanzi": "十二",
+      "pinyin": "shí’èr",
+      "fr": "12 · douze"
+    },
+    {
+      "id": "number-13",
+      "kind": "number",
+      "hanzi": "十三",
+      "pinyin": "shísān",
+      "fr": "13 · treize"
+    },
+    {
+      "id": "number-14",
+      "kind": "number",
+      "hanzi": "十四",
+      "pinyin": "shísì",
+      "fr": "14 · quatorze"
+    },
+    {
+      "id": "number-15",
+      "kind": "number",
+      "hanzi": "十五",
+      "pinyin": "shíwǔ",
+      "fr": "15 · quinze"
+    },
+    {
+      "id": "number-16",
+      "kind": "number",
+      "hanzi": "十六",
+      "pinyin": "shíliù",
+      "fr": "16 · seize"
+    },
+    {
+      "id": "number-17",
+      "kind": "number",
+      "hanzi": "十七",
+      "pinyin": "shíqī",
+      "fr": "17 · dix-sept"
+    },
+    {
+      "id": "number-18",
+      "kind": "number",
+      "hanzi": "十八",
+      "pinyin": "shíbā",
+      "fr": "18 · dix-huit"
+    },
+    {
+      "id": "number-19",
+      "kind": "number",
+      "hanzi": "十九",
+      "pinyin": "shíjiǔ",
+      "fr": "19 · dix-neuf"
+    },
+    {
+      "id": "number-20",
+      "kind": "number",
+      "hanzi": "二十",
+      "pinyin": "èrshí",
+      "fr": "20 · vingt"
+    },
+    {
+      "id": "number-30",
+      "kind": "number",
+      "hanzi": "三十",
+      "pinyin": "sānshí",
+      "fr": "30 · trente"
+    },
+    {
+      "id": "number-40",
+      "kind": "number",
+      "hanzi": "四十",
+      "pinyin": "sìshí",
+      "fr": "40 · quarante"
+    },
+    {
+      "id": "number-50",
+      "kind": "number",
+      "hanzi": "五十",
+      "pinyin": "wǔshí",
+      "fr": "50 · cinquante"
+    },
+    {
+      "id": "number-60",
+      "kind": "number",
+      "hanzi": "六十",
+      "pinyin": "liùshí",
+      "fr": "60 · soixante"
+    },
+    {
+      "id": "number-70",
+      "kind": "number",
+      "hanzi": "七十",
+      "pinyin": "qīshí",
+      "fr": "70 · soixante-dix"
+    },
+    {
+      "id": "number-80",
+      "kind": "number",
+      "hanzi": "八十",
+      "pinyin": "bāshí",
+      "fr": "80 · quatre-vingts"
+    },
+    {
+      "id": "number-90",
+      "kind": "number",
+      "hanzi": "九十",
+      "pinyin": "jiǔshí",
+      "fr": "90 · quatre-vingt-dix"
+    },
+    {
+      "id": "number-100",
+      "kind": "number",
+      "hanzi": "一百",
+      "pinyin": "yì bǎi",
+      "fr": "100 · cent",
+      "note": "Dans 一百, 一 se prononce yì : yì bǎi."
+    },
+    {
+      "id": "number-combo-0",
+      "kind": "number",
+      "hanzi": "二十一",
+      "pinyin": "èrshíyī",
+      "fr": "21 · vingt et un"
+    },
+    {
+      "id": "number-combo-1",
+      "kind": "number",
+      "hanzi": "二十八",
+      "pinyin": "èrshíbā",
+      "fr": "28 · vingt-huit"
+    },
+    {
+      "id": "number-combo-2",
+      "kind": "number",
+      "hanzi": "三十五",
+      "pinyin": "sānshíwǔ",
+      "fr": "35 · trente-cinq"
+    },
+    {
+      "id": "number-combo-3",
+      "kind": "number",
+      "hanzi": "四十六",
+      "pinyin": "sìshíliù",
+      "fr": "46 · quarante-six"
+    },
+    {
+      "id": "number-combo-4",
+      "kind": "number",
+      "hanzi": "七十二",
+      "pinyin": "qīshí’èr",
+      "fr": "72 · soixante-douze"
+    },
+    {
+      "id": "number-combo-5",
+      "kind": "number",
+      "hanzi": "九十九",
+      "pinyin": "jiǔshíjiǔ",
+      "fr": "99 · quatre-vingt-dix-neuf"
+    },
+    {
+      "id": "year-0",
+      "kind": "year",
+      "hanzi": "一九九五年",
+      "pinyin": "yī jiǔ jiǔ wǔ nián",
+      "fr": "1995年 · année",
+      "note": "Pour les années, lisez les chiffres un par un, puis ajoutez 年 nián."
+    },
+    {
+      "id": "year-1",
+      "kind": "year",
+      "hanzi": "二零零零年",
+      "pinyin": "èr líng líng líng nián",
+      "fr": "2000年 · année",
+      "note": "Pour les années, lisez les chiffres un par un, puis ajoutez 年 nián."
+    },
+    {
+      "id": "year-2",
+      "kind": "year",
+      "hanzi": "二零二六年",
+      "pinyin": "èr líng èr liù nián",
+      "fr": "2026年 · année",
+      "note": "Pour les années, lisez les chiffres un par un, puis ajoutez 年 nián."
+    },
+    {
+      "id": "year-3",
+      "kind": "year",
+      "hanzi": "二零二七年",
+      "pinyin": "èr líng èr qī nián",
+      "fr": "2027年 · année",
+      "note": "Pour les années, lisez les chiffres un par un, puis ajoutez 年 nián."
+    },
+    {
+      "id": "month-1",
+      "kind": "month",
+      "hanzi": "一月",
+      "pinyin": "yī yuè",
+      "fr": "janvier"
+    },
+    {
+      "id": "month-2",
+      "kind": "month",
+      "hanzi": "二月",
+      "pinyin": "èr yuè",
+      "fr": "février"
+    },
+    {
+      "id": "month-3",
+      "kind": "month",
+      "hanzi": "三月",
+      "pinyin": "sān yuè",
+      "fr": "mars"
+    },
+    {
+      "id": "month-4",
+      "kind": "month",
+      "hanzi": "四月",
+      "pinyin": "sì yuè",
+      "fr": "avril"
+    },
+    {
+      "id": "month-5",
+      "kind": "month",
+      "hanzi": "五月",
+      "pinyin": "wǔ yuè",
+      "fr": "mai"
+    },
+    {
+      "id": "month-6",
+      "kind": "month",
+      "hanzi": "六月",
+      "pinyin": "liù yuè",
+      "fr": "juin"
+    },
+    {
+      "id": "month-7",
+      "kind": "month",
+      "hanzi": "七月",
+      "pinyin": "qī yuè",
+      "fr": "juillet"
+    },
+    {
+      "id": "month-8",
+      "kind": "month",
+      "hanzi": "八月",
+      "pinyin": "bā yuè",
+      "fr": "août"
+    },
+    {
+      "id": "month-9",
+      "kind": "month",
+      "hanzi": "九月",
+      "pinyin": "jiǔ yuè",
+      "fr": "septembre"
+    },
+    {
+      "id": "month-10",
+      "kind": "month",
+      "hanzi": "十月",
+      "pinyin": "shí yuè",
+      "fr": "octobre"
+    },
+    {
+      "id": "month-11",
+      "kind": "month",
+      "hanzi": "十一月",
+      "pinyin": "shíyī yuè",
+      "fr": "novembre"
+    },
+    {
+      "id": "month-12",
+      "kind": "month",
+      "hanzi": "十二月",
+      "pinyin": "shí’èr yuè",
+      "fr": "décembre"
+    },
+    {
+      "id": "day-0",
+      "kind": "date",
+      "hanzi": "一号",
+      "pinyin": "yī hào",
+      "fr": "le 1er",
+      "note": "号 hào est courant à l’oral ; 日 rì est fréquent à l’écrit ou dans un contexte formel."
+    },
+    {
+      "id": "day-1",
+      "kind": "date",
+      "hanzi": "二号",
+      "pinyin": "èr hào",
+      "fr": "le 2",
+      "note": "号 hào est courant à l’oral ; 日 rì est fréquent à l’écrit ou dans un contexte formel."
+    },
+    {
+      "id": "day-2",
+      "kind": "date",
+      "hanzi": "十五号",
+      "pinyin": "shíwǔ hào",
+      "fr": "le 15",
+      "note": "号 hào est courant à l’oral ; 日 rì est fréquent à l’écrit ou dans un contexte formel."
+    },
+    {
+      "id": "day-3",
+      "kind": "date",
+      "hanzi": "二十一号",
+      "pinyin": "èrshíyī hào",
+      "fr": "le 21",
+      "note": "号 hào est courant à l’oral ; 日 rì est fréquent à l’écrit ou dans un contexte formel."
+    },
+    {
+      "id": "day-4",
+      "kind": "date",
+      "hanzi": "三十一号",
+      "pinyin": "sānshíyī hào",
+      "fr": "le 31",
+      "note": "号 hào est courant à l’oral ; 日 rì est fréquent à l’écrit ou dans un contexte formel."
+    },
+    {
+      "id": "weekday-0",
+      "kind": "weekday",
+      "hanzi": "星期一",
+      "pinyin": "xīngqīyī",
+      "fr": "lundi"
+    },
+    {
+      "id": "weekday-1",
+      "kind": "weekday",
+      "hanzi": "星期二",
+      "pinyin": "xīngqī’èr",
+      "fr": "mardi"
+    },
+    {
+      "id": "weekday-2",
+      "kind": "weekday",
+      "hanzi": "星期三",
+      "pinyin": "xīngqīsān",
+      "fr": "mercredi"
+    },
+    {
+      "id": "weekday-3",
+      "kind": "weekday",
+      "hanzi": "星期四",
+      "pinyin": "xīngqīsì",
+      "fr": "jeudi"
+    },
+    {
+      "id": "weekday-4",
+      "kind": "weekday",
+      "hanzi": "星期五",
+      "pinyin": "xīngqīwǔ",
+      "fr": "vendredi"
+    },
+    {
+      "id": "weekday-5",
+      "kind": "weekday",
+      "hanzi": "星期六",
+      "pinyin": "xīngqīliù",
+      "fr": "samedi"
+    },
+    {
+      "id": "weekday-6",
+      "kind": "weekday",
+      "hanzi": "星期日",
+      "pinyin": "xīngqīrì",
+      "fr": "dimanche"
+    },
+    {
+      "id": "weekday-7",
+      "kind": "weekday",
+      "hanzi": "星期天",
+      "pinyin": "xīngqītiān",
+      "fr": "dimanche"
+    }
+  ],
+  "sections": [
+    {
+      "id": "numbers",
+      "title": "Les nombres",
+      "heading": "De 0 à 100",
+      "description": "Commencez par 0–10, puis les dizaines et les combinaisons. Travaillez par petits groupes.",
+      "itemIds": [
+        "number-0",
+        "number-1",
+        "number-2",
+        "number-3",
+        "number-4",
+        "number-5",
+        "number-6",
+        "number-7",
+        "number-8",
+        "number-9",
+        "number-10",
+        "number-11",
+        "number-12",
+        "number-13",
+        "number-14",
+        "number-15",
+        "number-16",
+        "number-17",
+        "number-18",
+        "number-19",
+        "number-20",
+        "number-30",
+        "number-40",
+        "number-50",
+        "number-60",
+        "number-70",
+        "number-80",
+        "number-90",
+        "number-100",
+        "number-combo-0",
+        "number-combo-1",
+        "number-combo-2",
+        "number-combo-3",
+        "number-combo-4",
+        "number-combo-5"
+      ]
+    },
+    {
+      "id": "calendar",
+      "title": "Années et mois",
+      "heading": "Du nombre au calendrier",
+      "description": "Une année se lit chiffre par chiffre. Pour le mois, ajoutez 月 yuè au nombre.",
+      "itemIds": [
+        "year-0",
+        "year-1",
+        "year-2",
+        "year-3",
+        "month-1",
+        "month-2",
+        "month-3",
+        "month-4",
+        "month-5",
+        "month-6",
+        "month-7",
+        "month-8",
+        "month-9",
+        "month-10",
+        "month-11",
+        "month-12"
+      ]
+    },
+    {
+      "id": "dates",
+      "title": "Dates et jours",
+      "heading": "Lire une date et un jour de la semaine",
+      "description": "Distinguez le jour du mois, avec 号 ou 日, et le jour de la semaine, avec 星期.",
+      "itemIds": [
+        "day-0",
+        "day-1",
+        "day-2",
+        "day-3",
+        "day-4",
+        "weekday-0",
+        "weekday-1",
+        "weekday-2",
+        "weekday-3",
+        "weekday-4",
+        "weekday-5",
+        "weekday-6",
+        "weekday-7"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "items": [],
+  "sections": [
+    {
+      "id": "greetings",
+      "title": "Les salutations",
+      "heading": "Les salutations",
+      "description": "Écoutez l’expression entière.",
+      "itemIds": [
+        "xiexie",
+        "nihao",
+        "zaijian"
+      ]
+    },
+    {
+      "id": "scenes",
+      "title": "En situation",
+      "heading": "En situation",
+      "description": "Choisissez une réponse.",
+      "itemIds": []
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "scene-1",
+      "prompt": "Vous entrez dans la salle et vous saluez votre professeur.",
+      "answer": "nihao",
+      "explanation": "Vous commencez la rencontre : 你好 signifie bonjour."
+    },
+    {
+      "id": "scene-2",
+      "prompt": "Une personne vous prête un stylo. Que lui dites-vous ?",
+      "answer": "xiexie",
+      "explanation": "Vous remerciez la personne pour son aide : 谢谢."
+    },
+    {
+      "id": "scene-3",
+      "prompt": "Le cours se termine et vous quittez la salle.",
+      "answer": "zaijian",
+      "explanation": "Vous prenez congé : 再见 signifie au revoir."
+    },
+    {
+      "id": "scene-4",
+      "prompt": "Vous arrivez dans une boutique et vous saluez la vendeuse.",
+      "answer": "nihao",
+      "explanation": "Au début de cet échange, vous pouvez dire 你好."
+    },
+    {
+      "id": "scene-5",
+      "prompt": "Votre amie vous aide à porter votre sac.",
+      "answer": "xiexie",
+      "explanation": "Pour remercier votre amie de son aide, dites 谢谢."
+    },
+    {
+      "id": "scene-6",
+      "prompt": "Vous terminez un appel et vous dites au revoir.",
+      "answer": "zaijian",
+      "explanation": "À la fin de l’appel, vous pouvez dire 再见."
+    }
+  ]
+}

@@ -1,0 +1,431 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "origine-fr",
+      "kind": "modele",
+      "hanzi": "我来自法国。",
+      "pinyin": "Wǒ láizì Fǎguó.",
+      "fr": "Je viens de France.",
+      "note": "Gardez 我来自 ; changez seulement le pays.",
+      "flag": "fr"
+    },
+    {
+      "id": "origine-cn",
+      "kind": "modele",
+      "hanzi": "我来自中国。",
+      "pinyin": "Wǒ láizì Zhōngguó.",
+      "fr": "Je viens de Chine.",
+      "note": "Gardez 我来自 ; changez seulement le pays.",
+      "flag": "cn"
+    },
+    {
+      "id": "origine-us",
+      "kind": "modele",
+      "hanzi": "我来自美国。",
+      "pinyin": "Wǒ láizì Měiguó.",
+      "fr": "Je viens des États-Unis.",
+      "note": "Gardez 我来自 ; changez seulement le pays.",
+      "flag": "us"
+    },
+    {
+      "id": "origine-gb",
+      "kind": "modele",
+      "hanzi": "我来自英国。",
+      "pinyin": "Wǒ láizì Yīngguó.",
+      "fr": "Je viens du Royaume-Uni.",
+      "note": "Gardez 我来自 ; changez seulement le pays.",
+      "flag": "gb"
+    },
+    {
+      "id": "origine-de",
+      "kind": "modele",
+      "hanzi": "我来自德国。",
+      "pinyin": "Wǒ láizì Déguó.",
+      "fr": "Je viens d’Allemagne.",
+      "note": "Gardez 我来自 ; changez seulement le pays.",
+      "flag": "de"
+    },
+    {
+      "id": "origine-jp",
+      "kind": "modele",
+      "hanzi": "我来自日本。",
+      "pinyin": "Wǒ láizì Rìběn.",
+      "fr": "Je viens du Japon.",
+      "note": "Gardez 我来自 ; changez seulement le pays.",
+      "flag": "jp"
+    },
+    {
+      "id": "question-origine",
+      "kind": "echange",
+      "hanzi": "你来自哪里？",
+      "pinyin": "Nǐ láizì nǎlǐ?",
+      "fr": "D’où viens-tu ?",
+      "note": "哪里 signifie « où ». Écoutez la question en classe, puis répondez sans lire."
+    },
+    {
+      "id": "reponse-origine",
+      "kind": "echange",
+      "hanzi": "我来自法国。你呢？",
+      "pinyin": "Wǒ láizì Fǎguó. Nǐ ne?",
+      "fr": "Je viens de France. Et toi ?",
+      "note": ""
+    },
+    {
+      "id": "question-nom",
+      "kind": "echange",
+      "hanzi": "你叫什么名字？",
+      "pinyin": "Nǐ jiào shénme míngzi?",
+      "fr": "Comment tu t’appelles ?",
+      "note": ""
+    },
+    {
+      "id": "nationalite",
+      "kind": "echange",
+      "hanzi": "我是法国人。",
+      "pinyin": "Wǒ shì Fǎguó rén.",
+      "fr": "Je suis français.",
+      "note": "L’origine et la nationalité peuvent être différentes. Répondez selon les faits."
+    },
+    {
+      "id": "presentation",
+      "kind": "echange",
+      "hanzi": "你好！我叫 Clément。我来自法国。你呢？",
+      "pinyin": "Nǐ hǎo! Wǒ jiào Clément. Wǒ láizì Fǎguó. Nǐ ne?",
+      "fr": "Bonjour ! Je m’appelle Clément. Je viens de France. Et toi ?",
+      "note": "Utilisez vos vraies informations. Enregistrez-vous, puis essayez sans lire."
+    },
+    {
+      "id": "extra-korea",
+      "kind": "extension",
+      "hanzi": "我来自韩国。",
+      "pinyin": "Wǒ láizì Hánguó.",
+      "fr": "Je viens de Corée du Sud.",
+      "note": "Extension facultative : écoutez, puis remplacez le pays dans 我来自…"
+    },
+    {
+      "id": "extra-canada",
+      "kind": "extension",
+      "hanzi": "我来自加拿大。",
+      "pinyin": "Wǒ láizì Jiānádà.",
+      "fr": "Je viens du Canada.",
+      "note": "Extension facultative : écoutez, puis remplacez le pays dans 我来自…"
+    }
+  ],
+  "sections": [
+    {
+      "id": "drill",
+      "title": "Changer le pays",
+      "heading": "Une structure, plusieurs réponses",
+      "description": "Dites une phrase entière à partir du drapeau et du français. Ouvrez ensuite le modèle pour vérifier et vous enregistrer.",
+      "prompts": [
+        {
+          "cue": "la France",
+          "flag": "fr",
+          "answerId": "origine-fr"
+        },
+        {
+          "cue": "les États-Unis",
+          "flag": "us",
+          "answerId": "origine-us"
+        },
+        {
+          "cue": "le Japon",
+          "flag": "jp",
+          "answerId": "origine-jp"
+        },
+        {
+          "cue": "la Chine",
+          "flag": "cn",
+          "answerId": "origine-cn"
+        },
+        {
+          "cue": "l’Allemagne",
+          "flag": "de",
+          "answerId": "origine-de"
+        },
+        {
+          "cue": "le Royaume-Uni",
+          "flag": "gb",
+          "answerId": "origine-gb"
+        },
+        {
+          "cue": "la Corée du Sud · extension",
+          "answerId": "extra-korea"
+        },
+        {
+          "cue": "le Canada · extension",
+          "answerId": "extra-canada"
+        }
+      ],
+      "panels": [
+        {
+          "title": "我来自 + 地点 · Wǒ láizì + lieu",
+          "text": "我来自法国。 · Wǒ láizì Fǎguó. · Je viens de France. Gardez 我来自 ; remplacez seulement le pays. Faites un deuxième tour dans un autre ordre."
+        }
+      ],
+      "homework": "Faites deux tours. Au deuxième, cachez la réponse et le pinyin. Une phrase complète par pays.",
+      "itemIds": []
+    },
+    {
+      "id": "echange",
+      "title": "Questions et dialogue",
+      "heading": "Répondre et relancer",
+      "description": "Lisez les deux rôles, changez de rôle, puis utilisez vos informations.",
+      "dialogue": [
+        [
+          "Xinyi",
+          "你好！我叫 Xinyi。你呢？",
+          "Nǐ hǎo! Wǒ jiào Xinyi. Nǐ ne?",
+          "Bonjour ! Je m’appelle Xinyi. Et toi ?"
+        ],
+        [
+          "Clément",
+          "我叫 Clément。",
+          "Wǒ jiào Clément.",
+          "Je m’appelle Clément."
+        ],
+        [
+          "Xinyi",
+          "你来自哪里？",
+          "Nǐ láizì nǎlǐ?",
+          "D’où viens-tu ?"
+        ],
+        [
+          "Clément",
+          "我来自法国。你呢？",
+          "Wǒ láizì Fǎguó. Nǐ ne?",
+          "Je viens de France. Et toi ?"
+        ],
+        [
+          "Xinyi",
+          "我来自中国。",
+          "Wǒ láizì Zhōngguó.",
+          "Je viens de Chine."
+        ],
+        [
+          "Tous les deux",
+          "再见！",
+          "Zàijiàn!",
+          "Au revoir !"
+        ]
+      ],
+      "homework": "Pendant 10 à 15 minutes : retrouvez trois pays, répondez aux questions sans lire, puis enregistrez une vraie présentation et une question.",
+      "itemIds": [
+        "question-origine",
+        "reponse-origine",
+        "question-nom",
+        "nationalite",
+        "presentation"
+      ]
+    },
+    {
+      "id": "scenes",
+      "title": "Je vérifie",
+      "heading": "Choisir, puis parler",
+      "description": "Ces exercices sont écrits. Dites votre réponse avant de cliquer ; ils ne mesurent pas votre compréhension orale.",
+      "itemIds": []
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "l6-fr",
+      "prompt": "Rôle fictif : vous venez de France. Quelle phrase convient ?",
+      "choices": [
+        {
+          "id": "origine-fr",
+          "hanzi": "我来自法国。",
+          "pinyin": "Wǒ láizì Fǎguó."
+        },
+        {
+          "id": "origine-cn",
+          "hanzi": "我来自中国。",
+          "pinyin": "Wǒ láizì Zhōngguó."
+        },
+        {
+          "id": "origine-us",
+          "hanzi": "我来自美国。",
+          "pinyin": "Wǒ láizì Měiguó."
+        }
+      ],
+      "answer": "origine-fr",
+      "explanation": "我来自法国。 signifie « Je viens de France. »."
+    },
+    {
+      "id": "l6-cn",
+      "prompt": "Rôle fictif : vous venez de Chine. Quelle phrase convient ?",
+      "choices": [
+        {
+          "id": "origine-fr",
+          "hanzi": "我来自法国。",
+          "pinyin": "Wǒ láizì Fǎguó."
+        },
+        {
+          "id": "origine-cn",
+          "hanzi": "我来自中国。",
+          "pinyin": "Wǒ láizì Zhōngguó."
+        },
+        {
+          "id": "origine-us",
+          "hanzi": "我来自美国。",
+          "pinyin": "Wǒ láizì Měiguó."
+        }
+      ],
+      "answer": "origine-cn",
+      "explanation": "我来自中国。 signifie « Je viens de Chine. »."
+    },
+    {
+      "id": "l6-us",
+      "prompt": "Rôle fictif : vous venez des États-Unis. Quelle phrase convient ?",
+      "choices": [
+        {
+          "id": "origine-fr",
+          "hanzi": "我来自法国。",
+          "pinyin": "Wǒ láizì Fǎguó."
+        },
+        {
+          "id": "origine-cn",
+          "hanzi": "我来自中国。",
+          "pinyin": "Wǒ láizì Zhōngguó."
+        },
+        {
+          "id": "origine-us",
+          "hanzi": "我来自美国。",
+          "pinyin": "Wǒ láizì Měiguó."
+        }
+      ],
+      "answer": "origine-us",
+      "explanation": "我来自美国。 signifie « Je viens des États-Unis. »."
+    },
+    {
+      "id": "l6-gb",
+      "prompt": "Rôle fictif : vous venez du Royaume-Uni. Quelle phrase convient ?",
+      "choices": [
+        {
+          "id": "origine-fr",
+          "hanzi": "我来自法国。",
+          "pinyin": "Wǒ láizì Fǎguó."
+        },
+        {
+          "id": "origine-cn",
+          "hanzi": "我来自中国。",
+          "pinyin": "Wǒ láizì Zhōngguó."
+        },
+        {
+          "id": "origine-us",
+          "hanzi": "我来自美国。",
+          "pinyin": "Wǒ láizì Měiguó."
+        },
+        {
+          "id": "origine-gb",
+          "hanzi": "我来自英国。",
+          "pinyin": "Wǒ láizì Yīngguó."
+        }
+      ],
+      "answer": "origine-gb",
+      "explanation": "我来自英国。 signifie « Je viens du Royaume-Uni. »."
+    },
+    {
+      "id": "l6-de",
+      "prompt": "Rôle fictif : vous venez d’Allemagne. Quelle phrase convient ?",
+      "choices": [
+        {
+          "id": "origine-fr",
+          "hanzi": "我来自法国。",
+          "pinyin": "Wǒ láizì Fǎguó."
+        },
+        {
+          "id": "origine-cn",
+          "hanzi": "我来自中国。",
+          "pinyin": "Wǒ láizì Zhōngguó."
+        },
+        {
+          "id": "origine-us",
+          "hanzi": "我来自美国。",
+          "pinyin": "Wǒ láizì Měiguó."
+        },
+        {
+          "id": "origine-de",
+          "hanzi": "我来自德国。",
+          "pinyin": "Wǒ láizì Déguó."
+        }
+      ],
+      "answer": "origine-de",
+      "explanation": "我来自德国。 signifie « Je viens d’Allemagne. »."
+    },
+    {
+      "id": "l6-jp",
+      "prompt": "Rôle fictif : vous venez du Japon. Quelle phrase convient ?",
+      "choices": [
+        {
+          "id": "origine-fr",
+          "hanzi": "我来自法国。",
+          "pinyin": "Wǒ láizì Fǎguó."
+        },
+        {
+          "id": "origine-cn",
+          "hanzi": "我来自中国。",
+          "pinyin": "Wǒ láizì Zhōngguó."
+        },
+        {
+          "id": "origine-us",
+          "hanzi": "我来自美国。",
+          "pinyin": "Wǒ láizì Měiguó."
+        },
+        {
+          "id": "origine-jp",
+          "hanzi": "我来自日本。",
+          "pinyin": "Wǒ láizì Rìběn."
+        }
+      ],
+      "answer": "origine-jp",
+      "explanation": "我来自日本。 signifie « Je viens du Japon. »."
+    },
+    {
+      "id": "l6question",
+      "prompt": "Vous voulez demander à une personne d’où elle vient.",
+      "choices": [
+        {
+          "id": "origine",
+          "hanzi": "你来自哪里？",
+          "pinyin": "Nǐ láizì nǎlǐ?"
+        },
+        {
+          "id": "nom",
+          "hanzi": "你叫什么名字？",
+          "pinyin": "Nǐ jiào shénme míngzi?"
+        },
+        {
+          "id": "merci",
+          "hanzi": "谢谢！",
+          "pinyin": "Xièxie!"
+        }
+      ],
+      "answer": "origine",
+      "explanation": "你来自哪里？ demande l’origine."
+    },
+    {
+      "id": "l6relance",
+      "prompt": "Vous avez répondu : 我来自法国。 Comment renvoyer la question ?",
+      "choices": [
+        {
+          "id": "toi",
+          "hanzi": "你呢？",
+          "pinyin": "Nǐ ne?"
+        },
+        {
+          "id": "bye",
+          "hanzi": "再见！",
+          "pinyin": "Zàijiàn!"
+        },
+        {
+          "id": "prof",
+          "hanzi": "老师",
+          "pinyin": "lǎoshī"
+        }
+      ],
+      "answer": "toi",
+      "explanation": "Ajoutez 你呢？ pour dire « Et toi ? »."
+    }
+  ]
+}

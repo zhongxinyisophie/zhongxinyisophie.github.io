@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "drink-water",
+      "kind": "drink",
+      "hanzi": "喝水",
+      "pinyin": "hē shuǐ",
+      "fr": "boire de l’eau",
+      "image": "images/water.svg",
+      "imageAlt": "boire de l’eau"
+    },
+    {
+      "id": "drink-tea",
+      "kind": "drink",
+      "hanzi": "喝茶",
+      "pinyin": "hē chá",
+      "fr": "boire du thé",
+      "image": "images/tea.svg",
+      "imageAlt": "boire du thé"
+    },
+    {
+      "id": "drink-coffee",
+      "kind": "drink",
+      "hanzi": "喝咖啡",
+      "pinyin": "hē kāfēi",
+      "fr": "boire du café",
+      "image": "images/coffee.svg",
+      "imageAlt": "boire du café"
+    },
+    {
+      "id": "eat-apple",
+      "kind": "eat",
+      "hanzi": "吃苹果",
+      "pinyin": "chī píngguǒ",
+      "fr": "manger une pomme",
+      "image": "images/apple.svg",
+      "imageAlt": "manger une pomme"
+    },
+    {
+      "id": "eat-noodles",
+      "kind": "eat",
+      "hanzi": "吃面条",
+      "pinyin": "chī miàntiáo",
+      "fr": "manger des nouilles",
+      "image": "images/noodles.svg",
+      "imageAlt": "manger des nouilles"
+    },
+    {
+      "id": "eat-chinese",
+      "kind": "eat",
+      "hanzi": "吃中国菜",
+      "pinyin": "chī Zhōngguó cài",
+      "fr": "manger chinois",
+      "image": "flags/cn.svg",
+      "imageAlt": "manger chinois"
+    },
+    {
+      "id": "run",
+      "kind": "action",
+      "hanzi": "跑步",
+      "pinyin": "pǎobù",
+      "fr": "courir",
+      "image": "images/run.svg",
+      "imageAlt": "courir"
+    },
+    {
+      "id": "swim",
+      "kind": "action",
+      "hanzi": "游泳",
+      "pinyin": "yóuyǒng",
+      "fr": "nager",
+      "image": "images/swim.svg",
+      "imageAlt": "nager"
+    },
+    {
+      "id": "music",
+      "kind": "action",
+      "hanzi": "听音乐",
+      "pinyin": "tīng yīnyuè",
+      "fr": "écouter de la musique",
+      "image": "images/music.svg",
+      "imageAlt": "écouter de la musique"
+    },
+    {
+      "id": "movie",
+      "kind": "action",
+      "hanzi": "看电影",
+      "pinyin": "kàn diànyǐng",
+      "fr": "regarder un film",
+      "image": "images/movie.svg",
+      "imageAlt": "regarder un film"
+    },
+    {
+      "id": "rest",
+      "kind": "action",
+      "hanzi": "休息",
+      "pinyin": "xiūxi",
+      "fr": "se reposer",
+      "image": "images/rest.svg",
+      "imageAlt": "se reposer"
+    },
+    {
+      "id": "go-beijing",
+      "kind": "wish",
+      "hanzi": "去北京",
+      "pinyin": "qù Běijīng",
+      "fr": "aller à Pékin",
+      "image": "flags/cn.svg",
+      "imageAlt": "aller à Pékin"
+    },
+    {
+      "id": "go-china",
+      "kind": "wish",
+      "hanzi": "去中国",
+      "pinyin": "qù Zhōngguó",
+      "fr": "aller en Chine",
+      "image": "flags/cn.svg",
+      "imageAlt": "aller en Chine"
+    },
+    {
+      "id": "learn",
+      "kind": "wish",
+      "hanzi": "学中文",
+      "pinyin": "xué Zhōngwén",
+      "fr": "apprendre le chinois",
+      "image": "images/learn.svg",
+      "imageAlt": "apprendre le chinois"
+    },
+    {
+      "id": "speak",
+      "kind": "wish",
+      "hanzi": "说中文",
+      "pinyin": "shuō Zhōngwén",
+      "fr": "parler chinois",
+      "image": "images/speak.svg",
+      "imageAlt": "parler chinois"
+    }
+  ],
+  "sections": [
+    {
+      "id": "food",
+      "title": "Boire et manger",
+      "heading": "我想＋动作",
+      "description": "Wǒ xiǎng + action · J’ai envie de…",
+      "itemIds": [
+        "drink-water",
+        "drink-tea",
+        "drink-coffee",
+        "eat-apple",
+        "eat-noodles",
+        "eat-chinese"
+      ]
+    },
+    {
+      "id": "actions",
+      "title": "Les activités",
+      "heading": "Du goût à l’envie",
+      "description": "Réutilisez les activités de la leçon 9.",
+      "itemIds": [
+        "run",
+        "swim",
+        "music",
+        "movie",
+        "rest"
+      ]
+    },
+    {
+      "id": "wishes",
+      "title": "Mes envies",
+      "heading": "Je veux faire quoi ?",
+      "description": "Pour les lieux et le chinois, gardez aussi le repère en français.",
+      "itemIds": [
+        "go-beijing",
+        "go-china",
+        "learn",
+        "speak"
+      ]
+    }
+  ]
+}

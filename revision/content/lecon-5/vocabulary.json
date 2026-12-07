@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "bonjour",
+      "kind": "connu",
+      "hanzi": "你好！",
+      "pinyin": "Nǐ hǎo!",
+      "fr": "Bonjour !"
+    },
+    {
+      "id": "vous",
+      "kind": "connu",
+      "hanzi": "你们好！",
+      "pinyin": "Nǐmen hǎo!",
+      "fr": "Bonjour ! · à plusieurs personnes"
+    },
+    {
+      "id": "merci",
+      "kind": "connu",
+      "hanzi": "谢谢！",
+      "pinyin": "Xièxie!",
+      "fr": "Merci !"
+    },
+    {
+      "id": "revoir",
+      "kind": "connu",
+      "hanzi": "再见！",
+      "pinyin": "Zàijiàn!",
+      "fr": "Au revoir !"
+    },
+    {
+      "id": "prof",
+      "kind": "connu",
+      "hanzi": "老师",
+      "pinyin": "lǎoshī",
+      "fr": "professeur"
+    }
+  ],
+  "sections": [
+    {
+      "id": "connu",
+      "title": "Les expressions",
+      "heading": "Ce que je sais déjà dire",
+      "description": "Lisez, cachez les mots, puis retrouvez la formule adaptée.",
+      "itemIds": [
+        "bonjour",
+        "vous",
+        "merci",
+        "revoir",
+        "prof"
+      ]
+    }
+  ]
+}

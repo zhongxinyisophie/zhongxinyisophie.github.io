@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "ji",
+      "kind": "age",
+      "hanzi": "几",
+      "pinyin": "jǐ",
+      "fr": "combien / quel nombre, selon le contexte"
+    },
+    {
+      "id": "today",
+      "kind": "date-word",
+      "hanzi": "今天",
+      "pinyin": "jīntiān",
+      "fr": "aujourd’hui"
+    },
+    {
+      "id": "tomorrow",
+      "kind": "date-word",
+      "hanzi": "明天",
+      "pinyin": "míngtiān",
+      "fr": "demain"
+    },
+    {
+      "id": "yesterday",
+      "kind": "date-word",
+      "hanzi": "昨天",
+      "pinyin": "zuótiān",
+      "fr": "hier"
+    },
+    {
+      "id": "birthday-word",
+      "kind": "birthday",
+      "hanzi": "生日",
+      "pinyin": "shēngrì",
+      "fr": "anniversaire"
+    },
+    {
+      "id": "your",
+      "kind": "birthday",
+      "hanzi": "你的",
+      "pinyin": "nǐ de",
+      "fr": "ton, ta, tes"
+    }
+  ],
+  "sections": [
+    {
+      "id": "age",
+      "title": "L’âge",
+      "heading": "Question, réponse, puis 你呢？",
+      "description": "Lisez le modèle, changez l’âge, puis répondez sans lire. Les cartes utilisent des âges fictifs.",
+      "itemIds": [
+        "ji"
+      ]
+    },
+    {
+      "id": "date",
+      "title": "Dates et jours",
+      "heading": "Reconnaître le type de question",
+      "description": "几月几号 demande une date ; 星期几 demande un jour de la semaine.",
+      "itemIds": [
+        "today",
+        "tomorrow",
+        "yesterday"
+      ]
+    },
+    {
+      "id": "birthday",
+      "title": "L’anniversaire",
+      "heading": "Mon anniversaire est… Et toi ?",
+      "description": "Lisez par groupes : 你的生日 / 是几月几号？ Puis remplacez la date.",
+      "itemIds": [
+        "birthday-word",
+        "your"
+      ]
+    }
+  ]
+}

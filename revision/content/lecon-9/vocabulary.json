@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "apple",
+      "kind": "fruit",
+      "hanzi": "苹果",
+      "pinyin": "píngguǒ",
+      "fr": "les pommes",
+      "image": "images/apple.svg",
+      "imageAlt": "les pommes"
+    },
+    {
+      "id": "banana",
+      "kind": "fruit",
+      "hanzi": "香蕉",
+      "pinyin": "xiāngjiāo",
+      "fr": "les bananes",
+      "image": "images/banana.svg",
+      "imageAlt": "les bananes"
+    },
+    {
+      "id": "orange",
+      "kind": "fruit",
+      "hanzi": "橙子",
+      "pinyin": "chéngzi",
+      "fr": "les oranges",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Orange-Whole-%26-Split.jpg",
+      "imageAlt": "les oranges"
+    },
+    {
+      "id": "strawberry",
+      "kind": "fruit",
+      "hanzi": "草莓",
+      "pinyin": "cǎoméi",
+      "fr": "les fraises",
+      "image": "images/strawberry.svg",
+      "imageAlt": "les fraises"
+    },
+    {
+      "id": "watermelon",
+      "kind": "fruit",
+      "hanzi": "西瓜",
+      "pinyin": "xīguā",
+      "fr": "la pastèque",
+      "image": "images/watermelon.svg",
+      "imageAlt": "la pastèque"
+    },
+    {
+      "id": "grapes",
+      "kind": "fruit",
+      "hanzi": "葡萄",
+      "pinyin": "pútao",
+      "fr": "le raisin",
+      "image": "images/grapes.svg",
+      "imageAlt": "le raisin"
+    },
+    {
+      "id": "rice",
+      "kind": "food",
+      "hanzi": "米饭",
+      "pinyin": "mǐfàn",
+      "fr": "le riz",
+      "image": "images/rice.svg",
+      "imageAlt": "le riz"
+    },
+    {
+      "id": "noodles",
+      "kind": "food",
+      "hanzi": "面条",
+      "pinyin": "miàntiáo",
+      "fr": "les nouilles",
+      "image": "images/noodles.svg",
+      "imageAlt": "les nouilles"
+    },
+    {
+      "id": "tea",
+      "kind": "food",
+      "hanzi": "茶",
+      "pinyin": "chá",
+      "fr": "le thé",
+      "image": "images/tea.svg",
+      "imageAlt": "le thé"
+    },
+    {
+      "id": "coffee",
+      "kind": "food",
+      "hanzi": "咖啡",
+      "pinyin": "kāfēi",
+      "fr": "le café",
+      "image": "images/coffee.svg",
+      "imageAlt": "le café"
+    },
+    {
+      "id": "chinese-food",
+      "kind": "food",
+      "hanzi": "中国菜",
+      "pinyin": "Zhōngguó cài",
+      "fr": "la cuisine chinoise",
+      "image": "flags/cn.svg",
+      "imageAlt": "la cuisine chinoise"
+    },
+    {
+      "id": "french-food",
+      "kind": "food",
+      "hanzi": "法国菜",
+      "pinyin": "Fǎguó cài",
+      "fr": "la cuisine française",
+      "image": "flags/fr.svg",
+      "imageAlt": "la cuisine française"
+    },
+    {
+      "id": "run",
+      "kind": "activity",
+      "hanzi": "跑步",
+      "pinyin": "pǎobù",
+      "fr": "courir",
+      "image": "images/run.svg",
+      "imageAlt": "courir"
+    },
+    {
+      "id": "swim",
+      "kind": "activity",
+      "hanzi": "游泳",
+      "pinyin": "yóuyǒng",
+      "fr": "nager",
+      "image": "images/swim.svg",
+      "imageAlt": "nager"
+    },
+    {
+      "id": "music",
+      "kind": "activity",
+      "hanzi": "听音乐",
+      "pinyin": "tīng yīnyuè",
+      "fr": "écouter de la musique",
+      "image": "images/music.svg",
+      "imageAlt": "écouter de la musique"
+    },
+    {
+      "id": "movie",
+      "kind": "activity",
+      "hanzi": "看电影",
+      "pinyin": "kàn diànyǐng",
+      "fr": "regarder des films",
+      "image": "images/movie.svg",
+      "imageAlt": "regarder des films"
+    }
+  ],
+  "sections": [
+    {
+      "id": "fruits",
+      "title": "Les fruits",
+      "heading": "我喜欢……",
+      "description": "Wǒ xǐhuan… · J’aime…",
+      "itemIds": [
+        "apple",
+        "banana",
+        "orange",
+        "strawberry",
+        "watermelon",
+        "grapes"
+      ]
+    },
+    {
+      "id": "table",
+      "title": "À table",
+      "heading": "La même structure",
+      "description": "Gardez 我喜欢 ; changez l’aliment ou la boisson.",
+      "itemIds": [
+        "rice",
+        "noodles",
+        "tea",
+        "coffee",
+        "chinese-food",
+        "french-food"
+      ]
+    },
+    {
+      "id": "activities",
+      "title": "Les activités",
+      "heading": "J’aime faire…",
+      "description": "Remplacez tout le groupe : 跑步, 游泳, 听音乐, 看电影.",
+      "itemIds": [
+        "run",
+        "swim",
+        "music",
+        "movie"
+      ]
+    }
+  ]
+}

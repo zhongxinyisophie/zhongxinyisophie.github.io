@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "poli",
+      "kind": "salutation",
+      "hanzi": "老师，您好！",
+      "pinyin": "Lǎoshī, nín hǎo!",
+      "fr": "Bonjour ! · à votre professeur",
+      "note": ""
+    },
+    {
+      "id": "question-nom",
+      "kind": "identite",
+      "hanzi": "你叫什么名字？",
+      "pinyin": "Nǐ jiào shénme míngzi?",
+      "fr": "Comment tu t’appelles ?",
+      "note": "Les deuxièmes syllabes de shénme et míngzi sont légères."
+    },
+    {
+      "id": "nom",
+      "kind": "identite",
+      "hanzi": "我叫 Clément。",
+      "pinyin": "Wǒ jiào Clément.",
+      "fr": "Je m’appelle Clément.",
+      "note": "Remplacez seulement le prénom."
+    },
+    {
+      "id": "xinyi",
+      "kind": "identite",
+      "hanzi": "我叫 Xinyi。",
+      "pinyin": "Wǒ jiào Xinyi.",
+      "fr": "Je m’appelle Xinyi.",
+      "note": ""
+    },
+    {
+      "id": "et-toi",
+      "kind": "identite",
+      "hanzi": "你呢？",
+      "pinyin": "Nǐ ne?",
+      "fr": "Et toi ?",
+      "note": "ne est léger."
+    },
+    {
+      "id": "dialogue-prise",
+      "kind": "dialogue",
+      "hanzi": "你好！我叫……。你呢？",
+      "pinyin": "Nǐ hǎo! Wǒ jiào… Nǐ ne?",
+      "fr": "Bonjour ! Je m’appelle… Et toi ?",
+      "note": "Le modèle utilise Clément comme prénom. Remplacez-le par le vôtre, puis essayez sans regarder."
+    }
+  ],
+  "sections": [
+    {
+      "id": "saluer",
+      "title": "Saluer",
+      "heading": "Un premier contact",
+      "description": "Choisissez la formule selon la personne et le moment.",
+      "itemIds": [
+        "poli"
+      ]
+    },
+    {
+      "id": "prenom",
+      "title": "Le prénom",
+      "heading": "Question → réponse → relance",
+      "description": "Lisez la question, répondez avec votre prénom, puis ajoutez 你呢？",
+      "panels": [
+        {
+          "title": "Deux caractères, un mot · 两个字，一个词",
+          "text": "名字 · míngzi · prénom / nom. 名 et 字 sont deux caractères ; 名字 forme un mot. Le chinois écrit ne met généralement pas d’espace entre les mots."
+        }
+      ],
+      "itemIds": [
+        "question-nom",
+        "nom",
+        "xinyi",
+        "et-toi"
+      ]
+    },
+    {
+      "id": "dialogue",
+      "title": "Lire à deux",
+      "heading": "Une première rencontre",
+      "description": "Lisez les deux rôles. Ensuite, cachez le dialogue et dites votre propre réplique.",
+      "dialogue": [
+        [
+          "Xinyi",
+          "你好！你叫什么名字？",
+          "Nǐ hǎo! Nǐ jiào shénme míngzi?",
+          "Bonjour ! Comment tu t’appelles ?"
+        ],
+        [
+          "Clément",
+          "我叫 Clément。你呢？",
+          "Wǒ jiào Clément. Nǐ ne?",
+          "Je m’appelle Clément. Et toi ?"
+        ],
+        [
+          "Xinyi",
+          "我叫 Xinyi。",
+          "Wǒ jiào Xinyi.",
+          "Je m’appelle Xinyi."
+        ],
+        [
+          "Tous les deux",
+          "再见！",
+          "Zàijiàn!",
+          "Au revoir !"
+        ]
+      ],
+      "itemIds": [
+        "dialogue-prise"
+      ]
+    },
+    {
+      "id": "scenes",
+      "title": "En situation",
+      "heading": "Choisir une réplique",
+      "description": "Choisissez, puis dites votre réponse à voix haute.",
+      "itemIds": []
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "l4nom",
+      "prompt": "On vous demande : 你叫什么名字？",
+      "choices": [
+        {
+          "id": "nom",
+          "hanzi": "我叫 Clément。",
+          "pinyin": "Wǒ jiào Clément."
+        },
+        {
+          "id": "merci",
+          "hanzi": "谢谢！",
+          "pinyin": "Xièxie!"
+        },
+        {
+          "id": "revoir",
+          "hanzi": "再见！",
+          "pinyin": "Zàijiàn!"
+        }
+      ],
+      "answer": "nom",
+      "explanation": "我叫… sert à donner son nom."
+    },
+    {
+      "id": "l4relance",
+      "prompt": "Vous avez donné votre prénom. Comment renvoyer la question ?",
+      "choices": [
+        {
+          "id": "toi",
+          "hanzi": "你呢？",
+          "pinyin": "Nǐ ne?"
+        },
+        {
+          "id": "merci",
+          "hanzi": "谢谢！",
+          "pinyin": "Xièxie!"
+        },
+        {
+          "id": "prof",
+          "hanzi": "老师",
+          "pinyin": "lǎoshī"
+        }
+      ],
+      "answer": "toi",
+      "explanation": "你呢？ signifie « Et toi ? »."
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "ma-1",
+      "kind": "tone",
+      "tone": 1,
+      "hanzi": "妈",
+      "pinyin": "mā",
+      "fr": "maman",
+      "note": "Un ton haut et stable. Gardez la même hauteur."
+    },
+    {
+      "id": "ma-2",
+      "kind": "tone",
+      "tone": 2,
+      "hanzi": "麻",
+      "pinyin": "má",
+      "fr": "chanvre",
+      "note": "Un ton montant. La voix part plus bas et monte."
+    },
+    {
+      "id": "ma-3",
+      "kind": "tone",
+      "tone": 3,
+      "hanzi": "马",
+      "pinyin": "mǎ",
+      "fr": "cheval",
+      "note": "Un ton bas, puis remontant quand on prononce la syllabe seule. En phrase, il reste souvent dans le grave."
+    },
+    {
+      "id": "ma-4",
+      "kind": "tone",
+      "tone": 4,
+      "hanzi": "骂",
+      "pinyin": "mà",
+      "fr": "gronder / insulter",
+      "note": "Un ton descendant. La voix commence plus haut et descend nettement."
+    },
+    {
+      "id": "mama",
+      "kind": "neutral",
+      "hanzi": "妈妈",
+      "pinyin": "māma",
+      "fr": "maman",
+      "note": "La deuxième syllabe ma est plus légère. Elle ne porte pas de marque de ton.",
+      "neutral": true
+    },
+    {
+      "id": "xiexie",
+      "kind": "greeting",
+      "hanzi": "谢谢",
+      "pinyin": "xièxie",
+      "fr": "merci",
+      "note": "Pour remercier quelqu’un, par exemple après un service. La deuxième syllabe xie est légère et sans marque de ton.",
+      "neutral": true
+    },
+    {
+      "id": "nihao",
+      "kind": "greeting",
+      "hanzi": "你好",
+      "pinyin": "nǐ hǎo",
+      "fr": "bonjour",
+      "note": "Pour saluer quelqu’un au début d’une rencontre. Le pinyin reste nǐ hǎo. Le premier troisième ton devient habituellement montant à l’oral."
+    },
+    {
+      "id": "zaijian",
+      "kind": "greeting",
+      "hanzi": "再见",
+      "pinyin": "zàijiàn",
+      "fr": "au revoir",
+      "note": "Pour prendre congé, à la fin d’une rencontre ou d’un appel."
+    }
+  ],
+  "sections": [
+    {
+      "id": "tones",
+      "title": "Les quatre tons",
+      "heading": "Les quatre tons",
+      "description": "Écoutez, puis répétez.",
+      "itemIds": [
+        "ma-1",
+        "ma-2",
+        "ma-3",
+        "ma-4"
+      ]
+    },
+    {
+      "id": "neutral",
+      "title": "Le ton neutre",
+      "heading": "Le ton neutre",
+      "description": "Une syllabe plus légère.",
+      "itemIds": [
+        "mama",
+        "xiexie"
+      ]
+    },
+    {
+      "id": "greetings",
+      "title": "Les salutations",
+      "heading": "Les salutations",
+      "description": "Écoutez l’expression entière.",
+      "itemIds": [
+        "xiexie",
+        "nihao",
+        "zaijian"
+      ]
+    }
+  ]
+}
