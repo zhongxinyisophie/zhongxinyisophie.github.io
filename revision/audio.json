@@ -2670,5 +2670,477 @@
   "lecon-13/your": {
     "url": "audio/lecon-8/your-20261203.mp3",
     "updatedAt": 1796316616494
+  },
+  "lecon-11/drive": {
+    "url": "audio/lecon-11/drive-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/cook": {
+    "url": "audio/lecon-11/cook-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/bike": {
+    "url": "audio/lecon-11/bike-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/speak-fr": {
+    "url": "audio/lecon-11/speak-fr-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/speak-en": {
+    "url": "audio/lecon-11/speak-en-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/ski": {
+    "url": "audio/lecon-11/ski-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/tennis": {
+    "url": "audio/lecon-11/tennis-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/wo": {
+    "url": "audio/lecon-11/wo-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/ni": {
+    "url": "audio/lecon-11/ni-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/ta-m": {
+    "url": "audio/lecon-11/ta-m-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/ta-f": {
+    "url": "audio/lecon-11/ta-f-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/tamen": {
+    "url": "audio/lecon-11/tamen-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/football": {
+    "url": "audio/lecon-11/football-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/basketball": {
+    "url": "audio/lecon-11/basketball-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/sing": {
+    "url": "audio/lecon-11/sing-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/dance": {
+    "url": "audio/lecon-11/dance-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/ta-neutral": {
+    "url": "audio/lecon-11/ta-neutral-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/women": {
+    "url": "audio/lecon-11/women-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/nimen": {
+    "url": "audio/lecon-11/nimen-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/tamen-f": {
+    "url": "audio/lecon-11/tamen-f-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/tamen-neutral": {
+    "url": "audio/lecon-11/tamen-neutral-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/can-swim": {
+    "url": "audio/lecon-11/can-swim-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/cannot-swim": {
+    "url": "audio/lecon-11/cannot-swim-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/q-swim": {
+    "url": "audio/lecon-11/q-swim-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/can-drive": {
+    "url": "audio/lecon-11/can-drive-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/cannot-drive": {
+    "url": "audio/lecon-11/cannot-drive-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/q-drive": {
+    "url": "audio/lecon-11/q-drive-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/can-cook": {
+    "url": "audio/lecon-11/can-cook-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/cannot-cook": {
+    "url": "audio/lecon-11/cannot-cook-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/q-cook": {
+    "url": "audio/lecon-11/q-cook-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/can-bike": {
+    "url": "audio/lecon-11/can-bike-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/cannot-bike": {
+    "url": "audio/lecon-11/cannot-bike-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/q-bike": {
+    "url": "audio/lecon-11/q-bike-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/can-speak-cn": {
+    "url": "audio/lecon-11/can-speak-cn-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/q-speak-cn": {
+    "url": "audio/lecon-11/q-speak-cn-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/can-speak-fr": {
+    "url": "audio/lecon-11/can-speak-fr-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/q-speak-fr": {
+    "url": "audio/lecon-11/q-speak-fr-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/can-speak-en": {
+    "url": "audio/lecon-11/can-speak-en-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/q-speak-en": {
+    "url": "audio/lecon-11/q-speak-en-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/she-swim": {
+    "url": "audio/lecon-11/she-swim-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/he-cook": {
+    "url": "audio/lecon-11/he-cook-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/they-noswim": {
+    "url": "audio/lecon-11/they-noswim-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/she-nodrive": {
+    "url": "audio/lecon-11/she-nodrive-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/yes-you": {
+    "url": "audio/lecon-11/yes-you-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-11/no": {
+    "url": "audio/lecon-11/no-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/now": {
+    "url": "audio/lecon-12/now-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/also": {
+    "url": "audio/lecon-12/also-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/train": {
+    "url": "audio/lecon-12/train-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/strength": {
+    "url": "audio/lecon-12/strength-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/stretch": {
+    "url": "audio/lecon-12/stretch-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/water": {
+    "url": "audio/lecon-12/water-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/like": {
+    "url": "audio/lecon-12/like-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/want": {
+    "url": "audio/lecon-12/want-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/dislike-apple": {
+    "url": "audio/lecon-12/dislike-apple-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/dislike-lemon": {
+    "url": "audio/lecon-12/dislike-lemon-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/dislike-tea": {
+    "url": "audio/lecon-12/dislike-tea-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/dislike-coffee": {
+    "url": "audio/lecon-12/dislike-coffee-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/dislike-chinese-food": {
+    "url": "audio/lecon-12/dislike-chinese-food-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/dislike-run": {
+    "url": "audio/lecon-12/dislike-run-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/dislike-swim": {
+    "url": "audio/lecon-12/dislike-swim-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/dislike-strength": {
+    "url": "audio/lecon-12/dislike-strength-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/also-tea": {
+    "url": "audio/lecon-12/also-tea-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/also-run": {
+    "url": "audio/lecon-12/also-run-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/want-drink-water": {
+    "url": "audio/lecon-12/want-drink-water-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/now-no-drink-coffee": {
+    "url": "audio/lecon-12/now-no-drink-coffee-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/want-eat-apple": {
+    "url": "audio/lecon-12/want-eat-apple-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/now-no-swim": {
+    "url": "audio/lecon-12/now-no-swim-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/want-rest": {
+    "url": "audio/lecon-12/want-rest-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/want-train": {
+    "url": "audio/lecon-12/want-train-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/want-stretch": {
+    "url": "audio/lecon-12/want-stretch-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/now-no-stretch": {
+    "url": "audio/lecon-12/now-no-stretch-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/q-like-run": {
+    "url": "audio/lecon-12/q-like-run-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/q-like-coffee": {
+    "url": "audio/lecon-12/q-like-coffee-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/q-now-swim": {
+    "url": "audio/lecon-12/q-now-swim-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/like-but": {
+    "url": "audio/lecon-12/like-but-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/she-dislike": {
+    "url": "audio/lecon-12/she-dislike-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/they-like": {
+    "url": "audio/lecon-12/they-like-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/friend": {
+    "url": "audio/lecon-13/friend-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/coach": {
+    "url": "audio/lecon-13/coach-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/teammate": {
+    "url": "audio/lecon-13/teammate-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/athlete": {
+    "url": "audio/lecon-13/athlete-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/partner": {
+    "url": "audio/lecon-13/partner-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/his": {
+    "url": "audio/lecon-13/his-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/who": {
+    "url": "audio/lecon-13/who-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/athletics": {
+    "url": "audio/lecon-13/athletics-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/hurdles": {
+    "url": "audio/lecon-13/hurdles-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/400h": {
+    "url": "audio/lecon-13/400h-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/he-my-friend": {
+    "url": "audio/lecon-13/he-my-friend-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/he-my-coach": {
+    "url": "audio/lecon-13/he-my-coach-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/he-my-teammate": {
+    "url": "audio/lecon-13/he-my-teammate-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/he-my-teacher": {
+    "url": "audio/lecon-13/he-my-teacher-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/who-he": {
+    "url": "audio/lecon-13/who-he-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/who-she": {
+    "url": "audio/lecon-13/who-she-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/she-your-friend": {
+    "url": "audio/lecon-13/she-your-friend-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/she-not-teacher": {
+    "url": "audio/lecon-13/she-not-teacher-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/she-my-teammate": {
+    "url": "audio/lecon-13/she-my-teammate-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/he-your-coach": {
+    "url": "audio/lecon-13/he-your-coach-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/he-his-coach": {
+    "url": "audio/lecon-13/he-his-coach-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/q-coach": {
+    "url": "audio/lecon-13/q-coach-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/not-teacher-coach": {
+    "url": "audio/lecon-13/not-teacher-coach-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/he-fr": {
+    "url": "audio/lecon-13/he-fr-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/he-run": {
+    "url": "audio/lecon-13/he-run-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/he-english": {
+    "url": "audio/lecon-13/he-english-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/we-fr": {
+    "url": "audio/lecon-13/we-fr-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/you-can-swim": {
+    "url": "audio/lecon-13/you-can-swim-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/they-swim": {
+    "url": "audio/lecon-13/they-swim-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/i-athlete": {
+    "url": "audio/lecon-13/i-athlete-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/i-400h": {
+    "url": "audio/lecon-13/i-400h-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/he-partner": {
+    "url": "audio/lecon-13/he-partner-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/cook": {
+    "url": "audio/lecon-11/cook-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/bike": {
+    "url": "audio/lecon-11/bike-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/football": {
+    "url": "audio/lecon-11/football-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/basketball": {
+    "url": "audio/lecon-11/basketball-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/sing": {
+    "url": "audio/lecon-11/sing-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-12/dance": {
+    "url": "audio/lecon-11/dance-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/we": {
+    "url": "audio/lecon-11/women-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/you-pl": {
+    "url": "audio/lecon-11/nimen-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-13/they": {
+    "url": "audio/lecon-11/tamen-20261209.mp3",
+    "updatedAt": 1796814928236
   }
 }
