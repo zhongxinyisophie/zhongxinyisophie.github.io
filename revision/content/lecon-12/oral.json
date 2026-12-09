@@ -306,12 +306,12 @@
       ],
       "prompts": [
         {
-          "cue": "Xinyi : J’aime le thé. Répondez : moi aussi.",
+          "cue": "Xinyi : J’aime le thé.\nRépondez : moi aussi.",
           "answerId": "also-tea",
           "image": "images/tea.svg"
         },
         {
-          "cue": "Xinyi : J’aime courir. Répondez : moi aussi.",
+          "cue": "Xinyi : J’aime courir.\nRépondez : moi aussi.",
           "answerId": "also-run",
           "image": "images/run.svg"
         }

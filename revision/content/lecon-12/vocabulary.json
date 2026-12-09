@@ -149,13 +149,90 @@
       "fr": "faire des étirements",
       "image": "images/stretch.svg",
       "imageAlt": "faire des étirements"
+    },
+    {
+      "id": "water",
+      "kind": "expression",
+      "hanzi": "水",
+      "pinyin": "shuǐ",
+      "fr": "l’eau",
+      "image": "images/water.svg",
+      "imageAlt": "l’eau"
+    },
+    {
+      "id": "like",
+      "kind": "expression",
+      "hanzi": "喜欢",
+      "pinyin": "xǐhuan",
+      "fr": "aimer"
+    },
+    {
+      "id": "want",
+      "kind": "expression",
+      "hanzi": "想",
+      "pinyin": "xiǎng",
+      "fr": "avoir envie de…"
+    },
+    {
+      "id": "cook",
+      "kind": "expression",
+      "hanzi": "做饭",
+      "pinyin": "zuòfàn",
+      "fr": "cuisiner",
+      "image": "images/cook.svg",
+      "imageAlt": "cuisiner"
+    },
+    {
+      "id": "bike",
+      "kind": "expression",
+      "hanzi": "骑自行车",
+      "pinyin": "qí zìxíngchē",
+      "fr": "faire du vélo",
+      "image": "images/bike.svg",
+      "imageAlt": "faire du vélo"
+    },
+    {
+      "id": "football",
+      "kind": "expression",
+      "hanzi": "踢足球",
+      "pinyin": "tī zúqiú",
+      "fr": "jouer au football",
+      "image": "images/football.svg",
+      "imageAlt": "jouer au football"
+    },
+    {
+      "id": "basketball",
+      "kind": "expression",
+      "hanzi": "打篮球",
+      "pinyin": "dǎ lánqiú",
+      "fr": "jouer au basket",
+      "image": "images/basketball.svg",
+      "imageAlt": "jouer au basket"
+    },
+    {
+      "id": "sing",
+      "kind": "expression",
+      "hanzi": "唱歌",
+      "pinyin": "chànggē",
+      "fr": "chanter",
+      "image": "images/sing.svg",
+      "imageAlt": "chanter"
+    },
+    {
+      "id": "dance",
+      "kind": "expression",
+      "hanzi": "跳舞",
+      "pinyin": "tiàowǔ",
+      "fr": "danser",
+      "image": "images/dance.svg",
+      "imageAlt": "danser"
     }
   ],
   "sections": [
     {
       "id": "new",
       "title": "Les nouveaux mots",
-      "heading": "现在，训练，休息",
+      "heading": "现在、训练、休息",
       "description": "Des mots pour parler de vos envies.",
       "itemIds": [
         "now",
@@ -178,7 +255,8 @@
         "tea",
         "coffee",
         "chinese-food",
-        "french-food"
+        "french-food",
+        "water"
       ]
     },
     {
@@ -187,10 +265,18 @@
       "heading": "喜欢和想",
       "description": "Gardez le sens de chaque structure.",
       "itemIds": [
+        "like",
+        "want",
         "run",
         "swim",
         "music",
-        "movie"
+        "movie",
+        "cook",
+        "bike",
+        "football",
+        "basketball",
+        "sing",
+        "dance"
       ]
     }
   ]
