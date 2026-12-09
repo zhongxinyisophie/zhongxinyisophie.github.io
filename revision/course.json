@@ -1,5 +1,5 @@
 {
-  "revision": 12,
+  "revision": 13,
   "lessons": [
     {
       "id": "lecon-1",
@@ -126,6 +126,45 @@
       "content": {
         "vocabulary": "content/lecon-10/vocabulary.json",
         "oral": "content/lecon-10/oral.json"
+      }
+    },
+    {
+      "id": "lecon-11",
+      "number": 11,
+      "published": true,
+      "title": "Tu sais nager ?",
+      "titleZh": "第11课 · 你会游泳吗",
+      "heroZh": "会",
+      "description": "Dire ce que l’on sait faire, poser une question et changer de personne.",
+      "content": {
+        "vocabulary": "content/lecon-11/vocabulary.json",
+        "oral": "content/lecon-11/oral.json"
+      }
+    },
+    {
+      "id": "lecon-12",
+      "number": 12,
+      "published": true,
+      "title": "Goûts et envies",
+      "titleZh": "第12课 · 喜好与意愿",
+      "heroZh": "喜欢和想",
+      "description": "Exprimer ses goûts et ses envies du moment, au positif et au négatif.",
+      "content": {
+        "vocabulary": "content/lecon-12/vocabulary.json",
+        "oral": "content/lecon-12/oral.json"
+      }
+    },
+    {
+      "id": "lecon-13",
+      "number": 13,
+      "published": true,
+      "title": "Qui est-ce ?",
+      "titleZh": "第13课 · 他是谁",
+      "heroZh": "谁",
+      "description": "Présenter son entourage, les relations et sa spécialité sportive.",
+      "content": {
+        "vocabulary": "content/lecon-13/vocabulary.json",
+        "oral": "content/lecon-13/oral.json"
       }
     }
   ]

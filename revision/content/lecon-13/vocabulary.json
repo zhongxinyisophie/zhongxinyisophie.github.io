@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "friend",
+      "kind": "expression",
+      "hanzi": "朋友",
+      "pinyin": "péngyou",
+      "fr": "un ami / une amie",
+      "image": "images/friend.svg",
+      "imageAlt": "un ami / une amie"
+    },
+    {
+      "id": "coach",
+      "kind": "expression",
+      "hanzi": "教练",
+      "pinyin": "jiàoliàn",
+      "fr": "un entraîneur / une entraîneuse",
+      "image": "images/coach.svg",
+      "imageAlt": "un entraîneur / une entraîneuse"
+    },
+    {
+      "id": "teammate",
+      "kind": "expression",
+      "hanzi": "队友",
+      "pinyin": "duìyǒu",
+      "fr": "un coéquipier / une coéquipière",
+      "image": "images/team.svg",
+      "imageAlt": "un coéquipier / une coéquipière"
+    },
+    {
+      "id": "teacher",
+      "kind": "expression",
+      "hanzi": "老师",
+      "pinyin": "lǎoshī",
+      "fr": "un professeur / une professeure",
+      "image": "images/learn.svg",
+      "imageAlt": "un professeur / une professeure"
+    },
+    {
+      "id": "athlete",
+      "kind": "expression",
+      "hanzi": "运动员",
+      "pinyin": "yùndòngyuán",
+      "fr": "un athlète / une athlète",
+      "image": "images/run.svg",
+      "imageAlt": "un athlète / une athlète"
+    },
+    {
+      "id": "partner",
+      "kind": "expression",
+      "hanzi": "训练伙伴",
+      "pinyin": "xùnliàn huǒbàn",
+      "fr": "un partenaire / une partenaire d’entraînement",
+      "image": "images/team.svg",
+      "imageAlt": "un partenaire / une partenaire d’entraînement"
+    },
+    {
+      "id": "we",
+      "kind": "expression",
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "fr": "nous"
+    },
+    {
+      "id": "you-pl",
+      "kind": "expression",
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "fr": "vous (plusieurs personnes)"
+    },
+    {
+      "id": "they",
+      "kind": "expression",
+      "hanzi": "他们",
+      "pinyin": "tāmen",
+      "fr": "ils"
+    },
+    {
+      "id": "my",
+      "kind": "expression",
+      "hanzi": "我的",
+      "pinyin": "wǒ de",
+      "fr": "mon / ma / mes"
+    },
+    {
+      "id": "your",
+      "kind": "expression",
+      "hanzi": "你的",
+      "pinyin": "nǐ de",
+      "fr": "ton / ta / tes"
+    },
+    {
+      "id": "his",
+      "kind": "expression",
+      "hanzi": "他的",
+      "pinyin": "tā de",
+      "fr": "son / sa / ses (à lui)"
+    },
+    {
+      "id": "who",
+      "kind": "expression",
+      "hanzi": "谁",
+      "pinyin": "shéi",
+      "fr": "qui"
+    },
+    {
+      "id": "athletics",
+      "kind": "expression",
+      "hanzi": "田径",
+      "pinyin": "tiánjìng",
+      "fr": "l’athlétisme",
+      "image": "images/train.svg",
+      "imageAlt": "l’athlétisme"
+    },
+    {
+      "id": "hurdles",
+      "kind": "expression",
+      "hanzi": "跨栏",
+      "pinyin": "kuàlán",
+      "fr": "les courses de haies",
+      "image": "images/hurdles.svg",
+      "imageAlt": "les courses de haies"
+    },
+    {
+      "id": "400h",
+      "kind": "expression",
+      "hanzi": "四百米跨栏",
+      "pinyin": "sìbǎi mǐ kuàlán",
+      "fr": "le 400 m haies",
+      "image": "images/hurdles.svg",
+      "imageAlt": "le 400 m haies"
+    }
+  ],
+  "sections": [
+    {
+      "id": "people",
+      "title": "Mon entourage",
+      "heading": "他是谁？",
+      "description": "Les personnes autour de vous.",
+      "itemIds": [
+        "friend",
+        "coach",
+        "teammate",
+        "teacher",
+        "athlete"
+      ]
+    },
+    {
+      "id": "pronouns",
+      "title": "Les personnes et les liens",
+      "heading": "我们，你们，他们",
+      "description": "Les possessifs français dépendent du nom.",
+      "itemIds": [
+        "we",
+        "you-pl",
+        "they",
+        "my",
+        "your",
+        "his",
+        "who"
+      ]
+    },
+    {
+      "id": "sport",
+      "title": "Mon sport",
+      "heading": "田径与四百米跨栏",
+      "description": "Le nom du sport et votre spécialité.",
+      "itemIds": [
+        "athletics",
+        "hurdles",
+        "400h",
+        "partner"
+      ]
+    }
+  ]
+}

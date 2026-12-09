@@ -1,0 +1,197 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "apple",
+      "kind": "expression",
+      "hanzi": "苹果",
+      "pinyin": "píngguǒ",
+      "fr": "les pommes",
+      "image": "images/apple.svg",
+      "imageAlt": "les pommes"
+    },
+    {
+      "id": "banana",
+      "kind": "expression",
+      "hanzi": "香蕉",
+      "pinyin": "xiāngjiāo",
+      "fr": "les bananes",
+      "image": "images/banana.svg",
+      "imageAlt": "les bananes"
+    },
+    {
+      "id": "lemon",
+      "kind": "expression",
+      "hanzi": "柠檬",
+      "pinyin": "níngméng",
+      "fr": "les citrons",
+      "image": "images/lemon.svg",
+      "imageAlt": "les citrons"
+    },
+    {
+      "id": "tea",
+      "kind": "expression",
+      "hanzi": "茶",
+      "pinyin": "chá",
+      "fr": "le thé",
+      "image": "images/tea.svg",
+      "imageAlt": "le thé"
+    },
+    {
+      "id": "coffee",
+      "kind": "expression",
+      "hanzi": "咖啡",
+      "pinyin": "kāfēi",
+      "fr": "le café",
+      "image": "images/coffee.svg",
+      "imageAlt": "le café"
+    },
+    {
+      "id": "chinese-food",
+      "kind": "expression",
+      "hanzi": "中国菜",
+      "pinyin": "Zhōngguó cài",
+      "fr": "la cuisine chinoise",
+      "image": "flags/cn.svg",
+      "imageAlt": "la cuisine chinoise"
+    },
+    {
+      "id": "french-food",
+      "kind": "expression",
+      "hanzi": "法国菜",
+      "pinyin": "Fǎguó cài",
+      "fr": "la cuisine française",
+      "image": "flags/fr.svg",
+      "imageAlt": "la cuisine française"
+    },
+    {
+      "id": "run",
+      "kind": "expression",
+      "hanzi": "跑步",
+      "pinyin": "pǎobù",
+      "fr": "courir",
+      "image": "images/run.svg",
+      "imageAlt": "courir"
+    },
+    {
+      "id": "swim",
+      "kind": "expression",
+      "hanzi": "游泳",
+      "pinyin": "yóuyǒng",
+      "fr": "nager",
+      "image": "images/swim.svg",
+      "imageAlt": "nager"
+    },
+    {
+      "id": "music",
+      "kind": "expression",
+      "hanzi": "听音乐",
+      "pinyin": "tīng yīnyuè",
+      "fr": "écouter de la musique",
+      "image": "images/music.svg",
+      "imageAlt": "écouter de la musique"
+    },
+    {
+      "id": "movie",
+      "kind": "expression",
+      "hanzi": "看电影",
+      "pinyin": "kàn diànyǐng",
+      "fr": "regarder un film",
+      "image": "images/movie.svg",
+      "imageAlt": "regarder un film"
+    },
+    {
+      "id": "rest",
+      "kind": "expression",
+      "hanzi": "休息",
+      "pinyin": "xiūxi",
+      "fr": "se reposer",
+      "image": "images/rest.svg",
+      "imageAlt": "se reposer"
+    },
+    {
+      "id": "now",
+      "kind": "expression",
+      "hanzi": "现在",
+      "pinyin": "xiànzài",
+      "fr": "maintenant"
+    },
+    {
+      "id": "also",
+      "kind": "expression",
+      "hanzi": "也",
+      "pinyin": "yě",
+      "fr": "aussi"
+    },
+    {
+      "id": "train",
+      "kind": "expression",
+      "hanzi": "训练",
+      "pinyin": "xùnliàn",
+      "fr": "s’entraîner",
+      "image": "images/train.svg",
+      "imageAlt": "s’entraîner"
+    },
+    {
+      "id": "strength",
+      "kind": "expression",
+      "hanzi": "力量训练",
+      "pinyin": "lìliang xùnliàn",
+      "fr": "la musculation",
+      "image": "images/strength.svg",
+      "imageAlt": "la musculation"
+    },
+    {
+      "id": "stretch",
+      "kind": "expression",
+      "hanzi": "拉伸",
+      "pinyin": "lāshēn",
+      "fr": "faire des étirements",
+      "image": "images/stretch.svg",
+      "imageAlt": "faire des étirements"
+    }
+  ],
+  "sections": [
+    {
+      "id": "new",
+      "title": "Les nouveaux mots",
+      "heading": "现在，训练，休息",
+      "description": "Des mots pour parler de vos envies.",
+      "itemIds": [
+        "now",
+        "also",
+        "train",
+        "strength",
+        "stretch",
+        "rest"
+      ]
+    },
+    {
+      "id": "food",
+      "title": "À table",
+      "heading": "熟悉的词，换一种说法",
+      "description": "Réutilisez ces mots dans une phrase négative.",
+      "itemIds": [
+        "apple",
+        "banana",
+        "lemon",
+        "tea",
+        "coffee",
+        "chinese-food",
+        "french-food"
+      ]
+    },
+    {
+      "id": "activities",
+      "title": "Les activités",
+      "heading": "喜欢和想",
+      "description": "Gardez le sens de chaque structure.",
+      "itemIds": [
+        "run",
+        "swim",
+        "music",
+        "movie"
+      ]
+    }
+  ]
+}

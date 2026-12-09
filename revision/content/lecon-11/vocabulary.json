@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "swim",
+      "kind": "skill",
+      "hanzi": "游泳",
+      "pinyin": "yóuyǒng",
+      "fr": "nager",
+      "image": "images/swim.svg",
+      "imageAlt": "nager"
+    },
+    {
+      "id": "drive",
+      "kind": "skill",
+      "hanzi": "开车",
+      "pinyin": "kāichē",
+      "fr": "conduire",
+      "image": "images/drive.svg",
+      "imageAlt": "conduire"
+    },
+    {
+      "id": "cook",
+      "kind": "skill",
+      "hanzi": "做饭",
+      "pinyin": "zuòfàn",
+      "fr": "cuisiner",
+      "image": "images/cook.svg",
+      "imageAlt": "cuisiner"
+    },
+    {
+      "id": "bike",
+      "kind": "skill",
+      "hanzi": "骑自行车",
+      "pinyin": "qí zìxíngchē",
+      "fr": "faire du vélo",
+      "image": "images/bike.svg",
+      "imageAlt": "faire du vélo"
+    },
+    {
+      "id": "speak-cn",
+      "kind": "skill",
+      "hanzi": "说中文",
+      "pinyin": "shuō Zhōngwén",
+      "fr": "parler chinois",
+      "image": "flags/cn.svg",
+      "imageAlt": "parler chinois"
+    },
+    {
+      "id": "speak-fr",
+      "kind": "skill",
+      "hanzi": "说法语",
+      "pinyin": "shuō Fǎyǔ",
+      "fr": "parler français",
+      "image": "flags/fr.svg",
+      "imageAlt": "parler français"
+    },
+    {
+      "id": "speak-en",
+      "kind": "skill",
+      "hanzi": "说英语",
+      "pinyin": "shuō Yīngyǔ",
+      "fr": "parler anglais",
+      "image": "flags/gb.svg",
+      "imageAlt": "parler anglais"
+    },
+    {
+      "id": "ski",
+      "kind": "skill",
+      "hanzi": "滑雪",
+      "pinyin": "huáxuě",
+      "fr": "faire du ski",
+      "image": "images/ski.svg",
+      "imageAlt": "faire du ski"
+    },
+    {
+      "id": "tennis",
+      "kind": "skill",
+      "hanzi": "打网球",
+      "pinyin": "dǎ wǎngqiú",
+      "fr": "jouer au tennis",
+      "image": "images/tennis.svg",
+      "imageAlt": "jouer au tennis"
+    },
+    {
+      "id": "wo",
+      "kind": "expression",
+      "hanzi": "我",
+      "pinyin": "wǒ",
+      "fr": "je"
+    },
+    {
+      "id": "ni",
+      "kind": "expression",
+      "hanzi": "你",
+      "pinyin": "nǐ",
+      "fr": "tu"
+    },
+    {
+      "id": "ta-m",
+      "kind": "expression",
+      "hanzi": "他",
+      "pinyin": "tā",
+      "fr": "il"
+    },
+    {
+      "id": "ta-f",
+      "kind": "expression",
+      "hanzi": "她",
+      "pinyin": "tā",
+      "fr": "elle"
+    },
+    {
+      "id": "tamen",
+      "kind": "expression",
+      "hanzi": "他们",
+      "pinyin": "tāmen",
+      "fr": "ils"
+    }
+  ],
+  "sections": [
+    {
+      "id": "skills",
+      "title": "Les savoir-faire",
+      "heading": "会做什么？",
+      "description": "Écoutez, puis nommez les activités.",
+      "itemIds": [
+        "swim",
+        "drive",
+        "cook",
+        "bike",
+        "speak-cn",
+        "speak-fr",
+        "speak-en"
+      ]
+    },
+    {
+      "id": "people",
+      "title": "Les personnes",
+      "heading": "换一个人说",
+      "description": "Changez la personne, gardez le verbe.",
+      "itemIds": [
+        "wo",
+        "ni",
+        "ta-m",
+        "ta-f",
+        "tamen"
+      ]
+    },
+    {
+      "id": "extra",
+      "title": "Pour aller plus loin",
+      "heading": "再选一个技能",
+      "description": "Deux activités en plus.",
+      "itemIds": [
+        "ski",
+        "tennis"
+      ]
+    }
+  ]
+}

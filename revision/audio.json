@@ -2590,5 +2590,85 @@
   "lecon-10/movie": {
     "url": "audio/lecon-9/movie-20261207.mp3",
     "updatedAt": 1796642228854
+  },
+  "lecon-11/swim": {
+    "url": "audio/lecon-9/swim-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-11/speak-cn": {
+    "url": "audio/lecon-10/speak-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-12/apple": {
+    "url": "audio/lecon-9/apple-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-12/banana": {
+    "url": "audio/lecon-9/banana-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-12/lemon": {
+    "url": "audio/lecon-9/lemon-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-12/tea": {
+    "url": "audio/lecon-9/tea-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-12/coffee": {
+    "url": "audio/lecon-9/coffee-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-12/chinese-food": {
+    "url": "audio/lecon-9/chinese-food-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-12/french-food": {
+    "url": "audio/lecon-9/french-food-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-12/run": {
+    "url": "audio/lecon-9/run-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-12/swim": {
+    "url": "audio/lecon-9/swim-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-12/music": {
+    "url": "audio/lecon-9/music-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-12/movie": {
+    "url": "audio/lecon-9/movie-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-12/rest": {
+    "url": "audio/lecon-10/rest-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-12/like-tea": {
+    "url": "audio/lecon-9/like-tea-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-12/like-coffee": {
+    "url": "audio/lecon-9/like-coffee-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-12/like-swim": {
+    "url": "audio/lecon-9/like-swim-20261207.mp3",
+    "updatedAt": 1796642228854
+  },
+  "lecon-13/teacher": {
+    "url": "audio/lecon-3/laoshi.mp3",
+    "updatedAt": 1795209514900
+  },
+  "lecon-13/my": {
+    "url": "audio/lecon-8/my-20261203.mp3",
+    "updatedAt": 1796316616494
+  },
+  "lecon-13/your": {
+    "url": "audio/lecon-8/your-20261203.mp3",
+    "updatedAt": 1796316616494
   }
 }

@@ -1,0 +1,428 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "he-my-friend",
+      "kind": "expression",
+      "hanzi": "他是我的朋友。",
+      "pinyin": "Tā shì wǒ de péngyou.",
+      "fr": "C’est mon ami.",
+      "image": "images/friend.svg",
+      "imageAlt": "C’est mon ami."
+    },
+    {
+      "id": "he-my-coach",
+      "kind": "expression",
+      "hanzi": "他是我的教练。",
+      "pinyin": "Tā shì wǒ de jiàoliàn.",
+      "fr": "C’est mon entraîneur.",
+      "image": "images/coach.svg",
+      "imageAlt": "C’est mon entraîneur."
+    },
+    {
+      "id": "he-my-teammate",
+      "kind": "expression",
+      "hanzi": "他是我的队友。",
+      "pinyin": "Tā shì wǒ de duìyǒu.",
+      "fr": "C’est mon coéquipier.",
+      "image": "images/team.svg",
+      "imageAlt": "C’est mon coéquipier."
+    },
+    {
+      "id": "he-my-teacher",
+      "kind": "expression",
+      "hanzi": "他是我的老师。",
+      "pinyin": "Tā shì wǒ de lǎoshī.",
+      "fr": "C’est mon professeur.",
+      "image": "images/learn.svg",
+      "imageAlt": "C’est mon professeur."
+    },
+    {
+      "id": "who-he",
+      "kind": "expression",
+      "hanzi": "他是谁？",
+      "pinyin": "Tā shì shéi?",
+      "fr": "Qui est-ce ?"
+    },
+    {
+      "id": "who-she",
+      "kind": "expression",
+      "hanzi": "她是谁？",
+      "pinyin": "Tā shì shéi?",
+      "fr": "Qui est-ce ?"
+    },
+    {
+      "id": "she-your-friend",
+      "kind": "expression",
+      "hanzi": "她是你的朋友吗？",
+      "pinyin": "Tā shì nǐ de péngyou ma?",
+      "fr": "C’est ton amie ?",
+      "image": "images/friend.svg",
+      "imageAlt": "C’est ton amie ?"
+    },
+    {
+      "id": "she-not-teacher",
+      "kind": "expression",
+      "hanzi": "她不是我的老师。",
+      "pinyin": "Tā bú shì wǒ de lǎoshī.",
+      "fr": "Ce n’est pas ma professeure.",
+      "image": "images/learn.svg",
+      "imageAlt": "Ce n’est pas ma professeure."
+    },
+    {
+      "id": "she-my-teammate",
+      "kind": "expression",
+      "hanzi": "她是我的队友。",
+      "pinyin": "Tā shì wǒ de duìyǒu.",
+      "fr": "C’est ma coéquipière.",
+      "image": "images/team.svg",
+      "imageAlt": "C’est ma coéquipière."
+    },
+    {
+      "id": "he-your-coach",
+      "kind": "expression",
+      "hanzi": "他是你的教练。",
+      "pinyin": "Tā shì nǐ de jiàoliàn.",
+      "fr": "C’est ton entraîneur.",
+      "image": "images/coach.svg",
+      "imageAlt": "C’est ton entraîneur."
+    },
+    {
+      "id": "he-his-coach",
+      "kind": "expression",
+      "hanzi": "他是他的教练。",
+      "pinyin": "Tā shì tā de jiàoliàn.",
+      "fr": "C’est son entraîneur.",
+      "image": "images/coach.svg",
+      "imageAlt": "C’est son entraîneur."
+    },
+    {
+      "id": "q-coach",
+      "kind": "expression",
+      "hanzi": "他是你的教练吗？",
+      "pinyin": "Tā shì nǐ de jiàoliàn ma?",
+      "fr": "C’est ton entraîneur ?",
+      "image": "images/coach.svg",
+      "imageAlt": "C’est ton entraîneur ?"
+    },
+    {
+      "id": "not-teacher-coach",
+      "kind": "expression",
+      "hanzi": "不是，他是我的教练。",
+      "pinyin": "Bú shì, tā shì wǒ de jiàoliàn.",
+      "fr": "Non, c’est mon entraîneur.",
+      "image": "images/coach.svg",
+      "imageAlt": "Non, c’est mon entraîneur."
+    },
+    {
+      "id": "he-fr",
+      "kind": "expression",
+      "hanzi": "他是法国人。",
+      "pinyin": "Tā shì Fǎguó rén.",
+      "fr": "Il est français.",
+      "image": "flags/fr.svg",
+      "imageAlt": "Il est français."
+    },
+    {
+      "id": "he-run",
+      "kind": "expression",
+      "hanzi": "他喜欢跑步。",
+      "pinyin": "Tā xǐhuan pǎobù.",
+      "fr": "Il aime courir.",
+      "image": "images/run.svg",
+      "imageAlt": "Il aime courir."
+    },
+    {
+      "id": "he-english",
+      "kind": "expression",
+      "hanzi": "他会说英语。",
+      "pinyin": "Tā huì shuō Yīngyǔ.",
+      "fr": "Il sait parler anglais.",
+      "image": "flags/gb.svg",
+      "imageAlt": "Il sait parler anglais."
+    },
+    {
+      "id": "we-fr",
+      "kind": "expression",
+      "hanzi": "我们是法国人。",
+      "pinyin": "Wǒmen shì Fǎguó rén.",
+      "fr": "Nous sommes français.",
+      "image": "flags/fr.svg",
+      "imageAlt": "Nous sommes français."
+    },
+    {
+      "id": "you-can-swim",
+      "kind": "expression",
+      "hanzi": "你们会游泳吗？",
+      "pinyin": "Nǐmen huì yóuyǒng ma?",
+      "fr": "Vous savez nager ?",
+      "image": "images/swim.svg",
+      "imageAlt": "Vous savez nager ?"
+    },
+    {
+      "id": "they-swim",
+      "kind": "expression",
+      "hanzi": "他们会游泳。",
+      "pinyin": "Tāmen huì yóuyǒng.",
+      "fr": "Ils savent nager.",
+      "image": "images/swim.svg",
+      "imageAlt": "Ils savent nager."
+    },
+    {
+      "id": "i-athlete",
+      "kind": "expression",
+      "hanzi": "我是田径运动员。",
+      "pinyin": "Wǒ shì tiánjìng yùndòngyuán.",
+      "fr": "Je suis athlète.",
+      "image": "images/run.svg",
+      "imageAlt": "Je suis athlète."
+    },
+    {
+      "id": "i-400h",
+      "kind": "expression",
+      "hanzi": "我练四百米跨栏。",
+      "pinyin": "Wǒ liàn sìbǎi mǐ kuàlán.",
+      "fr": "Je fais du 400 m haies.",
+      "image": "images/hurdles.svg",
+      "imageAlt": "Je fais du 400 m haies."
+    },
+    {
+      "id": "he-partner",
+      "kind": "expression",
+      "hanzi": "他是我的训练伙伴。",
+      "pinyin": "Tā shì wǒ de xùnliàn huǒbàn.",
+      "fr": "C’est mon partenaire d’entraînement.",
+      "image": "images/team.svg",
+      "imageAlt": "C’est mon partenaire d’entraînement."
+    }
+  ],
+  "sections": [
+    {
+      "id": "identity",
+      "title": "Qui est-ce ?",
+      "heading": "他是我的……",
+      "description": "Dites. Vérifiez.",
+      "itemIds": [
+        "who-he",
+        "who-she"
+      ],
+      "prompts": [
+        {
+          "cue": "C’est mon ami.",
+          "answerId": "he-my-friend",
+          "image": "images/friend.svg"
+        },
+        {
+          "cue": "C’est mon entraîneur.",
+          "answerId": "he-my-coach",
+          "image": "images/coach.svg"
+        },
+        {
+          "cue": "C’est mon coéquipier.",
+          "answerId": "he-my-teammate",
+          "image": "images/team.svg"
+        },
+        {
+          "cue": "C’est mon professeur.",
+          "answerId": "he-my-teacher",
+          "image": "images/learn.svg"
+        }
+      ]
+    },
+    {
+      "id": "links",
+      "title": "Mon, ton, son",
+      "heading": "换一个关系",
+      "description": "Dites. Vérifiez.",
+      "itemIds": [],
+      "prompts": [
+        {
+          "cue": "mon entraîneur",
+          "answerId": "he-my-coach",
+          "image": "images/coach.svg"
+        },
+        {
+          "cue": "ton entraîneur",
+          "answerId": "he-your-coach",
+          "image": "images/coach.svg"
+        },
+        {
+          "cue": "son entraîneur",
+          "answerId": "he-his-coach",
+          "image": "images/coach.svg"
+        },
+        {
+          "cue": "ma coéquipière",
+          "answerId": "she-my-teammate",
+          "image": "images/team.svg"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "title": "Oui ou non",
+      "heading": "是／不是",
+      "description": "Posez une question, puis vérifiez la relation.",
+      "itemIds": [
+        "she-your-friend",
+        "she-not-teacher",
+        "q-coach",
+        "not-teacher-coach"
+      ],
+      "dialogue": [
+        [
+          "A",
+          "他是谁？",
+          "Tā shì shéi?",
+          "Qui est-ce ?"
+        ],
+        [
+          "B",
+          "他是我的教练。",
+          "Tā shì wǒ de jiàoliàn.",
+          "C’est mon entraîneur."
+        ],
+        [
+          "A",
+          "他是法国人吗？",
+          "Tā shì Fǎguó rén ma?",
+          "Il est français ?"
+        ],
+        [
+          "B",
+          "他是法国人。",
+          "Tā shì Fǎguó rén.",
+          "Il est français."
+        ]
+      ]
+    },
+    {
+      "id": "introduce",
+      "title": "Présenter quelqu’un",
+      "heading": "再说一句",
+      "description": "Choisissez une personne et ajoutez une information.",
+      "itemIds": [
+        "he-fr",
+        "he-run",
+        "he-english",
+        "we-fr",
+        "you-can-swim",
+        "they-swim"
+      ],
+      "homework": "Présentez une personne en trois phrases. Utilisez des informations que vous connaissez."
+    },
+    {
+      "id": "my-sport",
+      "title": "Me présenter",
+      "heading": "我练四百米跨栏",
+      "description": "Deux phrases pour parler de votre sport.",
+      "itemIds": [
+        "i-athlete",
+        "i-400h",
+        "he-partner"
+      ],
+      "homework": "Présentez votre sport, puis votre entraîneur ou un partenaire d’entraînement."
+    },
+    {
+      "id": "scenes",
+      "title": "Je vérifie",
+      "heading": "À vous",
+      "description": "",
+      "itemIds": []
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "coach",
+      "prompt": "Présentez votre entraîneur.",
+      "choices": [
+        {
+          "id": "he-my-coach",
+          "hanzi": "他是我的教练。",
+          "pinyin": "Tā shì wǒ de jiàoliàn."
+        },
+        {
+          "id": "he-my-friend",
+          "hanzi": "他是我的朋友。",
+          "pinyin": "Tā shì wǒ de péngyou."
+        },
+        {
+          "id": "he-your-coach",
+          "hanzi": "他是你的教练。",
+          "pinyin": "Tā shì nǐ de jiàoliàn."
+        }
+      ],
+      "answer": "he-my-coach",
+      "explanation": "C’est mon entraîneur."
+    },
+    {
+      "id": "who",
+      "prompt": "Demandez qui est la personne.",
+      "choices": [
+        {
+          "id": "who-he",
+          "hanzi": "他是谁？",
+          "pinyin": "Tā shì shéi?"
+        },
+        {
+          "id": "he-fr",
+          "hanzi": "他是法国人。",
+          "pinyin": "Tā shì Fǎguó rén."
+        },
+        {
+          "id": "q-coach",
+          "hanzi": "他是你的教练吗？",
+          "pinyin": "Tā shì nǐ de jiàoliàn ma?"
+        }
+      ],
+      "answer": "who-he",
+      "explanation": "Qui est-ce ?"
+    },
+    {
+      "id": "not-teacher",
+      "prompt": "Dites que ce n’est pas votre professeure.",
+      "choices": [
+        {
+          "id": "she-your-friend",
+          "hanzi": "她是你的朋友吗？",
+          "pinyin": "Tā shì nǐ de péngyou ma?"
+        },
+        {
+          "id": "she-my-teammate",
+          "hanzi": "她是我的队友。",
+          "pinyin": "Tā shì wǒ de duìyǒu."
+        },
+        {
+          "id": "she-not-teacher",
+          "hanzi": "她不是我的老师。",
+          "pinyin": "Tā bú shì wǒ de lǎoshī."
+        }
+      ],
+      "answer": "she-not-teacher",
+      "explanation": "Ce n’est pas ma professeure."
+    },
+    {
+      "id": "sport",
+      "prompt": "Dites que vous faites du 400 m haies.",
+      "choices": [
+        {
+          "id": "i-athlete",
+          "hanzi": "我是田径运动员。",
+          "pinyin": "Wǒ shì tiánjìng yùndòngyuán."
+        },
+        {
+          "id": "i-400h",
+          "hanzi": "我练四百米跨栏。",
+          "pinyin": "Wǒ liàn sìbǎi mǐ kuàlán."
+        },
+        {
+          "id": "he-run",
+          "hanzi": "他喜欢跑步。",
+          "pinyin": "Tā xǐhuan pǎobù."
+        }
+      ],
+      "answer": "i-400h",
+      "explanation": "Je fais du 400 m haies."
+    }
+  ]
+}

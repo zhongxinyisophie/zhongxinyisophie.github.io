@@ -1,0 +1,525 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "dislike-apple",
+      "kind": "expression",
+      "hanzi": "我不喜欢苹果。",
+      "pinyin": "Wǒ bù xǐhuan píngguǒ.",
+      "fr": "Je n’aime pas les pommes.",
+      "image": "images/apple.svg",
+      "imageAlt": "Je n’aime pas les pommes."
+    },
+    {
+      "id": "dislike-lemon",
+      "kind": "expression",
+      "hanzi": "我不喜欢柠檬。",
+      "pinyin": "Wǒ bù xǐhuan níngméng.",
+      "fr": "Je n’aime pas les citrons.",
+      "image": "images/lemon.svg",
+      "imageAlt": "Je n’aime pas les citrons."
+    },
+    {
+      "id": "like-tea",
+      "kind": "expression",
+      "hanzi": "我喜欢茶。",
+      "pinyin": "Wǒ xǐhuan chá.",
+      "fr": "J’aime le thé.",
+      "image": "images/tea.svg",
+      "imageAlt": "J’aime le thé."
+    },
+    {
+      "id": "dislike-tea",
+      "kind": "expression",
+      "hanzi": "我不喜欢茶。",
+      "pinyin": "Wǒ bù xǐhuan chá.",
+      "fr": "Je n’aime pas le thé.",
+      "image": "images/tea.svg",
+      "imageAlt": "Je n’aime pas le thé."
+    },
+    {
+      "id": "like-coffee",
+      "kind": "expression",
+      "hanzi": "我喜欢咖啡。",
+      "pinyin": "Wǒ xǐhuan kāfēi.",
+      "fr": "J’aime le café.",
+      "image": "images/coffee.svg",
+      "imageAlt": "J’aime le café."
+    },
+    {
+      "id": "dislike-coffee",
+      "kind": "expression",
+      "hanzi": "我不喜欢咖啡。",
+      "pinyin": "Wǒ bù xǐhuan kāfēi.",
+      "fr": "Je n’aime pas le café.",
+      "image": "images/coffee.svg",
+      "imageAlt": "Je n’aime pas le café."
+    },
+    {
+      "id": "dislike-chinese-food",
+      "kind": "expression",
+      "hanzi": "我不喜欢中国菜。",
+      "pinyin": "Wǒ bù xǐhuan Zhōngguó cài.",
+      "fr": "Je n’aime pas la cuisine chinoise.",
+      "image": "flags/cn.svg",
+      "imageAlt": "Je n’aime pas la cuisine chinoise."
+    },
+    {
+      "id": "dislike-run",
+      "kind": "expression",
+      "hanzi": "我不喜欢跑步。",
+      "pinyin": "Wǒ bù xǐhuan pǎobù.",
+      "fr": "Je n’aime pas courir.",
+      "image": "images/run.svg",
+      "imageAlt": "Je n’aime pas courir."
+    },
+    {
+      "id": "like-swim",
+      "kind": "expression",
+      "hanzi": "我喜欢游泳。",
+      "pinyin": "Wǒ xǐhuan yóuyǒng.",
+      "fr": "J’aime nager.",
+      "image": "images/swim.svg",
+      "imageAlt": "J’aime nager."
+    },
+    {
+      "id": "dislike-swim",
+      "kind": "expression",
+      "hanzi": "我不喜欢游泳。",
+      "pinyin": "Wǒ bù xǐhuan yóuyǒng.",
+      "fr": "Je n’aime pas nager.",
+      "image": "images/swim.svg",
+      "imageAlt": "Je n’aime pas nager."
+    },
+    {
+      "id": "dislike-strength",
+      "kind": "expression",
+      "hanzi": "我不喜欢力量训练。",
+      "pinyin": "Wǒ bù xǐhuan lìliang xùnliàn.",
+      "fr": "Je n’aime pas faire de la musculation.",
+      "image": "images/strength.svg",
+      "imageAlt": "Je n’aime pas faire de la musculation."
+    },
+    {
+      "id": "also-tea",
+      "kind": "expression",
+      "hanzi": "我也喜欢茶。",
+      "pinyin": "Wǒ yě xǐhuan chá.",
+      "fr": "Moi aussi, j’aime le thé.",
+      "image": "images/tea.svg",
+      "imageAlt": "Moi aussi, j’aime le thé."
+    },
+    {
+      "id": "also-run",
+      "kind": "expression",
+      "hanzi": "我也喜欢跑步。",
+      "pinyin": "Wǒ yě xǐhuan pǎobù.",
+      "fr": "Moi aussi, j’aime courir.",
+      "image": "images/run.svg",
+      "imageAlt": "Moi aussi, j’aime courir."
+    },
+    {
+      "id": "want-drink-water",
+      "kind": "expression",
+      "hanzi": "我现在想喝水。",
+      "pinyin": "Wǒ xiànzài xiǎng hē shuǐ.",
+      "fr": "J’ai envie de boire de l’eau maintenant.",
+      "image": "images/water.svg",
+      "imageAlt": "J’ai envie de boire de l’eau maintenant."
+    },
+    {
+      "id": "now-no-drink-coffee",
+      "kind": "expression",
+      "hanzi": "我现在不想喝咖啡。",
+      "pinyin": "Wǒ xiànzài bù xiǎng hē kāfēi.",
+      "fr": "Je n’ai pas envie de boire du café maintenant.",
+      "image": "images/coffee.svg",
+      "imageAlt": "Je n’ai pas envie de boire du café maintenant."
+    },
+    {
+      "id": "want-eat-apple",
+      "kind": "expression",
+      "hanzi": "我现在想吃苹果。",
+      "pinyin": "Wǒ xiànzài xiǎng chī píngguǒ.",
+      "fr": "J’ai envie de manger une pomme maintenant.",
+      "image": "images/apple.svg",
+      "imageAlt": "J’ai envie de manger une pomme maintenant."
+    },
+    {
+      "id": "now-no-swim",
+      "kind": "expression",
+      "hanzi": "我现在不想游泳。",
+      "pinyin": "Wǒ xiànzài bù xiǎng yóuyǒng.",
+      "fr": "Je n’ai pas envie de nager maintenant.",
+      "image": "images/swim.svg",
+      "imageAlt": "Je n’ai pas envie de nager maintenant."
+    },
+    {
+      "id": "want-rest",
+      "kind": "expression",
+      "hanzi": "我现在想休息。",
+      "pinyin": "Wǒ xiànzài xiǎng xiūxi.",
+      "fr": "J’ai envie de me reposer maintenant.",
+      "image": "images/rest.svg",
+      "imageAlt": "J’ai envie de me reposer maintenant."
+    },
+    {
+      "id": "want-train",
+      "kind": "expression",
+      "hanzi": "我现在想训练。",
+      "pinyin": "Wǒ xiànzài xiǎng xùnliàn.",
+      "fr": "J’ai envie de m’entraîner maintenant.",
+      "image": "images/train.svg",
+      "imageAlt": "J’ai envie de m’entraîner maintenant."
+    },
+    {
+      "id": "want-stretch",
+      "kind": "expression",
+      "hanzi": "我现在想拉伸。",
+      "pinyin": "Wǒ xiànzài xiǎng lāshēn.",
+      "fr": "J’ai envie de faire des étirements maintenant.",
+      "image": "images/stretch.svg",
+      "imageAlt": "J’ai envie de faire des étirements maintenant."
+    },
+    {
+      "id": "now-no-stretch",
+      "kind": "expression",
+      "hanzi": "我现在不想拉伸。",
+      "pinyin": "Wǒ xiànzài bù xiǎng lāshēn.",
+      "fr": "Je n’ai pas envie de faire des étirements maintenant.",
+      "image": "images/stretch.svg",
+      "imageAlt": "Je n’ai pas envie de faire des étirements maintenant."
+    },
+    {
+      "id": "q-like-run",
+      "kind": "expression",
+      "hanzi": "你喜欢跑步吗？",
+      "pinyin": "Nǐ xǐhuan pǎobù ma?",
+      "fr": "Tu aimes courir ?",
+      "image": "images/run.svg",
+      "imageAlt": "Tu aimes courir ?"
+    },
+    {
+      "id": "q-like-coffee",
+      "kind": "expression",
+      "hanzi": "你喜欢咖啡吗？",
+      "pinyin": "Nǐ xǐhuan kāfēi ma?",
+      "fr": "Tu aimes le café ?",
+      "image": "images/coffee.svg",
+      "imageAlt": "Tu aimes le café ?"
+    },
+    {
+      "id": "q-now-swim",
+      "kind": "expression",
+      "hanzi": "你现在想游泳吗？",
+      "pinyin": "Nǐ xiànzài xiǎng yóuyǒng ma?",
+      "fr": "Tu as envie de nager maintenant ?",
+      "image": "images/swim.svg",
+      "imageAlt": "Tu as envie de nager maintenant ?"
+    },
+    {
+      "id": "like-but",
+      "kind": "expression",
+      "hanzi": "我喜欢游泳，但是今天不想游泳。",
+      "pinyin": "Wǒ xǐhuan yóuyǒng, dànshì jīntiān bù xiǎng yóuyǒng.",
+      "fr": "J’aime nager, mais je n’en ai pas envie aujourd’hui.",
+      "image": "images/swim.svg",
+      "imageAlt": "J’aime nager, mais je n’en ai pas envie aujourd’hui."
+    },
+    {
+      "id": "she-dislike",
+      "kind": "expression",
+      "hanzi": "她不喜欢咖啡。",
+      "pinyin": "Tā bù xǐhuan kāfēi.",
+      "fr": "Elle n’aime pas le café.",
+      "image": "images/coffee.svg",
+      "imageAlt": "Elle n’aime pas le café."
+    },
+    {
+      "id": "they-like",
+      "kind": "expression",
+      "hanzi": "他们喜欢跑步。",
+      "pinyin": "Tāmen xǐhuan pǎobù.",
+      "fr": "Ils aiment courir.",
+      "image": "images/run.svg",
+      "imageAlt": "Ils aiment courir."
+    }
+  ],
+  "sections": [
+    {
+      "id": "likes",
+      "title": "J’aime / je n’aime pas",
+      "heading": "我不喜欢……",
+      "description": "Dites. Vérifiez.",
+      "itemIds": [],
+      "prompts": [
+        {
+          "cue": "Je n’aime pas les pommes.",
+          "answerId": "dislike-apple",
+          "image": "images/apple.svg"
+        },
+        {
+          "cue": "Je n’aime pas le café.",
+          "answerId": "dislike-coffee",
+          "image": "images/coffee.svg"
+        },
+        {
+          "cue": "Je n’aime pas le thé.",
+          "answerId": "dislike-tea",
+          "image": "images/tea.svg"
+        },
+        {
+          "cue": "Je n’aime pas les citrons.",
+          "answerId": "dislike-lemon",
+          "image": "images/lemon.svg"
+        },
+        {
+          "cue": "Je n’aime pas la cuisine chinoise.",
+          "answerId": "dislike-chinese-food",
+          "image": "flags/cn.svg"
+        },
+        {
+          "cue": "Je n’aime pas courir.",
+          "answerId": "dislike-run",
+          "image": "images/run.svg"
+        },
+        {
+          "cue": "Je n’aime pas nager.",
+          "answerId": "dislike-swim",
+          "image": "images/swim.svg"
+        },
+        {
+          "cue": "Je n’aime pas faire de la musculation.",
+          "answerId": "dislike-strength",
+          "image": "images/strength.svg"
+        }
+      ]
+    },
+    {
+      "id": "also",
+      "title": "Moi aussi",
+      "heading": "我也喜欢……",
+      "description": "Écoutez une préférence et répondez.",
+      "itemIds": [
+        "also-tea",
+        "also-run"
+      ],
+      "prompts": [
+        {
+          "cue": "Xinyi : J’aime le thé. Répondez : moi aussi.",
+          "answerId": "also-tea",
+          "image": "images/tea.svg"
+        },
+        {
+          "cue": "Xinyi : J’aime courir. Répondez : moi aussi.",
+          "answerId": "also-run",
+          "image": "images/run.svg"
+        }
+      ]
+    },
+    {
+      "id": "now",
+      "title": "Maintenant",
+      "heading": "我现在想／不想……",
+      "description": "Dites. Vérifiez.",
+      "itemIds": [],
+      "prompts": [
+        {
+          "cue": "J’ai envie de boire de l’eau maintenant.",
+          "answerId": "want-drink-water",
+          "image": "images/water.svg"
+        },
+        {
+          "cue": "Je n’ai pas envie de boire du café maintenant.",
+          "answerId": "now-no-drink-coffee",
+          "image": "images/coffee.svg"
+        },
+        {
+          "cue": "J’ai envie de manger une pomme maintenant.",
+          "answerId": "want-eat-apple",
+          "image": "images/apple.svg"
+        },
+        {
+          "cue": "Je n’ai pas envie de nager maintenant.",
+          "answerId": "now-no-swim",
+          "image": "images/swim.svg"
+        },
+        {
+          "cue": "J’ai envie de m’entraîner maintenant.",
+          "answerId": "want-train",
+          "image": "images/train.svg"
+        },
+        {
+          "cue": "Je n’ai pas envie de faire des étirements maintenant.",
+          "answerId": "now-no-stretch",
+          "image": "images/stretch.svg"
+        },
+        {
+          "cue": "J’ai envie de me reposer maintenant.",
+          "answerId": "want-rest",
+          "image": "images/rest.svg"
+        }
+      ],
+      "homework": "Dites deux envies réelles. Le lendemain, changez les actions."
+    },
+    {
+      "id": "talk",
+      "title": "On échange",
+      "heading": "喜欢吗？现在想吗？",
+      "description": "Répondez selon vos goûts et votre envie du moment.",
+      "itemIds": [
+        "q-like-run",
+        "q-like-coffee",
+        "q-now-swim"
+      ],
+      "dialogue": [
+        [
+          "A",
+          "你喜欢游泳吗？",
+          "Nǐ xǐhuan yóuyǒng ma?",
+          "Tu aimes nager ?"
+        ],
+        [
+          "B",
+          "喜欢。",
+          "Xǐhuan.",
+          "Oui."
+        ],
+        [
+          "A",
+          "你现在想游泳吗？",
+          "Nǐ xiànzài xiǎng yóuyǒng ma?",
+          "Tu as envie de nager maintenant ?"
+        ],
+        [
+          "B",
+          "我现在不想游泳。",
+          "Wǒ xiànzài bù xiǎng yóuyǒng.",
+          "Je n’ai pas envie de nager maintenant."
+        ]
+      ],
+      "prompts": [
+        {
+          "cue": "elle / ne pas aimer le café",
+          "answerId": "she-dislike",
+          "image": "images/coffee.svg"
+        },
+        {
+          "cue": "ils / aimer courir",
+          "answerId": "they-like",
+          "image": "images/run.svg"
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "title": "Pour aller plus loin",
+      "heading": "喜欢，但是今天不想",
+      "description": "Un goût et une envie peuvent être différents.",
+      "itemIds": [
+        "like-but"
+      ]
+    },
+    {
+      "id": "scenes",
+      "title": "Je vérifie",
+      "heading": "À vous",
+      "description": "",
+      "itemIds": []
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "dislike",
+      "prompt": "Dites que vous n’aimez pas le café.",
+      "choices": [
+        {
+          "id": "like-coffee",
+          "hanzi": "我喜欢咖啡。",
+          "pinyin": "Wǒ xǐhuan kāfēi."
+        },
+        {
+          "id": "dislike-coffee",
+          "hanzi": "我不喜欢咖啡。",
+          "pinyin": "Wǒ bù xǐhuan kāfēi."
+        },
+        {
+          "id": "now-no-drink-coffee",
+          "hanzi": "我现在不想喝咖啡。",
+          "pinyin": "Wǒ xiànzài bù xiǎng hē kāfēi."
+        }
+      ],
+      "answer": "dislike-coffee",
+      "explanation": "Je n’aime pas le café."
+    },
+    {
+      "id": "no-now",
+      "prompt": "Dites que vous n’avez pas envie de nager maintenant.",
+      "choices": [
+        {
+          "id": "like-swim",
+          "hanzi": "我喜欢游泳。",
+          "pinyin": "Wǒ xǐhuan yóuyǒng."
+        },
+        {
+          "id": "dislike-swim",
+          "hanzi": "我不喜欢游泳。",
+          "pinyin": "Wǒ bù xǐhuan yóuyǒng."
+        },
+        {
+          "id": "now-no-swim",
+          "hanzi": "我现在不想游泳。",
+          "pinyin": "Wǒ xiànzài bù xiǎng yóuyǒng."
+        }
+      ],
+      "answer": "now-no-swim",
+      "explanation": "Je n’ai pas envie de nager maintenant."
+    },
+    {
+      "id": "me-too",
+      "prompt": "Xinyi aime le thé. Vous aussi.",
+      "choices": [
+        {
+          "id": "like-tea",
+          "hanzi": "我喜欢茶。",
+          "pinyin": "Wǒ xǐhuan chá."
+        },
+        {
+          "id": "also-tea",
+          "hanzi": "我也喜欢茶。",
+          "pinyin": "Wǒ yě xǐhuan chá."
+        },
+        {
+          "id": "dislike-tea",
+          "hanzi": "我不喜欢茶。",
+          "pinyin": "Wǒ bù xǐhuan chá."
+        }
+      ],
+      "answer": "also-tea",
+      "explanation": "Moi aussi, j’aime le thé."
+    },
+    {
+      "id": "stretch",
+      "prompt": "Dites que vous avez envie de faire des étirements maintenant.",
+      "choices": [
+        {
+          "id": "want-stretch",
+          "hanzi": "我现在想拉伸。",
+          "pinyin": "Wǒ xiànzài xiǎng lāshēn."
+        },
+        {
+          "id": "now-no-stretch",
+          "hanzi": "我现在不想拉伸。",
+          "pinyin": "Wǒ xiànzài bù xiǎng lāshēn."
+        },
+        {
+          "id": "want-train",
+          "hanzi": "我现在想训练。",
+          "pinyin": "Wǒ xiànzài xiǎng xùnliàn."
+        }
+      ],
+      "answer": "want-stretch",
+      "explanation": "J’ai envie de faire des étirements maintenant."
+    }
+  ]
+}

@@ -1,0 +1,497 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "can-swim",
+      "kind": "expression",
+      "hanzi": "我会游泳。",
+      "pinyin": "Wǒ huì yóuyǒng.",
+      "fr": "Je sais nager.",
+      "image": "images/swim.svg",
+      "imageAlt": "Je sais nager."
+    },
+    {
+      "id": "cannot-swim",
+      "kind": "expression",
+      "hanzi": "我不会游泳。",
+      "pinyin": "Wǒ bú huì yóuyǒng.",
+      "fr": "Je ne sais pas nager.",
+      "image": "images/swim.svg",
+      "imageAlt": "Je ne sais pas nager."
+    },
+    {
+      "id": "q-swim",
+      "kind": "expression",
+      "hanzi": "你会游泳吗？",
+      "pinyin": "Nǐ huì yóuyǒng ma?",
+      "fr": "Tu sais nager ?",
+      "image": "images/swim.svg",
+      "imageAlt": "Tu sais nager ?"
+    },
+    {
+      "id": "can-drive",
+      "kind": "expression",
+      "hanzi": "我会开车。",
+      "pinyin": "Wǒ huì kāichē.",
+      "fr": "Je sais conduire.",
+      "image": "images/drive.svg",
+      "imageAlt": "Je sais conduire."
+    },
+    {
+      "id": "cannot-drive",
+      "kind": "expression",
+      "hanzi": "我不会开车。",
+      "pinyin": "Wǒ bú huì kāichē.",
+      "fr": "Je ne sais pas conduire.",
+      "image": "images/drive.svg",
+      "imageAlt": "Je ne sais pas conduire."
+    },
+    {
+      "id": "q-drive",
+      "kind": "expression",
+      "hanzi": "你会开车吗？",
+      "pinyin": "Nǐ huì kāichē ma?",
+      "fr": "Tu sais conduire ?",
+      "image": "images/drive.svg",
+      "imageAlt": "Tu sais conduire ?"
+    },
+    {
+      "id": "can-cook",
+      "kind": "expression",
+      "hanzi": "我会做饭。",
+      "pinyin": "Wǒ huì zuòfàn.",
+      "fr": "Je sais cuisiner.",
+      "image": "images/cook.svg",
+      "imageAlt": "Je sais cuisiner."
+    },
+    {
+      "id": "cannot-cook",
+      "kind": "expression",
+      "hanzi": "我不会做饭。",
+      "pinyin": "Wǒ bú huì zuòfàn.",
+      "fr": "Je ne sais pas cuisiner.",
+      "image": "images/cook.svg",
+      "imageAlt": "Je ne sais pas cuisiner."
+    },
+    {
+      "id": "q-cook",
+      "kind": "expression",
+      "hanzi": "你会做饭吗？",
+      "pinyin": "Nǐ huì zuòfàn ma?",
+      "fr": "Tu sais cuisiner ?",
+      "image": "images/cook.svg",
+      "imageAlt": "Tu sais cuisiner ?"
+    },
+    {
+      "id": "can-bike",
+      "kind": "expression",
+      "hanzi": "我会骑自行车。",
+      "pinyin": "Wǒ huì qí zìxíngchē.",
+      "fr": "Je sais faire du vélo.",
+      "image": "images/bike.svg",
+      "imageAlt": "Je sais faire du vélo."
+    },
+    {
+      "id": "cannot-bike",
+      "kind": "expression",
+      "hanzi": "我不会骑自行车。",
+      "pinyin": "Wǒ bú huì qí zìxíngchē.",
+      "fr": "Je ne sais pas faire du vélo.",
+      "image": "images/bike.svg",
+      "imageAlt": "Je ne sais pas faire du vélo."
+    },
+    {
+      "id": "q-bike",
+      "kind": "expression",
+      "hanzi": "你会骑自行车吗？",
+      "pinyin": "Nǐ huì qí zìxíngchē ma?",
+      "fr": "Tu sais faire du vélo ?",
+      "image": "images/bike.svg",
+      "imageAlt": "Tu sais faire du vélo ?"
+    },
+    {
+      "id": "can-speak-cn",
+      "kind": "expression",
+      "hanzi": "我会说中文。",
+      "pinyin": "Wǒ huì shuō Zhōngwén.",
+      "fr": "Je sais parler chinois.",
+      "image": "flags/cn.svg",
+      "imageAlt": "Je sais parler chinois."
+    },
+    {
+      "id": "q-speak-cn",
+      "kind": "expression",
+      "hanzi": "你会说中文吗？",
+      "pinyin": "Nǐ huì shuō Zhōngwén ma?",
+      "fr": "Tu sais parler chinois ?",
+      "image": "flags/cn.svg",
+      "imageAlt": "Tu sais parler chinois ?"
+    },
+    {
+      "id": "can-speak-fr",
+      "kind": "expression",
+      "hanzi": "我会说法语。",
+      "pinyin": "Wǒ huì shuō Fǎyǔ.",
+      "fr": "Je sais parler français.",
+      "image": "flags/fr.svg",
+      "imageAlt": "Je sais parler français."
+    },
+    {
+      "id": "q-speak-fr",
+      "kind": "expression",
+      "hanzi": "你会说法语吗？",
+      "pinyin": "Nǐ huì shuō Fǎyǔ ma?",
+      "fr": "Tu sais parler français ?",
+      "image": "flags/fr.svg",
+      "imageAlt": "Tu sais parler français ?"
+    },
+    {
+      "id": "can-speak-en",
+      "kind": "expression",
+      "hanzi": "我会说英语。",
+      "pinyin": "Wǒ huì shuō Yīngyǔ.",
+      "fr": "Je sais parler anglais.",
+      "image": "flags/gb.svg",
+      "imageAlt": "Je sais parler anglais."
+    },
+    {
+      "id": "q-speak-en",
+      "kind": "expression",
+      "hanzi": "你会说英语吗？",
+      "pinyin": "Nǐ huì shuō Yīngyǔ ma?",
+      "fr": "Tu sais parler anglais ?",
+      "image": "flags/gb.svg",
+      "imageAlt": "Tu sais parler anglais ?"
+    },
+    {
+      "id": "she-swim",
+      "kind": "expression",
+      "hanzi": "她会游泳。",
+      "pinyin": "Tā huì yóuyǒng.",
+      "fr": "Elle sait nager.",
+      "image": "images/swim.svg",
+      "imageAlt": "Elle sait nager."
+    },
+    {
+      "id": "he-cook",
+      "kind": "expression",
+      "hanzi": "他会做饭。",
+      "pinyin": "Tā huì zuòfàn.",
+      "fr": "Il sait cuisiner.",
+      "image": "images/cook.svg",
+      "imageAlt": "Il sait cuisiner."
+    },
+    {
+      "id": "they-noswim",
+      "kind": "expression",
+      "hanzi": "他们不会游泳。",
+      "pinyin": "Tāmen bú huì yóuyǒng.",
+      "fr": "Ils ne savent pas nager.",
+      "image": "images/swim.svg",
+      "imageAlt": "Ils ne savent pas nager."
+    },
+    {
+      "id": "she-nodrive",
+      "kind": "expression",
+      "hanzi": "她不会开车。",
+      "pinyin": "Tā bú huì kāichē.",
+      "fr": "Elle ne sait pas conduire.",
+      "image": "images/drive.svg",
+      "imageAlt": "Elle ne sait pas conduire."
+    },
+    {
+      "id": "yes-you",
+      "kind": "expression",
+      "hanzi": "会。你呢？",
+      "pinyin": "Huì. Nǐ ne?",
+      "fr": "Oui. Et toi ?"
+    },
+    {
+      "id": "no",
+      "kind": "expression",
+      "hanzi": "不会。",
+      "pinyin": "Bú huì.",
+      "fr": "Non."
+    }
+  ],
+  "sections": [
+    {
+      "id": "can",
+      "title": "Je sais…",
+      "heading": "我会……",
+      "description": "Gardez 我会, changez l’activité.",
+      "itemIds": [],
+      "prompts": [
+        {
+          "cue": "nager",
+          "answerId": "can-swim",
+          "image": "images/swim.svg"
+        },
+        {
+          "cue": "conduire",
+          "answerId": "can-drive",
+          "image": "images/drive.svg"
+        },
+        {
+          "cue": "cuisiner",
+          "answerId": "can-cook",
+          "image": "images/cook.svg"
+        },
+        {
+          "cue": "faire du vélo",
+          "answerId": "can-bike",
+          "image": "images/bike.svg"
+        },
+        {
+          "cue": "parler chinois",
+          "answerId": "can-speak-cn",
+          "image": "flags/cn.svg"
+        },
+        {
+          "cue": "parler français",
+          "answerId": "can-speak-fr",
+          "image": "flags/fr.svg"
+        },
+        {
+          "cue": "parler anglais",
+          "answerId": "can-speak-en",
+          "image": "flags/gb.svg"
+        }
+      ],
+      "homework": "Dites trois capacités réelles, puis recommencez sans les images."
+    },
+    {
+      "id": "negative",
+      "title": "Je ne sais pas…",
+      "heading": "我不会……",
+      "description": "Dites. Vérifiez.",
+      "itemIds": [],
+      "panels": [
+        {
+          "title": "不会 bú huì",
+          "text": "不 se prononce bú devant huì. 会 exprime ici une capacité apprise."
+        }
+      ],
+      "prompts": [
+        {
+          "cue": "Je ne sais pas nager.",
+          "answerId": "cannot-swim",
+          "image": "images/swim.svg"
+        },
+        {
+          "cue": "Je ne sais pas conduire.",
+          "answerId": "cannot-drive",
+          "image": "images/drive.svg"
+        },
+        {
+          "cue": "Je ne sais pas cuisiner.",
+          "answerId": "cannot-cook",
+          "image": "images/cook.svg"
+        },
+        {
+          "cue": "Je ne sais pas faire du vélo.",
+          "answerId": "cannot-bike",
+          "image": "images/bike.svg"
+        }
+      ]
+    },
+    {
+      "id": "people",
+      "title": "Il, elle, ils",
+      "heading": "换人称说",
+      "description": "Dites. Vérifiez.",
+      "itemIds": [],
+      "prompts": [
+        {
+          "cue": "elle / savoir nager",
+          "answerId": "she-swim",
+          "image": "images/swim.svg"
+        },
+        {
+          "cue": "il / savoir cuisiner",
+          "answerId": "he-cook",
+          "image": "images/cook.svg"
+        },
+        {
+          "cue": "ils / ne pas savoir nager",
+          "answerId": "they-noswim",
+          "image": "images/swim.svg"
+        },
+        {
+          "cue": "elle / ne pas savoir conduire",
+          "answerId": "she-nodrive",
+          "image": "images/drive.svg"
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "title": "Questions et réponses",
+      "heading": "你会……吗？",
+      "description": "Posez la question, puis répondez selon votre situation.",
+      "itemIds": [
+        "yes-you",
+        "no"
+      ],
+      "prompts": [
+        {
+          "cue": "Demandez : nager ?",
+          "answerId": "q-swim",
+          "image": "images/swim.svg"
+        },
+        {
+          "cue": "Demandez : conduire ?",
+          "answerId": "q-drive",
+          "image": "images/drive.svg"
+        },
+        {
+          "cue": "Demandez : cuisiner ?",
+          "answerId": "q-cook",
+          "image": "images/cook.svg"
+        },
+        {
+          "cue": "Demandez : faire du vélo ?",
+          "answerId": "q-bike",
+          "image": "images/bike.svg"
+        },
+        {
+          "cue": "Demandez : parler chinois ?",
+          "answerId": "q-speak-cn",
+          "image": "flags/cn.svg"
+        },
+        {
+          "cue": "Demandez : parler français ?",
+          "answerId": "q-speak-fr",
+          "image": "flags/fr.svg"
+        },
+        {
+          "cue": "Demandez : parler anglais ?",
+          "answerId": "q-speak-en",
+          "image": "flags/gb.svg"
+        }
+      ],
+      "dialogue": [
+        [
+          "A",
+          "你会游泳吗？",
+          "Nǐ huì yóuyǒng ma?",
+          "Tu sais nager ?"
+        ],
+        [
+          "B",
+          "会。你呢？",
+          "Huì. Nǐ ne?",
+          "Oui. Et toi ?"
+        ],
+        [
+          "A",
+          "我不会游泳。",
+          "Wǒ bú huì yóuyǒng.",
+          "Je ne sais pas nager."
+        ]
+      ],
+      "homework": "Posez deux questions. Répondez à voix haute, puis changez de rôle."
+    },
+    {
+      "id": "scenes",
+      "title": "Je vérifie",
+      "heading": "À vous",
+      "description": "",
+      "itemIds": []
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "cannot-drive",
+      "prompt": "Dites que vous ne savez pas conduire.",
+      "choices": [
+        {
+          "id": "can-drive",
+          "hanzi": "我会开车。",
+          "pinyin": "Wǒ huì kāichē."
+        },
+        {
+          "id": "cannot-drive",
+          "hanzi": "我不会开车。",
+          "pinyin": "Wǒ bú huì kāichē."
+        },
+        {
+          "id": "can-cook",
+          "hanzi": "我会做饭。",
+          "pinyin": "Wǒ huì zuòfàn."
+        }
+      ],
+      "answer": "cannot-drive",
+      "explanation": "Je ne sais pas conduire."
+    },
+    {
+      "id": "ask-swim",
+      "prompt": "Demandez si la personne sait nager.",
+      "choices": [
+        {
+          "id": "can-swim",
+          "hanzi": "我会游泳。",
+          "pinyin": "Wǒ huì yóuyǒng."
+        },
+        {
+          "id": "q-swim",
+          "hanzi": "你会游泳吗？",
+          "pinyin": "Nǐ huì yóuyǒng ma?"
+        },
+        {
+          "id": "cannot-swim",
+          "hanzi": "我不会游泳。",
+          "pinyin": "Wǒ bú huì yóuyǒng."
+        }
+      ],
+      "answer": "q-swim",
+      "explanation": "Tu sais nager ?"
+    },
+    {
+      "id": "she",
+      "prompt": "Dites qu’elle sait nager.",
+      "choices": [
+        {
+          "id": "can-swim",
+          "hanzi": "我会游泳。",
+          "pinyin": "Wǒ huì yóuyǒng."
+        },
+        {
+          "id": "she-swim",
+          "hanzi": "她会游泳。",
+          "pinyin": "Tā huì yóuyǒng."
+        },
+        {
+          "id": "they-noswim",
+          "hanzi": "他们不会游泳。",
+          "pinyin": "Tāmen bú huì yóuyǒng."
+        }
+      ],
+      "answer": "she-swim",
+      "explanation": "Elle sait nager."
+    },
+    {
+      "id": "they",
+      "prompt": "Dites qu’ils ne savent pas nager.",
+      "choices": [
+        {
+          "id": "cannot-swim",
+          "hanzi": "我不会游泳。",
+          "pinyin": "Wǒ bú huì yóuyǒng."
+        },
+        {
+          "id": "she-swim",
+          "hanzi": "她会游泳。",
+          "pinyin": "Tā huì yóuyǒng."
+        },
+        {
+          "id": "they-noswim",
+          "hanzi": "他们不会游泳。",
+          "pinyin": "Tāmen bú huì yóuyǒng."
+        }
+      ],
+      "answer": "they-noswim",
+      "explanation": "Ils ne savent pas nager."
+    }
+  ]
+}
