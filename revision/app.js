@@ -41,7 +41,7 @@ function flagImage(code){return '<img class="country-flag" src="./flags/'+esc(co
 function sectionExtras(s,l){
  const panels=(s.panels||[]).map(p=>'<div class="study-panel"><h3>'+esc(p.title)+'</h3><p>'+esc(p.text)+'</p></div>').join('');
  const dialog=s.dialogue?'<div class="study-panel"><h3>Un petit dialogue · 短对话</h3><div class="oral-dialogue">'+s.dialogue.map(r=>'<div><b>'+esc(r[0])+'</b><p lang="zh-Hans">'+esc(r[1])+'</p><p class="dialogue-py">'+esc(r[2])+'</p><p>'+esc(r[3])+'</p></div>').join('')+'</div></div>':'';
- const drills=s.prompts?'<div class="drill-toolbar"><button class="quiet" data-shuffle>Mélanger ↻</button></div><div class="oral-drills">'+s.prompts.map((r,i)=>'<article class="study-panel oral-prompt"><span class="eyebrow">'+(i+1)+' · À vous de parler</span>'+(r.image?cueImage(r.image,r.cue):'')+(r.flag?flagImage(r.flag):'')+'<h3>'+esc(r.cue)+'</h3><p>Dites. Vérifiez.</p><details><summary>Voir le modèle · 查看示范</summary>'+card(l.items.find(x=>x.id===r.answerId))+'</details></article>').join('')+'</div>':'';
+ const drills=s.prompts?'<div class="drill-toolbar"><button class="quiet" data-shuffle>Mélanger ↻</button></div><div class="oral-drills">'+s.prompts.map((r,i)=>'<article class="study-panel oral-prompt">'+(r.image?cueImage(r.image,r.cue):'')+(r.flag?flagImage(r.flag):'')+'<h3>'+esc(r.cue)+'</h3><details><summary>Voir le modèle · 查看示范</summary>'+card(l.items.find(x=>x.id===r.answerId))+'</details></article>').join('')+'</div>':'';
  return panels+dialog+drills;
 }
 function renderCourseSection(){

@@ -116,6 +116,77 @@
       "hanzi": "他们",
       "pinyin": "tāmen",
       "fr": "ils"
+    },
+    {
+      "id": "football",
+      "kind": "skill",
+      "hanzi": "踢足球",
+      "pinyin": "tī zúqiú",
+      "fr": "jouer au football",
+      "image": "images/football.svg",
+      "imageAlt": "jouer au football"
+    },
+    {
+      "id": "basketball",
+      "kind": "skill",
+      "hanzi": "打篮球",
+      "pinyin": "dǎ lánqiú",
+      "fr": "jouer au basket",
+      "image": "images/basketball.svg",
+      "imageAlt": "jouer au basket"
+    },
+    {
+      "id": "sing",
+      "kind": "skill",
+      "hanzi": "唱歌",
+      "pinyin": "chànggē",
+      "fr": "chanter",
+      "image": "images/sing.svg",
+      "imageAlt": "chanter"
+    },
+    {
+      "id": "dance",
+      "kind": "skill",
+      "hanzi": "跳舞",
+      "pinyin": "tiàowǔ",
+      "fr": "danser",
+      "image": "images/dance.svg",
+      "imageAlt": "danser"
+    },
+    {
+      "id": "ta-neutral",
+      "kind": "expression",
+      "hanzi": "它",
+      "pinyin": "tā",
+      "fr": "il / elle (animal ou chose)"
+    },
+    {
+      "id": "women",
+      "kind": "expression",
+      "hanzi": "我们",
+      "pinyin": "wǒmen",
+      "fr": "nous"
+    },
+    {
+      "id": "nimen",
+      "kind": "expression",
+      "hanzi": "你们",
+      "pinyin": "nǐmen",
+      "fr": "vous (plusieurs personnes)"
+    },
+    {
+      "id": "tamen-f",
+      "kind": "expression",
+      "hanzi": "她们",
+      "pinyin": "tāmen",
+      "fr": "elles"
+    },
+    {
+      "id": "tamen-neutral",
+      "kind": "expression",
+      "hanzi": "它们",
+      "pinyin": "tāmen",
+      "fr": "ils / elles (animaux ou choses)"
     }
   ],
   "sections": [
@@ -142,19 +213,28 @@
       "itemIds": [
         "wo",
         "ni",
-        "ta-m",
         "ta-f",
-        "tamen"
+        "ta-m",
+        "ta-neutral",
+        "women",
+        "nimen",
+        "tamen",
+        "tamen-f",
+        "tamen-neutral"
       ]
     },
     {
       "id": "extra",
       "title": "Pour aller plus loin",
       "heading": "再选一个技能",
-      "description": "Deux activités en plus.",
+      "description": "Six activités pour varier les phrases avec 会 / 不会.",
       "itemIds": [
         "ski",
-        "tennis"
+        "tennis",
+        "football",
+        "basketball",
+        "sing",
+        "dance"
       ]
     }
   ]
