@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>巴黎生活法语听说练习｜日常对话与录音跟读</title>
+<title>日常法语｜听说练习与录音跟读</title>
 <link rel="canonical" href="https://zhongxinyisophie.github.io/paris-french/">
-<meta name="description" content="面向中文学习者的巴黎生活法语听说练习。通过点餐、问路、购物、接快递等 10 个主题练习 50 句日常法语，配有中文翻译、真人示范、慢速播放和录音回听。">
+<meta name="description" content="面向中文学习者的日常法语听说练习。通过点餐、问路、购物、接快递等 10 个主题练习 50 句常用法语，配有中文翻译、真人示范、慢速播放和录音回听。">
 <style>
 :root{color-scheme:light;--ink:#172e29;--muted:#4e625b;--green:#185c47;--pale:#e2eee7;--edge:#d5e0d9;--paper:#f5f8f5;--white:#fff}
 *{box-sizing:border-box}
@@ -59,9 +59,9 @@ details>div{padding-bottom:12px}
 </style>
 </head>
 <body>
-<header><div class="wrap"><a class="brand" href="#top"><span class="mark" aria-hidden="true">F</span> 巴黎生活法语</a><a href="#topics">选择课程</a></div></header>
+<header><div class="wrap"><a class="brand" href="#top"><span class="mark" aria-hidden="true">F</span> 日常法语</a><a href="#topics">选择课程</a></div></header>
 <main class="wrap" id="top">
-<section class="hero"><h1>巴黎生活法语听说练习</h1><p>点餐、问路、购物、接快递。每天练习约 30 分钟。</p></section>
+<section class="hero"><h1>日常法语</h1><p>点餐、问路、购物、接快递。每天练习约 30 分钟。</p></section>
 <div class="grid">
 <aside class="panel" id="topics"><h2>课程目录</h2><nav class="toc" id="toc" aria-label="课程目录"></nav></aside>
 <section class="panel" aria-labelledby="lesson-title">
@@ -79,7 +79,7 @@ details>div{padding-bottom:12px}
   <div id="practice" class="practice" tabindex="-1"></div>
   <p id="speech-status" class="status" role="status"></p>
   <div class="actions">
-    <div class="row"><button id="record">开始录音</button><button id="stop" disabled>停止录音</button><button id="share-recording" disabled>发送录音</button><button id="download-recording" disabled>下载录音</button><button id="replay" hidden>听我的录音</button><button id="compare" hidden>再听示范</button></div>
+    <div class="row"><button id="record">开始录音</button><button id="stop" disabled>停止录音</button><button id="share-recording" disabled>发送录音</button><button id="replay" hidden>听我的录音</button><button id="compare" hidden>再听示范</button></div>
     <p id="mic-status" class="status" role="status"></p>
     <audio id="audio" preload="metadata" hidden></audio>
   </div>
@@ -1584,7 +1584,7 @@ function clearRecording() {
   recordingUrl = null;
   recordingFile = null;
   $("replay").hidden = $("compare").hidden = true;
-  $("share-recording").disabled = $("download-recording").disabled = true;
+  $("share-recording").disabled = true;
   $("record").disabled = false;
   $("stop").disabled = true;
   $("mic-status").textContent = "";
@@ -1640,7 +1640,7 @@ async function record() {
       recordingUrl = URL.createObjectURL(recordingFile);
       $("audio").src = recordingUrl;
       $("replay").hidden = $("compare").hidden = false;
-      $("share-recording").disabled = $("download-recording").disabled = false;
+      $("share-recording").disabled = false;
       $("compare").onclick = () => speak(spokenReference);
       $("mic-status").textContent = "";
       if (document.activeElement === document.body) $("replay").focus();
@@ -1676,17 +1676,7 @@ async function shareRecording() {
   } catch (error) {
     if (error.name === "AbortError" || file !== recordingFile) return;
   }
-  downloadRecording();
-}
-function downloadRecording() {
-  if (!recordingFile || !recordingUrl) return;
-  const link = document.createElement("a");
-  link.href = recordingUrl;
-  link.download = recordingFile.name;
-  document.body.append(link);
-  link.click();
-  link.remove();
-  $("mic-status").textContent = "在微信聊天里选择「文件」，把刚下载的录音发给老师。";
+  $("mic-status").textContent = "这个浏览器无法分享录音。请用手机浏览器打开网页，再试一次。";
 }
 function go(nextTopic, nextStep, focus = true) {
   clearRecording();
@@ -1850,7 +1840,6 @@ $("chinese").onclick = () => {
 $("record").onclick = record;
 $("stop").onclick = stopRecording;
 $("share-recording").onclick = shareRecording;
-$("download-recording").onclick = downloadRecording;
 $("replay").onclick = () => {
   haltSpeech();
   $("audio").currentTime = 0;
