@@ -79,7 +79,7 @@ details>div{padding-bottom:12px}
   <div id="practice" class="practice" tabindex="-1"></div>
   <p id="speech-status" class="status" role="status"></p>
   <div class="actions">
-    <div class="row"><button id="record">开始录音</button><button id="stop" disabled>停止录音</button><button id="replay" hidden>听我的录音</button><button id="compare" hidden>再听示范</button><button id="share-recording" hidden>发送录音</button></div>
+    <div class="row"><button id="record">开始录音</button><button id="stop" disabled>停止录音</button><button id="share-recording" disabled>发送录音</button><button id="replay" hidden>听我的录音</button><button id="compare" hidden>再听示范</button></div>
     <p id="mic-status" class="status" role="status"></p>
     <audio id="audio" preload="metadata" hidden></audio>
   </div>
@@ -1583,7 +1583,8 @@ function clearRecording() {
   if (recordingUrl) URL.revokeObjectURL(recordingUrl);
   recordingUrl = null;
   recordingFile = null;
-  $("replay").hidden = $("compare").hidden = $("share-recording").hidden = true;
+  $("replay").hidden = $("compare").hidden = true;
+  $("share-recording").disabled = true;
   $("record").disabled = false;
   $("stop").disabled = true;
   $("mic-status").textContent = "";
@@ -1638,7 +1639,8 @@ async function record() {
       recordingFile = new File(chunks, "法语录音-" + courseNames[topic] + "-" + dateKey() + "." + extension, {type});
       recordingUrl = URL.createObjectURL(recordingFile);
       $("audio").src = recordingUrl;
-      $("replay").hidden = $("compare").hidden = $("share-recording").hidden = false;
+      $("replay").hidden = $("compare").hidden = false;
+      $("share-recording").disabled = false;
       $("compare").onclick = () => speak(spokenReference);
       $("mic-status").textContent = "";
       if (document.activeElement === document.body) $("replay").focus();
