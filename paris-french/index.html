@@ -79,7 +79,7 @@ details>div{padding-bottom:12px}
   <div id="practice" class="practice" tabindex="-1"></div>
   <p id="speech-status" class="status" role="status"></p>
   <div class="actions">
-    <div class="row"><button id="record">开始录音</button><button id="stop" disabled>停止录音</button><button id="replay" hidden>听我的录音</button><button id="compare" hidden>再听示范</button></div>
+    <div class="row"><button id="record">开始录音</button><button id="stop" disabled>停止录音</button><button id="replay" hidden>听我的录音</button><button id="compare" hidden>再听示范</button><button id="share-recording" hidden>发送录音</button></div>
     <p id="mic-status" class="status" role="status"></p>
     <audio id="audio" preload="metadata" hidden></audio>
   </div>
@@ -1466,6 +1466,7 @@ try {
 let {topic, step} = saved;
 let item = 0, variant = 0, showFrench = true, showChinese = true, slow = false, reveal = false;
 let recorder, stream, timer, recordingUrl, reference = "", busy = false, version = 0;
+let recordingFile = null;
 const labels = ["跟读练习", "换词练习", "情景对话"];
 const courseNames = ["问候介绍", "餐饮点单", "问路出行", "购物付款", "酒店入住", "看病求助", "电话办事", "天气日程", "表达喜好", "礼貌用语"];
 const speech = window.speechSynthesis;
@@ -1581,7 +1582,8 @@ function clearRecording() {
   audio.removeAttribute("src");
   if (recordingUrl) URL.revokeObjectURL(recordingUrl);
   recordingUrl = null;
-  $("replay").hidden = $("compare").hidden = true;
+  recordingFile = null;
+  $("replay").hidden = $("compare").hidden = $("share-recording").hidden = true;
   $("record").disabled = false;
   $("stop").disabled = true;
   $("mic-status").textContent = "";
@@ -1630,9 +1632,13 @@ async function record() {
         $("mic-status").textContent = "这次没录上，请再试一次。";
         return;
       }
-      recordingUrl = URL.createObjectURL(new Blob(chunks, {type:take.mimeType || chunks[0].type}));
+      const type = (take.mimeType || chunks[0].type).split(";")[0].toLowerCase();
+      const extensions = {"audio/webm":"webm","video/webm":"webm","audio/mp4":"m4a","video/mp4":"mp4","audio/ogg":"ogg","audio/wav":"wav","audio/mpeg":"mp3","audio/aac":"aac"};
+      const extension = extensions[type] || "audio";
+      recordingFile = new File(chunks, "法语录音-" + courseNames[topic] + "-" + dateKey() + "." + extension, {type});
+      recordingUrl = URL.createObjectURL(recordingFile);
       $("audio").src = recordingUrl;
-      $("replay").hidden = $("compare").hidden = false;
+      $("replay").hidden = $("compare").hidden = $("share-recording").hidden = false;
       $("compare").onclick = () => speak(spokenReference);
       $("mic-status").textContent = "";
       if (document.activeElement === document.body) $("replay").focus();
@@ -1655,6 +1661,26 @@ function stopRecording() {
     recorder.stop();
     $("stop").disabled = true;
   }
+}
+async function shareRecording() {
+  const file = recordingFile;
+  if (!file) return;
+  const data = {files:[file]};
+  try {
+    if (navigator.share && (!navigator.canShare || navigator.canShare(data))) {
+      await navigator.share(data);
+      return;
+    }
+  } catch (error) {
+    if (error.name === "AbortError" || file !== recordingFile) return;
+  }
+  const link = document.createElement("a");
+  link.href = recordingUrl;
+  link.download = file.name;
+  document.body.append(link);
+  link.click();
+  link.remove();
+  $("mic-status").textContent = "请在下载文件里找到这段录音，再发给老师。";
 }
 function go(nextTopic, nextStep, focus = true) {
   clearRecording();
@@ -1817,6 +1843,7 @@ $("chinese").onclick = () => {
 };
 $("record").onclick = record;
 $("stop").onclick = stopRecording;
+$("share-recording").onclick = shareRecording;
 $("replay").onclick = () => {
   haltSpeech();
   $("audio").currentTime = 0;
