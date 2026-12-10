@@ -79,7 +79,7 @@ details>div{padding-bottom:12px}
   <div id="practice" class="practice" tabindex="-1"></div>
   <p id="speech-status" class="status" role="status"></p>
   <div class="actions">
-    <div class="row"><button id="record">开始录音</button><button id="stop" disabled>停止录音</button><button id="share-recording" disabled>发送录音</button><button id="replay" hidden>听我的录音</button><button id="compare" hidden>再听示范</button></div>
+    <div class="row"><button id="record">开始录音</button><button id="stop" disabled>停止录音</button><button id="share-recording" disabled>发送录音</button><button id="download-recording" disabled>下载录音</button><button id="replay" hidden>听我的录音</button><button id="compare" hidden>再听示范</button></div>
     <p id="mic-status" class="status" role="status"></p>
     <audio id="audio" preload="metadata" hidden></audio>
   </div>
@@ -1584,7 +1584,7 @@ function clearRecording() {
   recordingUrl = null;
   recordingFile = null;
   $("replay").hidden = $("compare").hidden = true;
-  $("share-recording").disabled = true;
+  $("share-recording").disabled = $("download-recording").disabled = true;
   $("record").disabled = false;
   $("stop").disabled = true;
   $("mic-status").textContent = "";
@@ -1640,7 +1640,7 @@ async function record() {
       recordingUrl = URL.createObjectURL(recordingFile);
       $("audio").src = recordingUrl;
       $("replay").hidden = $("compare").hidden = false;
-      $("share-recording").disabled = false;
+      $("share-recording").disabled = $("download-recording").disabled = false;
       $("compare").onclick = () => speak(spokenReference);
       $("mic-status").textContent = "";
       if (document.activeElement === document.body) $("replay").focus();
@@ -1676,13 +1676,17 @@ async function shareRecording() {
   } catch (error) {
     if (error.name === "AbortError" || file !== recordingFile) return;
   }
+  downloadRecording();
+}
+function downloadRecording() {
+  if (!recordingFile || !recordingUrl) return;
   const link = document.createElement("a");
   link.href = recordingUrl;
-  link.download = file.name;
+  link.download = recordingFile.name;
   document.body.append(link);
   link.click();
   link.remove();
-  $("mic-status").textContent = "请在下载文件里找到这段录音，再发给老师。";
+  $("mic-status").textContent = "在微信聊天里选择「文件」，把刚下载的录音发给老师。";
 }
 function go(nextTopic, nextStep, focus = true) {
   clearRecording();
@@ -1846,6 +1850,7 @@ $("chinese").onclick = () => {
 $("record").onclick = record;
 $("stop").onclick = stopRecording;
 $("share-recording").onclick = shareRecording;
+$("download-recording").onclick = downloadRecording;
 $("replay").onclick = () => {
   haltSpeech();
   $("audio").currentTime = 0;
