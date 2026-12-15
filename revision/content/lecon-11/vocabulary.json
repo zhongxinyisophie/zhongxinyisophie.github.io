@@ -187,6 +187,111 @@
       "hanzi": "它们",
       "pinyin": "tāmen",
       "fr": "ils / elles (animaux ou choses)"
+    },
+    {
+      "id": "modal-hui",
+      "kind": "expression",
+      "hanzi": "会",
+      "pinyin": "huì",
+      "fr": "savoir faire (compétence apprise)"
+    },
+    {
+      "id": "modal-neng",
+      "kind": "expression",
+      "hanzi": "能",
+      "pinyin": "néng",
+      "fr": "pouvoir / être capable de (capacité ou conditions)"
+    },
+    {
+      "id": "modal-keyi",
+      "kind": "expression",
+      "hanzi": "可以",
+      "pinyin": "kěyǐ",
+      "fr": "pouvoir / avoir le droit de (permission ou possibilité)"
+    },
+    {
+      "id": "modal-buhui",
+      "kind": "expression",
+      "hanzi": "不会",
+      "pinyin": "bú huì",
+      "fr": "ne pas savoir faire"
+    },
+    {
+      "id": "modal-buneng",
+      "kind": "expression",
+      "hanzi": "不能",
+      "pinyin": "bù néng",
+      "fr": "ne pas pouvoir (ou ne pas avoir le droit, selon le contexte)"
+    },
+    {
+      "id": "modal-bukeyi",
+      "kind": "expression",
+      "hanzi": "不可以",
+      "pinyin": "bù kěyǐ",
+      "fr": "ne pas avoir le droit (dans les situations travaillées ici)"
+    },
+    {
+      "id": "take-photo",
+      "kind": "expression",
+      "hanzi": "拍照",
+      "pinyin": "pāizhào",
+      "fr": "prendre des photos"
+    },
+    {
+      "id": "write-hanzi",
+      "kind": "expression",
+      "hanzi": "写汉字",
+      "pinyin": "xiě Hànzì",
+      "fr": "écrire des caractères chinois"
+    },
+    {
+      "id": "read-chinese",
+      "kind": "expression",
+      "hanzi": "读中文",
+      "pinyin": "dú Zhōngwén",
+      "fr": "lire du chinois"
+    },
+    {
+      "id": "come-in",
+      "kind": "expression",
+      "hanzi": "进来",
+      "pinyin": "jìnlái",
+      "fr": "entrer"
+    },
+    {
+      "id": "sit-down",
+      "kind": "expression",
+      "hanzi": "坐下",
+      "pinyin": "zuòxia",
+      "fr": "s’asseoir"
+    },
+    {
+      "id": "use-phone",
+      "kind": "expression",
+      "hanzi": "用手机",
+      "pinyin": "yòng shǒujī",
+      "fr": "utiliser un téléphone portable"
+    },
+    {
+      "id": "help-me",
+      "kind": "expression",
+      "hanzi": "帮我",
+      "pinyin": "bāng wǒ",
+      "fr": "m’aider"
+    },
+    {
+      "id": "say-again",
+      "kind": "expression",
+      "hanzi": "再说一遍",
+      "pinyin": "zài shuō yí biàn",
+      "fr": "répéter / le dire encore une fois"
+    },
+    {
+      "id": "here",
+      "kind": "expression",
+      "hanzi": "这里",
+      "pinyin": "zhèlǐ",
+      "fr": "ici"
     }
   ],
   "sections": [
@@ -235,6 +340,37 @@
         "basketball",
         "sing",
         "dance"
+      ]
+    },
+    {
+      "id": "modals",
+      "title": "会 · 能 · 可以",
+      "heading": "学过、做得到、允许",
+      "description": "Trois façons d’exprimer « pouvoir », avec des nuances.",
+      "itemIds": [
+        "modal-hui",
+        "modal-neng",
+        "modal-keyi",
+        "modal-buhui",
+        "modal-buneng",
+        "modal-bukeyi"
+      ]
+    },
+    {
+      "id": "more-verbs",
+      "title": "D’autres actions",
+      "heading": "更多动词和短语",
+      "description": "Des actions à réutiliser selon la situation.",
+      "itemIds": [
+        "take-photo",
+        "write-hanzi",
+        "read-chinese",
+        "come-in",
+        "sit-down",
+        "use-phone",
+        "help-me",
+        "say-again",
+        "here"
       ]
     }
   ]

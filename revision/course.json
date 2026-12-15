@@ -1,5 +1,5 @@
 {
-  "revision": 14,
+  "revision": 15,
   "lessons": [
     {
       "id": "lecon-1",
@@ -135,7 +135,7 @@
       "title": "Tu sais nager ?",
       "titleZh": "第11课 · 你会游泳吗",
       "heroZh": "会",
-      "description": "Dire ce que l’on sait faire, poser une question et changer de personne.",
+      "description": "Parler de ses compétences, de ce qui est possible et de ce qui est permis : 会、能、可以.",
       "content": {
         "vocabulary": "content/lecon-11/vocabulary.json",
         "oral": "content/lecon-11/oral.json"

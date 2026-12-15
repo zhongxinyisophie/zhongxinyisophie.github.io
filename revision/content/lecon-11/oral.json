@@ -212,6 +212,181 @@
       "hanzi": "不会。",
       "pinyin": "Bú huì.",
       "fr": "Non."
+    },
+    {
+      "id": "know-photo",
+      "kind": "expression",
+      "hanzi": "我会拍照。",
+      "pinyin": "Wǒ huì pāizhào.",
+      "fr": "Je sais prendre des photos."
+    },
+    {
+      "id": "able-photo",
+      "kind": "expression",
+      "hanzi": "我现在能拍照。",
+      "pinyin": "Wǒ xiànzài néng pāizhào.",
+      "fr": "Je peux prendre des photos maintenant."
+    },
+    {
+      "id": "allow-photo-q",
+      "kind": "expression",
+      "hanzi": "我可以拍照吗？",
+      "pinyin": "Wǒ kěyǐ pāizhào ma?",
+      "fr": "Est-ce que je peux prendre des photos ?"
+    },
+    {
+      "id": "not-know-photo",
+      "kind": "expression",
+      "hanzi": "我不会拍照。",
+      "pinyin": "Wǒ bú huì pāizhào.",
+      "fr": "Je ne sais pas prendre de photos."
+    },
+    {
+      "id": "unable-photo",
+      "kind": "expression",
+      "hanzi": "我现在不能拍照。",
+      "pinyin": "Wǒ xiànzài bù néng pāizhào.",
+      "fr": "Je ne peux pas prendre de photos maintenant."
+    },
+    {
+      "id": "forbidden-photo",
+      "kind": "expression",
+      "hanzi": "这里不可以拍照。",
+      "pinyin": "Zhèlǐ bù kěyǐ pāizhào.",
+      "fr": "Il est interdit de prendre des photos ici."
+    },
+    {
+      "id": "know-write",
+      "kind": "expression",
+      "hanzi": "我会写汉字。",
+      "pinyin": "Wǒ huì xiě Hànzì.",
+      "fr": "Je sais écrire des caractères chinois."
+    },
+    {
+      "id": "know-read",
+      "kind": "expression",
+      "hanzi": "我会读中文。",
+      "pinyin": "Wǒ huì dú Zhōngwén.",
+      "fr": "Je sais lire du chinois."
+    },
+    {
+      "id": "q-know-photo",
+      "kind": "expression",
+      "hanzi": "你会拍照吗？",
+      "pinyin": "Nǐ huì pāizhào ma?",
+      "fr": "Tu sais prendre des photos ?"
+    },
+    {
+      "id": "able-train",
+      "kind": "expression",
+      "hanzi": "我今天能训练。",
+      "pinyin": "Wǒ jīntiān néng xùnliàn.",
+      "fr": "Je peux m’entraîner aujourd’hui."
+    },
+    {
+      "id": "unable-train",
+      "kind": "expression",
+      "hanzi": "我今天不能训练。",
+      "pinyin": "Wǒ jīntiān bù néng xùnliàn.",
+      "fr": "Je ne peux pas m’entraîner aujourd’hui."
+    },
+    {
+      "id": "q-able-train",
+      "kind": "expression",
+      "hanzi": "你今天能训练吗？",
+      "pinyin": "Nǐ jīntiān néng xùnliàn ma?",
+      "fr": "Tu peux t’entraîner aujourd’hui ?"
+    },
+    {
+      "id": "able-swim",
+      "kind": "expression",
+      "hanzi": "我今天能游泳。",
+      "pinyin": "Wǒ jīntiān néng yóuyǒng.",
+      "fr": "Je peux nager aujourd’hui."
+    },
+    {
+      "id": "able-drive",
+      "kind": "expression",
+      "hanzi": "我现在能开车。",
+      "pinyin": "Wǒ xiànzài néng kāichē.",
+      "fr": "Je peux conduire maintenant."
+    },
+    {
+      "id": "q-help",
+      "kind": "expression",
+      "hanzi": "你能帮我吗？",
+      "pinyin": "Nǐ néng bāng wǒ ma?",
+      "fr": "Tu peux m’aider ?"
+    },
+    {
+      "id": "q-repeat",
+      "kind": "expression",
+      "hanzi": "你能再说一遍吗？",
+      "pinyin": "Nǐ néng zài shuō yí biàn ma?",
+      "fr": "Tu peux répéter ?"
+    },
+    {
+      "id": "allow-enter-q",
+      "kind": "expression",
+      "hanzi": "我可以进来吗？",
+      "pinyin": "Wǒ kěyǐ jìnlái ma?",
+      "fr": "Est-ce que je peux entrer ?"
+    },
+    {
+      "id": "allow-sit-q",
+      "kind": "expression",
+      "hanzi": "我可以坐下吗？",
+      "pinyin": "Wǒ kěyǐ zuòxia ma?",
+      "fr": "Est-ce que je peux m’asseoir ?"
+    },
+    {
+      "id": "allow-phone-q",
+      "kind": "expression",
+      "hanzi": "我可以用手机吗？",
+      "pinyin": "Wǒ kěyǐ yòng shǒujī ma?",
+      "fr": "Est-ce que je peux utiliser mon téléphone ?"
+    },
+    {
+      "id": "allow-water-q",
+      "kind": "expression",
+      "hanzi": "我可以喝水吗？",
+      "pinyin": "Wǒ kěyǐ hē shuǐ ma?",
+      "fr": "Est-ce que je peux boire de l’eau ?"
+    },
+    {
+      "id": "allow-rest-q",
+      "kind": "expression",
+      "hanzi": "我可以休息吗？",
+      "pinyin": "Wǒ kěyǐ xiūxi ma?",
+      "fr": "Est-ce que je peux faire une pause ?"
+    },
+    {
+      "id": "allow-yes",
+      "kind": "expression",
+      "hanzi": "可以。",
+      "pinyin": "Kěyǐ.",
+      "fr": "Oui, tu peux."
+    },
+    {
+      "id": "allow-no",
+      "kind": "expression",
+      "hanzi": "不可以。",
+      "pinyin": "Bù kěyǐ.",
+      "fr": "Non, ce n’est pas autorisé."
+    },
+    {
+      "id": "q-help-keyi",
+      "kind": "expression",
+      "hanzi": "你可以帮我吗？",
+      "pinyin": "Nǐ kěyǐ bāng wǒ ma?",
+      "fr": "Tu peux m’aider ?"
+    },
+    {
+      "id": "option-drive",
+      "kind": "expression",
+      "hanzi": "我们可以开车。",
+      "pinyin": "Wǒmen kěyǐ kāichē.",
+      "fr": "On peut y aller en voiture."
     }
   ],
   "sections": [
@@ -391,6 +566,183 @@
         ]
       ],
       "homework": "Posez deux questions. Répondez à voix haute, puis changez de rôle."
+    },
+    {
+      "id": "modal-compare",
+      "title": "Comparer les trois",
+      "heading": "会／能／可以",
+      "description": "La même action, trois intentions différentes.",
+      "itemIds": [
+        "know-photo",
+        "able-photo",
+        "allow-photo-q",
+        "not-know-photo",
+        "unable-photo",
+        "forbidden-photo"
+      ],
+      "panels": [
+        {
+          "title": "会 huì · Je sais faire",
+          "text": "Une compétence apprise : 我会游泳。Wǒ huì yóuyǒng. — Je sais nager. Ici, 会 ne sert pas à demander une autorisation."
+        },
+        {
+          "title": "能 néng · Je peux le faire",
+          "text": "Une capacité ou des conditions qui le permettent : 我现在能拍照。Wǒ xiànzài néng pāizhào. — Je peux prendre des photos maintenant. Par exemple, mon téléphone fonctionne et je suis disponible."
+        },
+        {
+          "title": "可以 kěyǐ · Est-ce permis ou possible ?",
+          "text": "Pour demander une autorisation : 我可以拍照吗？Wǒ kěyǐ pāizhào ma? — Est-ce que je peux prendre des photos ? 可以 sert aussi à proposer une option possible."
+        },
+        {
+          "title": "Des repères, pas des frontières absolues",
+          "text": "能 et 可以 se recoupent : 你能帮我吗？et 你可以帮我吗？peuvent tous deux demander de l’aide. 不能 peut aussi exprimer une interdiction. 会 peut annoncer un événement futur ; ce sens sera travaillé plus tard."
+        }
+      ],
+      "homework": "Pour chaque exemple, identifiez l’intention : compétence, possibilité dans la situation, ou autorisation. Puis dites une phrase qui correspond à votre cas."
+    },
+    {
+      "id": "more-skills",
+      "title": "Je sais faire : encore",
+      "heading": "我会＋技能",
+      "description": "Changez la compétence, puis la personne.",
+      "itemIds": [],
+      "prompts": [
+        {
+          "cue": "Je sais prendre des photos.",
+          "answerId": "know-photo"
+        },
+        {
+          "cue": "Je sais écrire des caractères chinois.",
+          "answerId": "know-write"
+        },
+        {
+          "cue": "Je sais lire du chinois.",
+          "answerId": "know-read"
+        },
+        {
+          "cue": "Tu sais prendre des photos ?",
+          "answerId": "q-know-photo"
+        },
+        {
+          "cue": "elle / savoir nager",
+          "answerId": "she-swim",
+          "image": "images/swim.svg"
+        },
+        {
+          "cue": "il / savoir cuisiner",
+          "answerId": "he-cook",
+          "image": "images/cook.svg"
+        }
+      ]
+    },
+    {
+      "id": "possibilities",
+      "title": "Je peux maintenant",
+      "heading": "能／不能＋动作",
+      "description": "Capacité, disponibilité ou conditions : choisissez selon la scène.",
+      "itemIds": [],
+      "panels": [
+        {
+          "title": "会，不一定现在能",
+          "text": "我会游泳。Wǒ huì yóuyǒng. — Je sais nager. Mais si je suis blessé, 我今天不能游泳。Wǒ jīntiān bù néng yóuyǒng. — Je ne peux pas nager aujourd’hui."
+        }
+      ],
+      "prompts": [
+        {
+          "cue": "Vous êtes disponible pour vous entraîner aujourd’hui.\nDites : je peux m’entraîner aujourd’hui.",
+          "answerId": "able-train"
+        },
+        {
+          "cue": "Vous devez vous reposer aujourd’hui.\nDites : je ne peux pas m’entraîner aujourd’hui.",
+          "answerId": "unable-train"
+        },
+        {
+          "cue": "Demandez si la personne peut s’entraîner aujourd’hui.",
+          "answerId": "q-able-train"
+        },
+        {
+          "cue": "La piscine est ouverte et vous êtes en forme.\nDites : je peux nager aujourd’hui.",
+          "answerId": "able-swim"
+        },
+        {
+          "cue": "Vous avez le temps et une voiture disponible.\nDites : je peux conduire maintenant.",
+          "answerId": "able-drive"
+        },
+        {
+          "cue": "Demandez de l’aide.",
+          "answerId": "q-help"
+        },
+        {
+          "cue": "Vous n’avez pas compris.\nDemandez de répéter.",
+          "answerId": "q-repeat"
+        }
+      ],
+      "homework": "Gardez 我今天能… puis changez l’action : 训练、游泳、拍照. Passez au négatif avec 不能, puis posez une question avec 你今天能……吗？"
+    },
+    {
+      "id": "permission",
+      "title": "Demander la permission",
+      "heading": "我可以……吗？",
+      "description": "Gardez la question ; changez l’action.",
+      "itemIds": [
+        "allow-yes",
+        "allow-no",
+        "q-help-keyi",
+        "option-drive"
+      ],
+      "panels": [
+        {
+          "title": "Forme simple",
+          "text": "我可以＋动作＋吗？— Est-ce que je peux… ? Pour répondre : 可以。/ 不可以。Dans une autre situation, 可以 peut indiquer une option : 我们可以开车。Wǒmen kěyǐ kāichē. — On peut y aller en voiture."
+        }
+      ],
+      "prompts": [
+        {
+          "cue": "Vous demandez l’autorisation de prendre des photos.",
+          "answerId": "allow-photo-q"
+        },
+        {
+          "cue": "Est-ce que je peux entrer ?",
+          "answerId": "allow-enter-q"
+        },
+        {
+          "cue": "Est-ce que je peux m’asseoir ?",
+          "answerId": "allow-sit-q"
+        },
+        {
+          "cue": "Est-ce que je peux utiliser mon téléphone ?",
+          "answerId": "allow-phone-q"
+        },
+        {
+          "cue": "Est-ce que je peux boire de l’eau ?",
+          "answerId": "allow-water-q"
+        },
+        {
+          "cue": "Est-ce que je peux faire une pause ?",
+          "answerId": "allow-rest-q"
+        }
+      ],
+      "dialogue": [
+        [
+          "A",
+          "我可以拍照吗？",
+          "Wǒ kěyǐ pāizhào ma?",
+          "Est-ce que je peux prendre des photos ?"
+        ],
+        [
+          "B",
+          "可以。",
+          "Kěyǐ.",
+          "Oui, tu peux."
+        ],
+        [
+          "A",
+          "谢谢！",
+          "Xièxie!",
+          "Merci !"
+        ]
+      ],
+      "homework": "Posez quatre questions avec 我可以……吗？ : 进来、坐下、喝水、拍照. Changez de rôle pour répondre. Ensuite, choisissez 能 ou 可以 pour demander de l’aide."
     },
     {
       "id": "scenes",
