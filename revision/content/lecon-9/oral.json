@@ -160,6 +160,113 @@
       "fr": "J’aime courir. Et toi ?",
       "image": "images/run.svg",
       "imageAlt": "J’aime courir. Et toi ?"
+    },
+    {
+      "id": "like-purple",
+      "kind": "expression",
+      "hanzi": "我喜欢紫色。",
+      "pinyin": "Wǒ xǐhuan zǐsè.",
+      "fr": "J’aime le violet.",
+      "image": "images/color-purple.svg",
+      "imageAlt": "J’aime le violet."
+    },
+    {
+      "id": "like-blue",
+      "kind": "expression",
+      "hanzi": "我喜欢蓝色。",
+      "pinyin": "Wǒ xǐhuan lánsè.",
+      "fr": "J’aime le bleu.",
+      "image": "images/color-blue.svg",
+      "imageAlt": "J’aime le bleu."
+    },
+    {
+      "id": "like-yellow",
+      "kind": "expression",
+      "hanzi": "我喜欢黄色。",
+      "pinyin": "Wǒ xǐhuan huángsè.",
+      "fr": "J’aime le jaune.",
+      "image": "images/color-yellow.svg",
+      "imageAlt": "J’aime le jaune."
+    },
+    {
+      "id": "like-red",
+      "kind": "expression",
+      "hanzi": "我喜欢红色。",
+      "pinyin": "Wǒ xǐhuan hóngsè.",
+      "fr": "J’aime le rouge.",
+      "image": "images/color-red.svg",
+      "imageAlt": "J’aime le rouge."
+    },
+    {
+      "id": "like-cream",
+      "kind": "expression",
+      "hanzi": "我喜欢奶油色。",
+      "pinyin": "Wǒ xǐhuan nǎiyóusè.",
+      "fr": "J’aime la couleur crème.",
+      "image": "images/color-cream.svg",
+      "imageAlt": "J’aime la couleur crème."
+    },
+    {
+      "id": "like-black",
+      "kind": "expression",
+      "hanzi": "我喜欢黑色。",
+      "pinyin": "Wǒ xǐhuan hēisè.",
+      "fr": "J’aime le noir.",
+      "image": "images/color-black.svg",
+      "imageAlt": "J’aime le noir."
+    },
+    {
+      "id": "like-white",
+      "kind": "expression",
+      "hanzi": "我喜欢白色。",
+      "pinyin": "Wǒ xǐhuan báisè.",
+      "fr": "J’aime le blanc.",
+      "image": "images/color-white.svg",
+      "imageAlt": "J’aime le blanc."
+    },
+    {
+      "id": "like-green",
+      "kind": "expression",
+      "hanzi": "我喜欢绿色。",
+      "pinyin": "Wǒ xǐhuan lǜsè.",
+      "fr": "J’aime le vert.",
+      "image": "images/color-green.svg",
+      "imageAlt": "J’aime le vert."
+    },
+    {
+      "id": "like-light-blue",
+      "kind": "expression",
+      "hanzi": "我喜欢浅蓝色。",
+      "pinyin": "Wǒ xǐhuan qiǎnlánsè.",
+      "fr": "J’aime le bleu clair."
+    },
+    {
+      "id": "like-dark-blue",
+      "kind": "expression",
+      "hanzi": "我喜欢深蓝色。",
+      "pinyin": "Wǒ xǐhuan shēnlánsè.",
+      "fr": "J’aime le bleu foncé."
+    },
+    {
+      "id": "color-question",
+      "kind": "expression",
+      "hanzi": "你喜欢什么颜色？",
+      "pinyin": "Nǐ xǐhuan shénme yánsè?",
+      "fr": "Quelle couleur aimes-tu ?"
+    },
+    {
+      "id": "like-sportswear",
+      "kind": "expression",
+      "hanzi": "我喜欢蓝色的运动服。",
+      "pinyin": "Wǒ xǐhuan lánsè de yùndòngfú.",
+      "fr": "J’aime les tenues de sport bleues."
+    },
+    {
+      "id": "like-colors-more",
+      "kind": "expression",
+      "hanzi": "我喜欢蓝色，还有绿色。",
+      "pinyin": "Wǒ xǐhuan lánsè, hái yǒu lǜsè.",
+      "fr": "J’aime le bleu, et aussi le vert."
     }
   ],
   "sections": [
@@ -321,6 +428,74 @@
         "like-question",
         "like-answer"
       ]
+    },
+    {
+      "id": "colors",
+      "title": "Mes couleurs préférées",
+      "heading": "我喜欢……色",
+      "description": "Gardez 我喜欢 ; changez la couleur.",
+      "itemIds": [
+        "color-question"
+      ],
+      "prompts": [
+        {
+          "cue": "J’aime le violet.",
+          "image": "images/color-purple.svg",
+          "answerId": "like-purple"
+        },
+        {
+          "cue": "J’aime le bleu.",
+          "image": "images/color-blue.svg",
+          "answerId": "like-blue"
+        },
+        {
+          "cue": "J’aime le jaune.",
+          "image": "images/color-yellow.svg",
+          "answerId": "like-yellow"
+        },
+        {
+          "cue": "J’aime le rouge.",
+          "image": "images/color-red.svg",
+          "answerId": "like-red"
+        },
+        {
+          "cue": "J’aime la couleur crème.",
+          "image": "images/color-cream.svg",
+          "answerId": "like-cream"
+        },
+        {
+          "cue": "J’aime le noir.",
+          "image": "images/color-black.svg",
+          "answerId": "like-black"
+        },
+        {
+          "cue": "J’aime le blanc.",
+          "image": "images/color-white.svg",
+          "answerId": "like-white"
+        },
+        {
+          "cue": "J’aime le vert.",
+          "image": "images/color-green.svg",
+          "answerId": "like-green"
+        },
+        {
+          "cue": "J’aime le bleu clair.",
+          "answerId": "like-light-blue"
+        },
+        {
+          "cue": "J’aime le bleu foncé.",
+          "answerId": "like-dark-blue"
+        },
+        {
+          "cue": "J’aime les tenues de sport bleues.",
+          "answerId": "like-sportswear"
+        },
+        {
+          "cue": "J’aime le bleu, et aussi le vert.",
+          "answerId": "like-colors-more"
+        }
+      ],
+      "homework": "Dites trois couleurs que vous aimez, puis une couleur claire et une couleur foncée. En complément : décrivez une tenue de sport avec 颜色＋的＋运动服."
     },
     {
       "id": "scenes",

@@ -42,6 +42,111 @@
       "hanzi": "你的",
       "pinyin": "nǐ de",
       "fr": "ton, ta, tes"
+    },
+    {
+      "id": "last-year",
+      "kind": "expression",
+      "hanzi": "去年",
+      "pinyin": "qùnián",
+      "fr": "l’année dernière"
+    },
+    {
+      "id": "this-year",
+      "kind": "expression",
+      "hanzi": "今年",
+      "pinyin": "jīnnián",
+      "fr": "cette année"
+    },
+    {
+      "id": "next-year",
+      "kind": "expression",
+      "hanzi": "明年",
+      "pinyin": "míngnián",
+      "fr": "l’année prochaine"
+    },
+    {
+      "id": "morning",
+      "kind": "expression",
+      "hanzi": "上午",
+      "pinyin": "shàngwǔ",
+      "fr": "le matin"
+    },
+    {
+      "id": "noon",
+      "kind": "expression",
+      "hanzi": "中午",
+      "pinyin": "zhōngwǔ",
+      "fr": "midi / vers midi"
+    },
+    {
+      "id": "afternoon",
+      "kind": "expression",
+      "hanzi": "下午",
+      "pinyin": "xiàwǔ",
+      "fr": "l’après-midi"
+    },
+    {
+      "id": "evening",
+      "kind": "expression",
+      "hanzi": "晚上",
+      "pinyin": "wǎnshang",
+      "fr": "le soir"
+    },
+    {
+      "id": "get-up",
+      "kind": "expression",
+      "hanzi": "起床",
+      "pinyin": "qǐchuáng",
+      "fr": "se lever"
+    },
+    {
+      "id": "breakfast",
+      "kind": "expression",
+      "hanzi": "吃早餐",
+      "pinyin": "chī zǎocān",
+      "fr": "prendre le petit déjeuner"
+    },
+    {
+      "id": "attend-class",
+      "kind": "expression",
+      "hanzi": "上课",
+      "pinyin": "shàngkè",
+      "fr": "avoir cours"
+    },
+    {
+      "id": "train",
+      "kind": "expression",
+      "hanzi": "训练",
+      "pinyin": "xùnliàn",
+      "fr": "s’entraîner"
+    },
+    {
+      "id": "lunch",
+      "kind": "expression",
+      "hanzi": "吃午餐",
+      "pinyin": "chī wǔcān",
+      "fr": "déjeuner"
+    },
+    {
+      "id": "rest",
+      "kind": "expression",
+      "hanzi": "休息",
+      "pinyin": "xiūxi",
+      "fr": "se reposer"
+    },
+    {
+      "id": "dinner",
+      "kind": "expression",
+      "hanzi": "吃晚餐",
+      "pinyin": "chī wǎncān",
+      "fr": "dîner"
+    },
+    {
+      "id": "from-to",
+      "kind": "expression",
+      "hanzi": "从……到……",
+      "pinyin": "cóng… dào…",
+      "fr": "de… à…"
     }
   ],
   "sections": [
@@ -73,6 +178,37 @@
       "itemIds": [
         "birthday-word",
         "your"
+      ]
+    },
+    {
+      "id": "relative-years",
+      "title": "Les années",
+      "heading": "去年、今年、明年",
+      "description": "Des repères pour situer une action.",
+      "itemIds": [
+        "last-year",
+        "this-year",
+        "next-year"
+      ]
+    },
+    {
+      "id": "routine",
+      "title": "Ma journée",
+      "heading": "一天的活动",
+      "description": "Les moments de la journée et les actions.",
+      "itemIds": [
+        "morning",
+        "noon",
+        "afternoon",
+        "evening",
+        "get-up",
+        "breakfast",
+        "attend-class",
+        "train",
+        "lunch",
+        "rest",
+        "dinner",
+        "from-to"
       ]
     }
   ]

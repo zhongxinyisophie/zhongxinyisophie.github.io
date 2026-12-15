@@ -1,5 +1,5 @@
 {
-  "revision": 13,
+  "revision": 14,
   "lessons": [
     {
       "id": "lecon-1",
@@ -83,7 +83,7 @@
       "title": "Les nombres et les dates",
       "titleZh": "第七课 · 数字与日期",
       "heroZh": "数字",
-      "description": "Lire les nombres de 0 à 100, les années, les mois, les dates et les jours de la semaine. Essayez avant de regarder le pinyin.",
+      "description": "Lire les nombres, les dates et l’heure : 点、分、秒、半.",
       "content": {
         "vocabulary": "content/lecon-7/vocabulary.json",
         "oral": "content/lecon-7/oral.json"
@@ -96,7 +96,7 @@
       "title": "L’âge, les dates et les anniversaires",
       "titleZh": "第八课 · 用数字交流",
       "heroZh": "几",
-      "description": "Utiliser les nombres pour parler de l’âge, de la date, du jour et de l’anniversaire. Répondez, puis posez la question à votre tour.",
+      "description": "Parler de l’âge et des dates, puis utiliser les heures pour raconter sa journée.",
       "content": {
         "vocabulary": "content/lecon-8/vocabulary.json",
         "oral": "content/lecon-8/oral.json"

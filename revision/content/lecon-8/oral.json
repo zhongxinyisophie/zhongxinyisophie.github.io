@@ -225,6 +225,83 @@
       "pinyin": "Wǒ de shēngrì shì shíyī yuè sānshí hào.",
       "fr": "Mon anniversaire est le 30 novembre.",
       "note": "Date fictive. Changez la date pour parler de vous."
+    },
+    {
+      "id": "routine-get-up",
+      "kind": "expression",
+      "hanzi": "我七点起床。",
+      "pinyin": "Wǒ qī diǎn qǐchuáng.",
+      "fr": "Je me lève à sept heures."
+    },
+    {
+      "id": "routine-breakfast",
+      "kind": "expression",
+      "hanzi": "我七点半吃早餐。",
+      "pinyin": "Wǒ qī diǎn bàn chī zǎocān.",
+      "fr": "Je prends mon petit déjeuner à sept heures et demie."
+    },
+    {
+      "id": "routine-class",
+      "kind": "expression",
+      "hanzi": "我八点上课。",
+      "pinyin": "Wǒ bā diǎn shàngkè.",
+      "fr": "J’ai cours à huit heures."
+    },
+    {
+      "id": "routine-train",
+      "kind": "expression",
+      "hanzi": "我上午十点训练。",
+      "pinyin": "Wǒ shàngwǔ shí diǎn xùnliàn.",
+      "fr": "Je m’entraîne à dix heures du matin."
+    },
+    {
+      "id": "routine-lunch",
+      "kind": "expression",
+      "hanzi": "我十二点半吃午餐。",
+      "pinyin": "Wǒ shí’èr diǎn bàn chī wǔcān.",
+      "fr": "Je déjeune à midi et demi."
+    },
+    {
+      "id": "routine-rest-24",
+      "kind": "expression",
+      "hanzi": "我从十四点到十五点休息。",
+      "pinyin": "Wǒ cóng shísì diǎn dào shíwǔ diǎn xiūxi.",
+      "fr": "Je me repose de quatorze à quinze heures."
+    },
+    {
+      "id": "routine-rest",
+      "kind": "expression",
+      "hanzi": "我从下午两点到三点休息。",
+      "pinyin": "Wǒ cóng xiàwǔ liǎng diǎn dào sān diǎn xiūxi.",
+      "fr": "Je me repose de deux à trois heures de l’après-midi."
+    },
+    {
+      "id": "routine-dinner-24",
+      "kind": "expression",
+      "hanzi": "我二十点吃晚餐。",
+      "pinyin": "Wǒ èrshí diǎn chī wǎncān.",
+      "fr": "Je dîne à vingt heures."
+    },
+    {
+      "id": "routine-dinner",
+      "kind": "expression",
+      "hanzi": "我晚上八点吃晚餐。",
+      "pinyin": "Wǒ wǎnshang bā diǎn chī wǎncān.",
+      "fr": "Je dîne à huit heures du soir."
+    },
+    {
+      "id": "routine-q-get-up",
+      "kind": "expression",
+      "hanzi": "你几点起床？",
+      "pinyin": "Nǐ jǐ diǎn qǐchuáng?",
+      "fr": "À quelle heure te lèves-tu ?"
+    },
+    {
+      "id": "routine-q-train",
+      "kind": "expression",
+      "hanzi": "你几点训练？",
+      "pinyin": "Nǐ jǐ diǎn xùnliàn?",
+      "fr": "À quelle heure t’entraînes-tu ?"
     }
   ],
   "sections": [
@@ -403,6 +480,75 @@
         "birthday-answer",
         "birthday-wish"
       ]
+    },
+    {
+      "id": "routine",
+      "title": "Ma journée",
+      "heading": "我＋时间＋做什么",
+      "description": "Changez l’heure, puis l’action.",
+      "itemIds": [
+        "routine-q-get-up",
+        "routine-q-train"
+      ],
+      "panels": [
+        {
+          "title": "我＋时间＋活动",
+          "text": "Placez l’heure avant l’action : 我 / 七点 / 起床. Pour une durée : 我 / 从下午两点到三点 / 休息."
+        }
+      ],
+      "prompts": [
+        {
+          "cue": "Je me lève à sept heures.",
+          "answerId": "routine-get-up"
+        },
+        {
+          "cue": "Je prends mon petit déjeuner à sept heures et demie.",
+          "answerId": "routine-breakfast"
+        },
+        {
+          "cue": "J’ai cours à huit heures.",
+          "answerId": "routine-class"
+        },
+        {
+          "cue": "Je m’entraîne à dix heures du matin.",
+          "answerId": "routine-train"
+        },
+        {
+          "cue": "Je déjeune à midi et demi.",
+          "answerId": "routine-lunch"
+        },
+        {
+          "cue": "Je me repose de quatorze à quinze heures.",
+          "answerId": "routine-rest-24"
+        },
+        {
+          "cue": "Je me repose de deux à trois heures de l’après-midi.",
+          "answerId": "routine-rest"
+        },
+        {
+          "cue": "Je dîne à vingt heures.",
+          "answerId": "routine-dinner-24"
+        },
+        {
+          "cue": "Je dîne à huit heures du soir.",
+          "answerId": "routine-dinner"
+        }
+      ],
+      "dialogue": [
+        [
+          "A",
+          "你几点起床？",
+          "Nǐ jǐ diǎn qǐchuáng?",
+          "À quelle heure te lèves-tu ?"
+        ],
+        [
+          "B",
+          "我七点起床。你呢？",
+          "Wǒ qī diǎn qǐchuáng. Nǐ ne?",
+          "Je me lève à sept heures. Et toi ?"
+        ]
+      ],
+      "homework": "Ta journée : enregistrez 5 à 7 phrases avec vos vrais horaires. Ajoutez une phrase avec 从……到……. Le lendemain, recommencez sans lire."
     },
     {
       "id": "scenes",

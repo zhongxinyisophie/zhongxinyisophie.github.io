@@ -36,6 +36,76 @@
       "pinyin": "Èr líng èr liù nián shí’èr yuè èr rì.",
       "fr": "Le 2 décembre 2026.",
       "note": "Ordre chinois : année, mois, puis jour. Exemple de date, pas une date actualisée."
+    },
+    {
+      "id": "clock-question",
+      "kind": "expression",
+      "hanzi": "现在几点？",
+      "pinyin": "Xiànzài jǐ diǎn?",
+      "fr": "Quelle heure est-il ?"
+    },
+    {
+      "id": "clock-noon",
+      "kind": "expression",
+      "hanzi": "中午十二点。",
+      "pinyin": "Zhōngwǔ shí’èr diǎn.",
+      "fr": "Il est midi."
+    },
+    {
+      "id": "clock-seven",
+      "kind": "expression",
+      "hanzi": "七点。",
+      "pinyin": "Qī diǎn.",
+      "fr": "Il est sept heures."
+    },
+    {
+      "id": "clock-half-seven",
+      "kind": "expression",
+      "hanzi": "七点半。",
+      "pinyin": "Qī diǎn bàn.",
+      "fr": "Il est sept heures et demie."
+    },
+    {
+      "id": "clock-two-pm",
+      "kind": "expression",
+      "hanzi": "下午两点。",
+      "pinyin": "Xiàwǔ liǎng diǎn.",
+      "fr": "Il est quatorze heures."
+    },
+    {
+      "id": "clock-fourteen",
+      "kind": "expression",
+      "hanzi": "十四点。",
+      "pinyin": "Shísì diǎn.",
+      "fr": "Il est quatorze heures. (notation sur 24 heures)"
+    },
+    {
+      "id": "clock-fifteen",
+      "kind": "expression",
+      "hanzi": "十五点。",
+      "pinyin": "Shíwǔ diǎn.",
+      "fr": "Il est quinze heures."
+    },
+    {
+      "id": "clock-eight-pm",
+      "kind": "expression",
+      "hanzi": "晚上八点。",
+      "pinyin": "Wǎnshang bā diǎn.",
+      "fr": "Il est vingt heures."
+    },
+    {
+      "id": "clock-twenty",
+      "kind": "expression",
+      "hanzi": "二十点。",
+      "pinyin": "Èrshí diǎn.",
+      "fr": "Il est vingt heures. (notation sur 24 heures)"
+    },
+    {
+      "id": "clock-precise",
+      "kind": "expression",
+      "hanzi": "十二点五十二分十秒。",
+      "pinyin": "Shí’èr diǎn wǔshí’èr fēn shí miǎo.",
+      "fr": "Il est douze heures, cinquante-deux minutes et dix secondes."
     }
   ],
   "sections": [
@@ -72,6 +142,60 @@
       "itemIds": [
         "full-date"
       ]
+    },
+    {
+      "id": "clock",
+      "title": "Dire l’heure",
+      "heading": "现在几点？",
+      "description": "Dites l’heure, puis vérifiez.",
+      "itemIds": [
+        "clock-question"
+      ],
+      "panels": [
+        {
+          "title": "两点 · liǎng diǎn",
+          "text": "Pour 2 h, dites 两点. Dans 十二点, 二十点 et 二十二点, gardez 二. À l’oral, 下午两点 est souvent plus naturel que 十四点."
+        }
+      ],
+      "prompts": [
+        {
+          "cue": "12:00 · midi",
+          "answerId": "clock-noon"
+        },
+        {
+          "cue": "7:00",
+          "answerId": "clock-seven"
+        },
+        {
+          "cue": "7:30",
+          "answerId": "clock-half-seven"
+        },
+        {
+          "cue": "14:00 · avec 下午",
+          "answerId": "clock-two-pm"
+        },
+        {
+          "cue": "14:00 · sur 24 heures",
+          "answerId": "clock-fourteen"
+        },
+        {
+          "cue": "15:00",
+          "answerId": "clock-fifteen"
+        },
+        {
+          "cue": "20:00 · avec 晚上",
+          "answerId": "clock-eight-pm"
+        },
+        {
+          "cue": "20:00 · sur 24 heures",
+          "answerId": "clock-twenty"
+        },
+        {
+          "cue": "12:52:10",
+          "answerId": "clock-precise"
+        }
+      ],
+      "homework": "Dites cinq heures sans lire, dont une heure et demie. Gardez les secondes pour un exercice complémentaire."
     },
     {
       "id": "scenes",

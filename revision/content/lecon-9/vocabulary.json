@@ -189,6 +189,127 @@
       "fr": "les litchis",
       "image": "images/lychee.svg",
       "imageAlt": "les litchis"
+    },
+    {
+      "id": "color",
+      "kind": "expression",
+      "hanzi": "颜色",
+      "pinyin": "yánsè",
+      "fr": "une couleur"
+    },
+    {
+      "id": "color-purple",
+      "kind": "expression",
+      "hanzi": "紫色",
+      "pinyin": "zǐsè",
+      "fr": "le violet",
+      "image": "images/color-purple.svg",
+      "imageAlt": "le violet"
+    },
+    {
+      "id": "color-blue",
+      "kind": "expression",
+      "hanzi": "蓝色",
+      "pinyin": "lánsè",
+      "fr": "le bleu",
+      "image": "images/color-blue.svg",
+      "imageAlt": "le bleu"
+    },
+    {
+      "id": "color-yellow",
+      "kind": "expression",
+      "hanzi": "黄色",
+      "pinyin": "huángsè",
+      "fr": "le jaune",
+      "image": "images/color-yellow.svg",
+      "imageAlt": "le jaune"
+    },
+    {
+      "id": "color-red",
+      "kind": "expression",
+      "hanzi": "红色",
+      "pinyin": "hóngsè",
+      "fr": "le rouge",
+      "image": "images/color-red.svg",
+      "imageAlt": "le rouge"
+    },
+    {
+      "id": "color-cream",
+      "kind": "expression",
+      "hanzi": "奶油色",
+      "pinyin": "nǎiyóusè",
+      "fr": "la couleur crème",
+      "image": "images/color-cream.svg",
+      "imageAlt": "la couleur crème"
+    },
+    {
+      "id": "color-black",
+      "kind": "expression",
+      "hanzi": "黑色",
+      "pinyin": "hēisè",
+      "fr": "le noir",
+      "image": "images/color-black.svg",
+      "imageAlt": "le noir"
+    },
+    {
+      "id": "color-white",
+      "kind": "expression",
+      "hanzi": "白色",
+      "pinyin": "báisè",
+      "fr": "le blanc",
+      "image": "images/color-white.svg",
+      "imageAlt": "le blanc"
+    },
+    {
+      "id": "color-green",
+      "kind": "expression",
+      "hanzi": "绿色",
+      "pinyin": "lǜsè",
+      "fr": "le vert",
+      "image": "images/color-green.svg",
+      "imageAlt": "le vert"
+    },
+    {
+      "id": "light",
+      "kind": "expression",
+      "hanzi": "浅",
+      "pinyin": "qiǎn",
+      "fr": "clair / claire"
+    },
+    {
+      "id": "dark",
+      "kind": "expression",
+      "hanzi": "深",
+      "pinyin": "shēn",
+      "fr": "foncé / foncée"
+    },
+    {
+      "id": "light-blue",
+      "kind": "expression",
+      "hanzi": "浅蓝色",
+      "pinyin": "qiǎnlánsè",
+      "fr": "le bleu clair"
+    },
+    {
+      "id": "dark-blue",
+      "kind": "expression",
+      "hanzi": "深蓝色",
+      "pinyin": "shēnlánsè",
+      "fr": "le bleu foncé"
+    },
+    {
+      "id": "sportswear",
+      "kind": "expression",
+      "hanzi": "运动服",
+      "pinyin": "yùndòngfú",
+      "fr": "une tenue de sport"
+    },
+    {
+      "id": "and-also",
+      "kind": "expression",
+      "hanzi": "还有",
+      "pinyin": "hái yǒu",
+      "fr": "et aussi (pour ajouter un élément)"
     }
   ],
   "sections": [
@@ -235,6 +356,29 @@
         "swim",
         "music",
         "movie"
+      ]
+    },
+    {
+      "id": "colors",
+      "title": "Les couleurs",
+      "heading": "颜色",
+      "description": "喜欢＋颜色；浅／深＋颜色。",
+      "itemIds": [
+        "color",
+        "color-purple",
+        "color-blue",
+        "color-yellow",
+        "color-red",
+        "color-cream",
+        "color-black",
+        "color-white",
+        "color-green",
+        "light",
+        "dark",
+        "light-blue",
+        "dark-blue",
+        "sportswear",
+        "and-also"
       ]
     }
   ]

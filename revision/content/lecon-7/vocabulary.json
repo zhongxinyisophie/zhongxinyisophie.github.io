@@ -458,6 +458,41 @@
       "hanzi": "星期天",
       "pinyin": "xīngqītiān",
       "fr": "dimanche"
+    },
+    {
+      "id": "clock-hour",
+      "kind": "expression",
+      "hanzi": "点",
+      "pinyin": "diǎn",
+      "fr": "heure (pour donner l’heure)"
+    },
+    {
+      "id": "clock-minute",
+      "kind": "expression",
+      "hanzi": "分",
+      "pinyin": "fēn",
+      "fr": "minute"
+    },
+    {
+      "id": "clock-second",
+      "kind": "expression",
+      "hanzi": "秒",
+      "pinyin": "miǎo",
+      "fr": "seconde"
+    },
+    {
+      "id": "clock-half",
+      "kind": "expression",
+      "hanzi": "半",
+      "pinyin": "bàn",
+      "fr": "demi / demie"
+    },
+    {
+      "id": "clock-two",
+      "kind": "expression",
+      "hanzi": "两",
+      "pinyin": "liǎng",
+      "fr": "deux (devant 点)"
     }
   ],
   "sections": [
@@ -547,6 +582,19 @@
         "weekday-5",
         "weekday-6",
         "weekday-7"
+      ]
+    },
+    {
+      "id": "clock",
+      "title": "L’heure",
+      "heading": "点、分、秒",
+      "description": "Lire une heure, puis réutiliser les nombres.",
+      "itemIds": [
+        "clock-hour",
+        "clock-minute",
+        "clock-second",
+        "clock-half",
+        "clock-two"
       ]
     }
   ]

@@ -3142,5 +3142,13 @@
   "lecon-13/they": {
     "url": "audio/lecon-11/tamen-20261209.mp3",
     "updatedAt": 1796814928236
+  },
+  "lecon-8/train": {
+    "url": "audio/lecon-12/train-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-8/rest": {
+    "url": "audio/lecon-10/rest-20261207.mp3",
+    "updatedAt": 1796642228854
   }
 }
