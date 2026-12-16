@@ -49,32 +49,425 @@
       "id": "w1",
       "number": 1,
       "module": "m1",
-      "title": "姓名、国籍、身份\nPrénom, nationalité, identité",
+      "title": "来源、数字与日期\nOrigine, nombres et dates",
       "tasks": [
         {
           "id": "prep",
           "title": "预习\nPréparation",
-          "content": "复听已学问候、姓名与法国国籍表达，准备三项真实信息\nRéécouter les salutations, le prénom et la nationalité française déjà étudiés ; préparer trois informations réelles."
+          "content": "复听问候与来源；准备真实姓名、国籍和生日。\nRéécouter les échanges connus ; préparer prénom, nationalité et anniversaire."
         },
         {
           "id": "mon",
           "title": "单元第1课时\n1er cours de l’unité",
-          "content": "巩固我叫、我是法国人；听懂姓名与国籍问题后回答\nRéutiliser « je m’appelle » et « je suis français » ; comprendre les questions sur le prénom et la nationalité, puis répondre."
+          "content": "我来自……\nJe viens de…",
+          "lessonDetails": {
+            "number": 6,
+            "vocabulary": [
+              {
+                "zh": "法国",
+                "py": "Fǎguó",
+                "fr": "la France"
+              },
+              {
+                "zh": "中国",
+                "py": "Zhōngguó",
+                "fr": "la Chine"
+              },
+              {
+                "zh": "美国",
+                "py": "Měiguó",
+                "fr": "les États-Unis"
+              },
+              {
+                "zh": "英国",
+                "py": "Yīngguó",
+                "fr": "le Royaume-Uni"
+              },
+              {
+                "zh": "德国",
+                "py": "Déguó",
+                "fr": "l’Allemagne"
+              },
+              {
+                "zh": "日本",
+                "py": "Rìběn",
+                "fr": "le Japon"
+              }
+            ],
+            "patterns": [
+              {
+                "zh": "我来自法国。",
+                "py": "Wǒ láizì Fǎguó.",
+                "fr": "Je viens de France."
+              },
+              {
+                "zh": "我来自中国。",
+                "py": "Wǒ láizì Zhōngguó.",
+                "fr": "Je viens de Chine."
+              },
+              {
+                "zh": "我来自美国。",
+                "py": "Wǒ láizì Měiguó.",
+                "fr": "Je viens des États-Unis."
+              },
+              {
+                "zh": "我来自英国。",
+                "py": "Wǒ láizì Yīngguó.",
+                "fr": "Je viens du Royaume-Uni."
+              },
+              {
+                "zh": "我来自德国。",
+                "py": "Wǒ láizì Déguó.",
+                "fr": "Je viens d’Allemagne."
+              },
+              {
+                "zh": "我来自日本。",
+                "py": "Wǒ láizì Rìběn.",
+                "fr": "Je viens du Japon."
+              },
+              {
+                "zh": "你来自哪里？",
+                "py": "Nǐ láizì nǎlǐ?",
+                "fr": "D’où viens-tu ?"
+              },
+              {
+                "zh": "我来自法国。你呢？",
+                "py": "Wǒ láizì Fǎguó. Nǐ ne?",
+                "fr": "Je viens de France. Et toi ?"
+              }
+            ],
+            "practice": "替换国家名称；听问题后用自己的信息回答。\nChanger de pays, puis répondre avec ses propres informations.",
+            "homework": "先口述，再查看范句；换顺序后再做一遍。\nRépondre avant de regarder le modèle, puis changer l’ordre.",
+            "note": "",
+            "reviewUrl": "../#lecon-6"
+          }
         },
         {
           "id": "wed",
           "title": "单元第2课时\n2e cours de l’unité",
-          "content": "运动员身份与反问\nSe présenter comme athlète et renvoyer la question."
+          "content": "数字、日期与钟点\nNombres, dates et heures",
+          "lessonDetails": {
+            "number": 7,
+            "vocabulary": [
+              {
+                "zh": "零",
+                "py": "líng",
+                "fr": "0 · zéro"
+              },
+              {
+                "zh": "一",
+                "py": "yī",
+                "fr": "1 · un"
+              },
+              {
+                "zh": "二",
+                "py": "èr",
+                "fr": "2 · deux"
+              },
+              {
+                "zh": "三",
+                "py": "sān",
+                "fr": "3 · trois"
+              },
+              {
+                "zh": "四",
+                "py": "sì",
+                "fr": "4 · quatre"
+              },
+              {
+                "zh": "五",
+                "py": "wǔ",
+                "fr": "5 · cinq"
+              },
+              {
+                "zh": "六",
+                "py": "liù",
+                "fr": "6 · six"
+              },
+              {
+                "zh": "七",
+                "py": "qī",
+                "fr": "7 · sept"
+              },
+              {
+                "zh": "八",
+                "py": "bā",
+                "fr": "8 · huit"
+              },
+              {
+                "zh": "九",
+                "py": "jiǔ",
+                "fr": "9 · neuf"
+              },
+              {
+                "zh": "十",
+                "py": "shí",
+                "fr": "10 · dix"
+              },
+              {
+                "zh": "二十",
+                "py": "èrshí",
+                "fr": "20 · vingt"
+              },
+              {
+                "zh": "一百",
+                "py": "yì bǎi",
+                "fr": "100 · cent"
+              },
+              {
+                "zh": "二零二六年",
+                "py": "èr líng èr liù nián",
+                "fr": "2026年 · année"
+              },
+              {
+                "zh": "一月",
+                "py": "yī yuè",
+                "fr": "janvier"
+              },
+              {
+                "zh": "一号",
+                "py": "yī hào",
+                "fr": "le 1er"
+              },
+              {
+                "zh": "星期一",
+                "py": "xīngqīyī",
+                "fr": "lundi"
+              },
+              {
+                "zh": "点",
+                "py": "diǎn",
+                "fr": "heure (pour donner l’heure)"
+              },
+              {
+                "zh": "分",
+                "py": "fēn",
+                "fr": "minute"
+              },
+              {
+                "zh": "秒",
+                "py": "miǎo",
+                "fr": "seconde"
+              },
+              {
+                "zh": "半",
+                "py": "bàn",
+                "fr": "demi / demie"
+              },
+              {
+                "zh": "两",
+                "py": "liǎng",
+                "fr": "deux (devant 点)"
+              }
+            ],
+            "patterns": [
+              {
+                "zh": "现在几点？",
+                "py": "Xiànzài jǐ diǎn?",
+                "fr": "Quelle heure est-il ?"
+              },
+              {
+                "zh": "七点半。",
+                "py": "Qī diǎn bàn.",
+                "fr": "Il est sept heures et demie."
+              },
+              {
+                "zh": "下午两点。",
+                "py": "Xiàwǔ liǎng diǎn.",
+                "fr": "Il est quatorze heures."
+              },
+              {
+                "zh": "十二点五十二分十秒。",
+                "py": "Shí’èr diǎn wǔshí’èr fēn shí miǎo.",
+                "fr": "Il est douze heures, cinquante-deux minutes et dix secondes."
+              }
+            ],
+            "practice": "读7:00、7:30、14:00、20:00及12:52:10；区分两点、十二点、二十点。\nLire les heures et distinguer 两点, 十二点 et 二十点.",
+            "homework": "先口述，再查看范句；换顺序后再做一遍。\nRépondre avant de regarder le modèle, puis changer l’ordre.",
+            "note": "",
+            "reviewUrl": "../#lecon-7"
+          }
         },
         {
           "id": "fri",
           "title": "单元第3课时\n3e cours de l’unité",
-          "content": "见面交流；保存起点录音\nPremier échange et enregistrement de départ."
+          "content": "年龄、日期与我的一天\nÂge, dates et journée",
+          "lessonDetails": {
+            "number": 8,
+            "vocabulary": [
+              {
+                "zh": "几",
+                "py": "jǐ",
+                "fr": "combien / quel nombre, selon le contexte"
+              },
+              {
+                "zh": "今天",
+                "py": "jīntiān",
+                "fr": "aujourd’hui"
+              },
+              {
+                "zh": "明天",
+                "py": "míngtiān",
+                "fr": "demain"
+              },
+              {
+                "zh": "昨天",
+                "py": "zuótiān",
+                "fr": "hier"
+              },
+              {
+                "zh": "生日",
+                "py": "shēngrì",
+                "fr": "anniversaire"
+              },
+              {
+                "zh": "你的",
+                "py": "nǐ de",
+                "fr": "ton, ta, tes"
+              },
+              {
+                "zh": "去年",
+                "py": "qùnián",
+                "fr": "l’année dernière"
+              },
+              {
+                "zh": "今年",
+                "py": "jīnnián",
+                "fr": "cette année"
+              },
+              {
+                "zh": "明年",
+                "py": "míngnián",
+                "fr": "l’année prochaine"
+              },
+              {
+                "zh": "上午",
+                "py": "shàngwǔ",
+                "fr": "le matin"
+              },
+              {
+                "zh": "中午",
+                "py": "zhōngwǔ",
+                "fr": "midi / vers midi"
+              },
+              {
+                "zh": "下午",
+                "py": "xiàwǔ",
+                "fr": "l’après-midi"
+              },
+              {
+                "zh": "晚上",
+                "py": "wǎnshang",
+                "fr": "le soir"
+              },
+              {
+                "zh": "起床",
+                "py": "qǐchuáng",
+                "fr": "se lever"
+              },
+              {
+                "zh": "吃早餐",
+                "py": "chī zǎocān",
+                "fr": "prendre le petit déjeuner"
+              },
+              {
+                "zh": "上课",
+                "py": "shàngkè",
+                "fr": "avoir cours"
+              },
+              {
+                "zh": "训练",
+                "py": "xùnliàn",
+                "fr": "s’entraîner"
+              },
+              {
+                "zh": "吃午餐",
+                "py": "chī wǔcān",
+                "fr": "déjeuner"
+              },
+              {
+                "zh": "休息",
+                "py": "xiūxi",
+                "fr": "se reposer"
+              },
+              {
+                "zh": "吃晚餐",
+                "py": "chī wǎncān",
+                "fr": "dîner"
+              },
+              {
+                "zh": "从……到……",
+                "py": "cóng… dào…",
+                "fr": "de… à…"
+              }
+            ],
+            "patterns": [
+              {
+                "zh": "你多大？",
+                "py": "Nǐ duō dà?",
+                "fr": "Quel âge as-tu ?"
+              },
+              {
+                "zh": "今天几月几号？",
+                "py": "Jīntiān jǐ yuè jǐ hào?",
+                "fr": "Quelle est la date d’aujourd’hui ?"
+              },
+              {
+                "zh": "今天星期几？",
+                "py": "Jīntiān xīngqī jǐ?",
+                "fr": "Quel jour sommes-nous aujourd’hui ?"
+              },
+              {
+                "zh": "你的生日是几月几号？",
+                "py": "Nǐ de shēngrì shì jǐ yuè jǐ hào?",
+                "fr": "Quelle est la date de ton anniversaire ?"
+              },
+              {
+                "zh": "我七点起床。",
+                "py": "Wǒ qī diǎn qǐchuáng.",
+                "fr": "Je me lève à sept heures."
+              },
+              {
+                "zh": "我七点半吃早餐。",
+                "py": "Wǒ qī diǎn bàn chī zǎocān.",
+                "fr": "Je prends mon petit déjeuner à sept heures et demie."
+              },
+              {
+                "zh": "我八点上课。",
+                "py": "Wǒ bā diǎn shàngkè.",
+                "fr": "J’ai cours à huit heures."
+              },
+              {
+                "zh": "我上午十点训练。",
+                "py": "Wǒ shàngwǔ shí diǎn xùnliàn.",
+                "fr": "Je m’entraîne à dix heures du matin."
+              },
+              {
+                "zh": "我十二点半吃午餐。",
+                "py": "Wǒ shí’èr diǎn bàn chī wǔcān.",
+                "fr": "Je déjeune à midi et demi."
+              },
+              {
+                "zh": "我从下午两点到三点休息。",
+                "py": "Wǒ cóng xiàwǔ liǎng diǎn dào sān diǎn xiūxi.",
+                "fr": "Je me repose de deux à trois heures de l’après-midi."
+              },
+              {
+                "zh": "我晚上八点吃晚餐。",
+                "py": "Wǒ wǎnshang bā diǎn chī wǎncān.",
+                "fr": "Je dîne à huit heures du soir."
+              }
+            ],
+            "practice": "我＋时间＋活动；从……到……；替换时间和活动，回答“你几点……？”\nChanger l’heure et l’action, puis répondre à « À quelle heure… ? ».",
+            "homework": "用真实时间录5—7句“我的一天”，至少一句用从……到……。\nEnregistrer 5 à 7 phrases sur sa journée, dont une avec 从……到…….",
+            "note": "",
+            "reviewUrl": "../#lecon-8"
+          }
         },
         {
           "id": "home",
           "title": "课后练习\nPratique personnelle",
-          "content": "录三至五句介绍；听三个问题先回答\nEnregistrer 3 à 5 phrases et répondre à trois questions avant le modèle."
+          "content": "复习国家、数字、日期和钟点，录一段“我的一天”。\nRevoir pays, nombres, dates et horaires ; enregistrer sa journée."
         }
       ]
     },
@@ -82,32 +475,655 @@
       "id": "w2",
       "number": 2,
       "module": "m1",
-      "title": "家乡与居住地\nVille d’origine et lieu de vie",
+      "title": "喜好、意愿与能力\nGoûts, envies et capacités",
       "tasks": [
         {
           "id": "prep",
           "title": "预习\nPréparation",
-          "content": "听来源介绍，选自己的家乡照片\nÉcouter une présentation et choisir une photo de sa ville."
+          "content": "复听我喜欢、我想和已学动词。\nRéécouter les goûts, les envies et les actions connues."
         },
         {
           "id": "mon",
           "title": "单元第1课时\n1er cours de l’unité",
-          "content": "来自哪里\nDire d’où l’on vient."
+          "content": "我喜欢……：食物、活动与颜色\nJ’aime… : aliments, activités et couleurs",
+          "lessonDetails": {
+            "number": 9,
+            "vocabulary": [
+              {
+                "zh": "苹果",
+                "py": "píngguǒ",
+                "fr": "les pommes"
+              },
+              {
+                "zh": "香蕉",
+                "py": "xiāngjiāo",
+                "fr": "les bananes"
+              },
+              {
+                "zh": "橙子",
+                "py": "chéngzi",
+                "fr": "les oranges"
+              },
+              {
+                "zh": "草莓",
+                "py": "cǎoméi",
+                "fr": "les fraises"
+              },
+              {
+                "zh": "西瓜",
+                "py": "xīguā",
+                "fr": "la pastèque"
+              },
+              {
+                "zh": "葡萄",
+                "py": "pútao",
+                "fr": "le raisin"
+              },
+              {
+                "zh": "米饭",
+                "py": "mǐfàn",
+                "fr": "le riz"
+              },
+              {
+                "zh": "面条",
+                "py": "miàntiáo",
+                "fr": "les nouilles"
+              },
+              {
+                "zh": "茶",
+                "py": "chá",
+                "fr": "le thé"
+              },
+              {
+                "zh": "咖啡",
+                "py": "kāfēi",
+                "fr": "le café"
+              },
+              {
+                "zh": "中国菜",
+                "py": "Zhōngguó cài",
+                "fr": "la cuisine chinoise"
+              },
+              {
+                "zh": "法国菜",
+                "py": "Fǎguó cài",
+                "fr": "la cuisine française"
+              },
+              {
+                "zh": "跑步",
+                "py": "pǎobù",
+                "fr": "courir"
+              },
+              {
+                "zh": "游泳",
+                "py": "yóuyǒng",
+                "fr": "nager"
+              },
+              {
+                "zh": "听音乐",
+                "py": "tīng yīnyuè",
+                "fr": "écouter de la musique"
+              },
+              {
+                "zh": "看电影",
+                "py": "kàn diànyǐng",
+                "fr": "regarder des films"
+              },
+              {
+                "zh": "无花果",
+                "py": "wúhuāguǒ",
+                "fr": "les figues"
+              },
+              {
+                "zh": "柠檬",
+                "py": "níngméng",
+                "fr": "les citrons"
+              },
+              {
+                "zh": "石榴",
+                "py": "shíliu",
+                "fr": "les grenades"
+              },
+              {
+                "zh": "菠萝",
+                "py": "bōluó",
+                "fr": "les ananas"
+              },
+              {
+                "zh": "荔枝",
+                "py": "lìzhī",
+                "fr": "les litchis"
+              },
+              {
+                "zh": "颜色",
+                "py": "yánsè",
+                "fr": "une couleur"
+              },
+              {
+                "zh": "紫色",
+                "py": "zǐsè",
+                "fr": "le violet"
+              },
+              {
+                "zh": "蓝色",
+                "py": "lánsè",
+                "fr": "le bleu"
+              },
+              {
+                "zh": "黄色",
+                "py": "huángsè",
+                "fr": "le jaune"
+              },
+              {
+                "zh": "红色",
+                "py": "hóngsè",
+                "fr": "le rouge"
+              },
+              {
+                "zh": "奶油色",
+                "py": "nǎiyóusè",
+                "fr": "la couleur crème"
+              },
+              {
+                "zh": "黑色",
+                "py": "hēisè",
+                "fr": "le noir"
+              },
+              {
+                "zh": "白色",
+                "py": "báisè",
+                "fr": "le blanc"
+              },
+              {
+                "zh": "绿色",
+                "py": "lǜsè",
+                "fr": "le vert"
+              },
+              {
+                "zh": "浅",
+                "py": "qiǎn",
+                "fr": "clair / claire"
+              },
+              {
+                "zh": "深",
+                "py": "shēn",
+                "fr": "foncé / foncée"
+              },
+              {
+                "zh": "浅蓝色",
+                "py": "qiǎnlánsè",
+                "fr": "le bleu clair"
+              },
+              {
+                "zh": "深蓝色",
+                "py": "shēnlánsè",
+                "fr": "le bleu foncé"
+              },
+              {
+                "zh": "运动服",
+                "py": "yùndòngfú",
+                "fr": "une tenue de sport"
+              },
+              {
+                "zh": "还有",
+                "py": "hái yǒu",
+                "fr": "et aussi (pour ajouter un élément)"
+              }
+            ],
+            "patterns": [
+              {
+                "zh": "我喜欢苹果。",
+                "py": "Wǒ xǐhuan píngguǒ.",
+                "fr": "J’aime les pommes."
+              },
+              {
+                "zh": "我喜欢跑步。",
+                "py": "Wǒ xǐhuan pǎobù.",
+                "fr": "J’aime courir."
+              },
+              {
+                "zh": "你喜欢什么？",
+                "py": "Nǐ xǐhuan shénme?",
+                "fr": "Qu’est-ce que tu aimes ?"
+              },
+              {
+                "zh": "我喜欢蓝色。",
+                "py": "Wǒ xǐhuan lánsè.",
+                "fr": "J’aime le bleu."
+              },
+              {
+                "zh": "我喜欢浅蓝色。",
+                "py": "Wǒ xǐhuan qiǎnlánsè.",
+                "fr": "J’aime le bleu clair."
+              },
+              {
+                "zh": "我喜欢深蓝色。",
+                "py": "Wǒ xǐhuan shēnlánsè.",
+                "fr": "J’aime le bleu foncé."
+              },
+              {
+                "zh": "你喜欢什么颜色？",
+                "py": "Nǐ xǐhuan shénme yánsè?",
+                "fr": "Quelle couleur aimes-tu ?"
+              },
+              {
+                "zh": "我喜欢蓝色的运动服。",
+                "py": "Wǒ xǐhuan lánsè de yùndòngfú.",
+                "fr": "J’aime les tenues de sport bleues."
+              },
+              {
+                "zh": "我喜欢蓝色，还有绿色。",
+                "py": "Wǒ xǐhuan lánsè, hái yǒu lǜsè.",
+                "fr": "J’aime le bleu, et aussi le vert."
+              }
+            ],
+            "practice": "我喜欢＋食物／活动／颜色；浅／深＋颜色；颜色＋的＋运动服。\nVarier aliments, activités et couleurs ; décrire une tenue de sport.",
+            "homework": "说出喜欢的三种颜色，再描述一件运动服。\nPrésenter trois couleurs préférées, puis une tenue de sport.",
+            "note": "",
+            "reviewUrl": "../#lecon-9"
+          }
         },
         {
           "id": "wed",
           "title": "单元第2课时\n2e cours de l’unité",
-          "content": "现在住在哪里\nDire où l’on habite actuellement."
+          "content": "我想……\nJ’ai envie de…",
+          "lessonDetails": {
+            "number": 10,
+            "vocabulary": [
+              {
+                "zh": "喝水",
+                "py": "hē shuǐ",
+                "fr": "boire de l’eau"
+              },
+              {
+                "zh": "喝茶",
+                "py": "hē chá",
+                "fr": "boire du thé"
+              },
+              {
+                "zh": "喝咖啡",
+                "py": "hē kāfēi",
+                "fr": "boire du café"
+              },
+              {
+                "zh": "吃苹果",
+                "py": "chī píngguǒ",
+                "fr": "manger une pomme"
+              },
+              {
+                "zh": "吃面条",
+                "py": "chī miàntiáo",
+                "fr": "manger des nouilles"
+              },
+              {
+                "zh": "吃中国菜",
+                "py": "chī Zhōngguó cài",
+                "fr": "manger chinois"
+              },
+              {
+                "zh": "跑步",
+                "py": "pǎobù",
+                "fr": "courir"
+              },
+              {
+                "zh": "游泳",
+                "py": "yóuyǒng",
+                "fr": "nager"
+              },
+              {
+                "zh": "听音乐",
+                "py": "tīng yīnyuè",
+                "fr": "écouter de la musique"
+              },
+              {
+                "zh": "看电影",
+                "py": "kàn diànyǐng",
+                "fr": "regarder un film"
+              },
+              {
+                "zh": "休息",
+                "py": "xiūxi",
+                "fr": "se reposer"
+              },
+              {
+                "zh": "去北京",
+                "py": "qù Běijīng",
+                "fr": "aller à Pékin"
+              },
+              {
+                "zh": "去中国",
+                "py": "qù Zhōngguó",
+                "fr": "aller en Chine"
+              },
+              {
+                "zh": "学中文",
+                "py": "xué Zhōngwén",
+                "fr": "apprendre le chinois"
+              },
+              {
+                "zh": "说中文",
+                "py": "shuō Zhōngwén",
+                "fr": "parler chinois"
+              }
+            ],
+            "patterns": [
+              {
+                "zh": "我想喝水。",
+                "py": "Wǒ xiǎng hē shuǐ.",
+                "fr": "J’ai envie de boire de l’eau."
+              },
+              {
+                "zh": "我想喝茶。",
+                "py": "Wǒ xiǎng hē chá.",
+                "fr": "J’ai envie de boire du thé."
+              },
+              {
+                "zh": "我想喝咖啡。",
+                "py": "Wǒ xiǎng hē kāfēi.",
+                "fr": "J’ai envie de boire du café."
+              },
+              {
+                "zh": "我想吃苹果。",
+                "py": "Wǒ xiǎng chī píngguǒ.",
+                "fr": "J’ai envie de manger une pomme."
+              },
+              {
+                "zh": "我想吃面条。",
+                "py": "Wǒ xiǎng chī miàntiáo.",
+                "fr": "J’ai envie de manger des nouilles."
+              },
+              {
+                "zh": "我想吃中国菜。",
+                "py": "Wǒ xiǎng chī Zhōngguó cài.",
+                "fr": "J’ai envie de manger chinois."
+              },
+              {
+                "zh": "我想跑步。",
+                "py": "Wǒ xiǎng pǎobù.",
+                "fr": "J’ai envie de courir."
+              },
+              {
+                "zh": "我想游泳。",
+                "py": "Wǒ xiǎng yóuyǒng.",
+                "fr": "J’ai envie de nager."
+              }
+            ],
+            "practice": "我想＋动作；问对方想做什么并根据真实意愿回答。\nChanger l’action et échanger sur ses envies.",
+            "homework": "先口述，再查看范句；换顺序后再做一遍。\nRépondre avant de regarder le modèle, puis changer l’ordre.",
+            "note": "",
+            "reviewUrl": "../#lecon-10"
+          }
         },
         {
           "id": "fri",
           "title": "单元第3课时\n3e cours de l’unité",
-          "content": "区分家乡与现居地，随机问答\nDistinguer origine et domicile dans des questions mélangées."
+          "content": "我会……；能／可以拓展\nSavoir faire ; pouvoir et permission",
+          "lessonDetails": {
+            "number": 11,
+            "vocabulary": [
+              {
+                "zh": "游泳",
+                "py": "yóuyǒng",
+                "fr": "nager"
+              },
+              {
+                "zh": "开车",
+                "py": "kāichē",
+                "fr": "conduire"
+              },
+              {
+                "zh": "做饭",
+                "py": "zuòfàn",
+                "fr": "cuisiner"
+              },
+              {
+                "zh": "骑自行车",
+                "py": "qí zìxíngchē",
+                "fr": "faire du vélo"
+              },
+              {
+                "zh": "说中文",
+                "py": "shuō Zhōngwén",
+                "fr": "parler chinois"
+              },
+              {
+                "zh": "说法语",
+                "py": "shuō Fǎyǔ",
+                "fr": "parler français"
+              },
+              {
+                "zh": "说英语",
+                "py": "shuō Yīngyǔ",
+                "fr": "parler anglais"
+              },
+              {
+                "zh": "滑雪",
+                "py": "huáxuě",
+                "fr": "faire du ski"
+              },
+              {
+                "zh": "打网球",
+                "py": "dǎ wǎngqiú",
+                "fr": "jouer au tennis"
+              },
+              {
+                "zh": "我",
+                "py": "wǒ",
+                "fr": "je"
+              },
+              {
+                "zh": "你",
+                "py": "nǐ",
+                "fr": "tu"
+              },
+              {
+                "zh": "他",
+                "py": "tā",
+                "fr": "il"
+              },
+              {
+                "zh": "她",
+                "py": "tā",
+                "fr": "elle"
+              },
+              {
+                "zh": "他们",
+                "py": "tāmen",
+                "fr": "ils"
+              },
+              {
+                "zh": "踢足球",
+                "py": "tī zúqiú",
+                "fr": "jouer au football"
+              },
+              {
+                "zh": "打篮球",
+                "py": "dǎ lánqiú",
+                "fr": "jouer au basket"
+              },
+              {
+                "zh": "唱歌",
+                "py": "chànggē",
+                "fr": "chanter"
+              },
+              {
+                "zh": "跳舞",
+                "py": "tiàowǔ",
+                "fr": "danser"
+              },
+              {
+                "zh": "它",
+                "py": "tā",
+                "fr": "il / elle (animal ou chose)"
+              },
+              {
+                "zh": "我们",
+                "py": "wǒmen",
+                "fr": "nous"
+              },
+              {
+                "zh": "你们",
+                "py": "nǐmen",
+                "fr": "vous (plusieurs personnes)"
+              },
+              {
+                "zh": "她们",
+                "py": "tāmen",
+                "fr": "elles"
+              },
+              {
+                "zh": "它们",
+                "py": "tāmen",
+                "fr": "ils / elles (animaux ou choses)"
+              },
+              {
+                "zh": "会",
+                "py": "huì",
+                "fr": "savoir faire (compétence apprise)"
+              },
+              {
+                "zh": "能",
+                "py": "néng",
+                "fr": "pouvoir / être capable de (capacité ou conditions)"
+              },
+              {
+                "zh": "可以",
+                "py": "kěyǐ",
+                "fr": "pouvoir / avoir le droit de (permission ou possibilité)"
+              },
+              {
+                "zh": "不会",
+                "py": "bú huì",
+                "fr": "ne pas savoir faire"
+              },
+              {
+                "zh": "不能",
+                "py": "bù néng",
+                "fr": "ne pas pouvoir (ou ne pas avoir le droit, selon le contexte)"
+              },
+              {
+                "zh": "不可以",
+                "py": "bù kěyǐ",
+                "fr": "ne pas avoir le droit (dans les situations travaillées ici)"
+              },
+              {
+                "zh": "拍照",
+                "py": "pāizhào",
+                "fr": "prendre des photos"
+              },
+              {
+                "zh": "写汉字",
+                "py": "xiě Hànzì",
+                "fr": "écrire des caractères chinois"
+              },
+              {
+                "zh": "读中文",
+                "py": "dú Zhōngwén",
+                "fr": "lire du chinois"
+              },
+              {
+                "zh": "进来",
+                "py": "jìnlái",
+                "fr": "entrer"
+              },
+              {
+                "zh": "坐下",
+                "py": "zuòxia",
+                "fr": "s’asseoir"
+              },
+              {
+                "zh": "用手机",
+                "py": "yòng shǒujī",
+                "fr": "utiliser un téléphone portable"
+              },
+              {
+                "zh": "帮我",
+                "py": "bāng wǒ",
+                "fr": "m’aider"
+              },
+              {
+                "zh": "再说一遍",
+                "py": "zài shuō yí biàn",
+                "fr": "répéter / le dire encore une fois"
+              },
+              {
+                "zh": "这里",
+                "py": "zhèlǐ",
+                "fr": "ici"
+              }
+            ],
+            "patterns": [
+              {
+                "zh": "我会游泳。",
+                "py": "Wǒ huì yóuyǒng.",
+                "fr": "Je sais nager."
+              },
+              {
+                "zh": "我不会游泳。",
+                "py": "Wǒ bú huì yóuyǒng.",
+                "fr": "Je ne sais pas nager."
+              },
+              {
+                "zh": "你会游泳吗？",
+                "py": "Nǐ huì yóuyǒng ma?",
+                "fr": "Tu sais nager ?"
+              },
+              {
+                "zh": "我会拍照。",
+                "py": "Wǒ huì pāizhào.",
+                "fr": "Je sais prendre des photos."
+              },
+              {
+                "zh": "我现在能拍照。",
+                "py": "Wǒ xiànzài néng pāizhào.",
+                "fr": "Je peux prendre des photos maintenant."
+              },
+              {
+                "zh": "我可以拍照吗？",
+                "py": "Wǒ kěyǐ pāizhào ma?",
+                "fr": "Est-ce que je peux prendre des photos ?"
+              },
+              {
+                "zh": "我现在不能拍照。",
+                "py": "Wǒ xiànzài bù néng pāizhào.",
+                "fr": "Je ne peux pas prendre de photos maintenant."
+              },
+              {
+                "zh": "这里不可以拍照。",
+                "py": "Zhèlǐ bù kěyǐ pāizhào.",
+                "fr": "Il est interdit de prendre des photos ici."
+              },
+              {
+                "zh": "你能帮我吗？",
+                "py": "Nǐ néng bāng wǒ ma?",
+                "fr": "Tu peux m’aider ?"
+              },
+              {
+                "zh": "你能再说一遍吗？",
+                "py": "Nǐ néng zài shuō yí biàn ma?",
+                "fr": "Tu peux répéter ?"
+              },
+              {
+                "zh": "我可以进来吗？",
+                "py": "Wǒ kěyǐ jìnlái ma?",
+                "fr": "Est-ce que je peux entrer ?"
+              },
+              {
+                "zh": "我可以坐下吗？",
+                "py": "Wǒ kěyǐ zuòxia ma?",
+                "fr": "Est-ce que je peux m’asseoir ?"
+              }
+            ],
+            "practice": "会：技能；能：能力／条件；可以：许可／可行。用场景选择表达，并练否定与提问。\nChoisir selon la scène : compétence, possibilité ou permission ; nier et poser une question.",
+            "homework": "按技能、条件和许可各说一句，再提出两个问题。\nDonner un exemple de chaque intention, puis poser deux questions.",
+            "note": "“会”已讲授；“能／可以”为新增拓展，按实际课堂进度练习。\n会 a été travaillé ; 能 et 可以 sont des compléments à pratiquer au rythme du cours.",
+            "reviewUrl": "../#lecon-11"
+          }
         },
         {
           "id": "home",
           "title": "课后练习\nPratique personnelle",
-          "content": "用真实信息说来源与居住地\nPrésenter son origine et son domicile réels."
+          "content": "替换食物、颜色和动作；按场景练会／能／可以。\nVarier aliments, couleurs et actions ; choisir 会, 能 ou 可以 selon la scène."
         }
       ]
     },
@@ -115,22 +1131,314 @@
       "id": "w3",
       "number": 3,
       "module": "m1",
-      "title": "兴趣与喜好\nCentres d’intérêt et goûts",
+      "title": "喜好强化与人物介绍\nGoûts et présentation de l’entourage",
       "tasks": [
         {
           "id": "prep",
           "title": "预习\nPréparation",
-          "content": "选三至四项真实兴趣，听核心词\nChoisir 3 ou 4 goûts réels et écouter les mots clés."
+          "content": "回顾人称、喜好、意愿和会；准备一位熟人的信息。\nRevoir pronoms, goûts, envies et capacités ; choisir une personne à présenter."
         },
         {
           "id": "mon",
           "title": "单元第1课时\n1er cours de l’unité",
-          "content": "喜欢与不喜欢\nExprimer ce que l’on aime ou non."
+          "content": "喜好与意愿的肯定、否定和回应\nGoûts, envies et réponses",
+          "lessonDetails": {
+            "number": 12,
+            "vocabulary": [
+              {
+                "zh": "苹果",
+                "py": "píngguǒ",
+                "fr": "les pommes"
+              },
+              {
+                "zh": "香蕉",
+                "py": "xiāngjiāo",
+                "fr": "les bananes"
+              },
+              {
+                "zh": "柠檬",
+                "py": "níngméng",
+                "fr": "les citrons"
+              },
+              {
+                "zh": "茶",
+                "py": "chá",
+                "fr": "le thé"
+              },
+              {
+                "zh": "咖啡",
+                "py": "kāfēi",
+                "fr": "le café"
+              },
+              {
+                "zh": "中国菜",
+                "py": "Zhōngguó cài",
+                "fr": "la cuisine chinoise"
+              },
+              {
+                "zh": "法国菜",
+                "py": "Fǎguó cài",
+                "fr": "la cuisine française"
+              },
+              {
+                "zh": "跑步",
+                "py": "pǎobù",
+                "fr": "courir"
+              },
+              {
+                "zh": "游泳",
+                "py": "yóuyǒng",
+                "fr": "nager"
+              },
+              {
+                "zh": "听音乐",
+                "py": "tīng yīnyuè",
+                "fr": "écouter de la musique"
+              },
+              {
+                "zh": "看电影",
+                "py": "kàn diànyǐng",
+                "fr": "regarder un film"
+              },
+              {
+                "zh": "休息",
+                "py": "xiūxi",
+                "fr": "se reposer"
+              },
+              {
+                "zh": "现在",
+                "py": "xiànzài",
+                "fr": "maintenant"
+              },
+              {
+                "zh": "也",
+                "py": "yě",
+                "fr": "aussi"
+              },
+              {
+                "zh": "训练",
+                "py": "xùnliàn",
+                "fr": "s’entraîner"
+              },
+              {
+                "zh": "力量训练",
+                "py": "lìliang xùnliàn",
+                "fr": "la musculation"
+              },
+              {
+                "zh": "拉伸",
+                "py": "lāshēn",
+                "fr": "faire des étirements"
+              },
+              {
+                "zh": "水",
+                "py": "shuǐ",
+                "fr": "l’eau"
+              },
+              {
+                "zh": "喜欢",
+                "py": "xǐhuan",
+                "fr": "aimer"
+              },
+              {
+                "zh": "想",
+                "py": "xiǎng",
+                "fr": "avoir envie de…"
+              },
+              {
+                "zh": "做饭",
+                "py": "zuòfàn",
+                "fr": "cuisiner"
+              },
+              {
+                "zh": "骑自行车",
+                "py": "qí zìxíngchē",
+                "fr": "faire du vélo"
+              },
+              {
+                "zh": "踢足球",
+                "py": "tī zúqiú",
+                "fr": "jouer au football"
+              },
+              {
+                "zh": "打篮球",
+                "py": "dǎ lánqiú",
+                "fr": "jouer au basket"
+              },
+              {
+                "zh": "唱歌",
+                "py": "chànggē",
+                "fr": "chanter"
+              },
+              {
+                "zh": "跳舞",
+                "py": "tiàowǔ",
+                "fr": "danser"
+              }
+            ],
+            "patterns": [
+              {
+                "zh": "我不喜欢咖啡。",
+                "py": "Wǒ bù xǐhuan kāfēi.",
+                "fr": "Je n’aime pas le café."
+              },
+              {
+                "zh": "我也喜欢茶。",
+                "py": "Wǒ yě xǐhuan chá.",
+                "fr": "Moi aussi, j’aime le thé."
+              },
+              {
+                "zh": "我现在不想游泳。",
+                "py": "Wǒ xiànzài bù xiǎng yóuyǒng.",
+                "fr": "Je n’ai pas envie de nager maintenant."
+              },
+              {
+                "zh": "我现在想休息。",
+                "py": "Wǒ xiànzài xiǎng xiūxi.",
+                "fr": "J’ai envie de me reposer maintenant."
+              },
+              {
+                "zh": "你现在想游泳吗？",
+                "py": "Nǐ xiànzài xiǎng yóuyǒng ma?",
+                "fr": "Tu as envie de nager maintenant ?"
+              },
+              {
+                "zh": "我喜欢游泳，但是今天不想游泳。",
+                "py": "Wǒ xǐhuan yóuyǒng, dànshì jīntiān bù xiǎng yóuyǒng.",
+                "fr": "J’aime nager, mais je n’en ai pas envie aujourd’hui."
+              }
+            ],
+            "practice": "喜欢／不喜欢；想／不想；我也……；区分长期喜好与当下意愿。\nDistinguer goûts et envies du moment, répondre et nuancer.",
+            "homework": "先口述，再查看范句；换顺序后再做一遍。\nRépondre avant de regarder le modèle, puis changer l’ordre.",
+            "note": "课件、网页和录音已备好；完成状态由实际授课记录决定。\nSupports et enregistrements disponibles ; valider le cours lorsqu’il a été suivi.",
+            "reviewUrl": "../#lecon-12"
+          }
         },
         {
           "id": "wed",
           "title": "单元第2课时\n2e cours de l’unité",
-          "content": "问喜好、回应共同点\nPoser des questions sur les goûts et réagir aux points communs."
+          "content": "他是谁？介绍身边的人\nQui est-ce ? Présenter son entourage",
+          "lessonDetails": {
+            "number": 13,
+            "vocabulary": [
+              {
+                "zh": "朋友",
+                "py": "péngyou",
+                "fr": "un ami / une amie"
+              },
+              {
+                "zh": "教练",
+                "py": "jiàoliàn",
+                "fr": "un entraîneur / une entraîneuse"
+              },
+              {
+                "zh": "队友",
+                "py": "duìyǒu",
+                "fr": "un coéquipier / une coéquipière"
+              },
+              {
+                "zh": "老师",
+                "py": "lǎoshī",
+                "fr": "un professeur / une professeure"
+              },
+              {
+                "zh": "运动员",
+                "py": "yùndòngyuán",
+                "fr": "un athlète / une athlète"
+              },
+              {
+                "zh": "训练伙伴",
+                "py": "xùnliàn huǒbàn",
+                "fr": "un partenaire / une partenaire d’entraînement"
+              },
+              {
+                "zh": "我们",
+                "py": "wǒmen",
+                "fr": "nous"
+              },
+              {
+                "zh": "你们",
+                "py": "nǐmen",
+                "fr": "vous (plusieurs personnes)"
+              },
+              {
+                "zh": "他们",
+                "py": "tāmen",
+                "fr": "ils"
+              },
+              {
+                "zh": "我的",
+                "py": "wǒ de",
+                "fr": "mon / ma / mes"
+              },
+              {
+                "zh": "你的",
+                "py": "nǐ de",
+                "fr": "ton / ta / tes"
+              },
+              {
+                "zh": "他的",
+                "py": "tā de",
+                "fr": "son / sa / ses (à lui)"
+              },
+              {
+                "zh": "谁",
+                "py": "shéi",
+                "fr": "qui"
+              },
+              {
+                "zh": "田径",
+                "py": "tiánjìng",
+                "fr": "l’athlétisme"
+              },
+              {
+                "zh": "跨栏",
+                "py": "kuàlán",
+                "fr": "les courses de haies"
+              },
+              {
+                "zh": "四百米跨栏",
+                "py": "sìbǎi mǐ kuàlán",
+                "fr": "le 400 m haies"
+              }
+            ],
+            "patterns": [
+              {
+                "zh": "他是我的教练。",
+                "py": "Tā shì wǒ de jiàoliàn.",
+                "fr": "C’est mon entraîneur."
+              },
+              {
+                "zh": "他是谁？",
+                "py": "Tā shì shéi?",
+                "fr": "Qui est-ce ?"
+              },
+              {
+                "zh": "她不是我的老师。",
+                "py": "Tā bú shì wǒ de lǎoshī.",
+                "fr": "Ce n’est pas ma professeure."
+              },
+              {
+                "zh": "我们是法国人。",
+                "py": "Wǒmen shì Fǎguó rén.",
+                "fr": "Nous sommes français."
+              },
+              {
+                "zh": "我是田径运动员。",
+                "py": "Wǒ shì tiánjìng yùndòngyuán.",
+                "fr": "Je suis athlète."
+              },
+              {
+                "zh": "我练四百米跨栏。",
+                "py": "Wǒ liàn sìbǎi mǐ kuàlán.",
+                "fr": "Je fais du 400 m haies."
+              }
+            ],
+            "practice": "他／她是谁？他／她是我的……；替换人物、关系和人称。\nPrésenter une personne, changer de relation et de pronom.",
+            "homework": "先口述，再查看范句；换顺序后再做一遍。\nRépondre avant de regarder le modèle, puis changer l’ordre.",
+            "note": "课件、网页和录音已备好；完成状态由实际授课记录决定。\nSupports et enregistrements disponibles ; valider le cours lorsqu’il a été suivi.",
+            "reviewUrl": "../#lecon-13"
+          }
         },
         {
           "id": "fri",
@@ -140,7 +1448,7 @@
         {
           "id": "home",
           "title": "课后练习\nPratique personnelle",
-          "content": "录两项喜好；向老师提一个问题\nEnregistrer deux goûts et poser une question à Xinyi."
+          "content": "介绍自己和一位熟人；脱离课件回答随机问题。\nSe présenter, présenter un proche et répondre sans support."
         }
       ]
     },
@@ -1113,25 +2421,25 @@
       "id": "C02",
       "module": "m1",
       "title": "问兴趣并反问\nParler de mes goûts",
-      "criterion": "表达真实喜好，主动问对方并回应\nExprimer ses goûts réels, interroger l’autre et réagir."
+      "criterion": "不看全文，表达食物、活动和颜色喜好，主动问对方并回应。\nExprimer ses goûts pour des aliments, activités et couleurs, interroger l’autre et réagir sans texte complet."
     },
     {
       "id": "C03",
       "module": "m1",
       "title": "请求重复\nDemander de répéter",
-      "criterion": "没听清时主动请求重复，再继续交流\nDemander spontanément de répéter puis poursuivre l’échange."
+      "criterion": "没听清时主动说“你能再说一遍吗？”，再继续交流。\nDemander spontanément « Tu peux répéter ? », puis poursuivre l’échange."
     },
     {
       "id": "C04",
       "module": "m2",
       "title": "说一天的活动\nDécrire ma journée",
-      "criterion": "说明几个活动及顺序或时间\nDécrire plusieurs activités avec leur ordre ou leurs horaires."
+      "criterion": "用真实时间介绍5—7项日常活动，至少一句用从……到……。\nDécrire 5 à 7 activités avec ses vrais horaires, dont une avec 从……到……. "
     },
     {
       "id": "C05",
       "module": "m2",
       "title": "听懂并确认时间\nComprendre un horaire",
-      "criterion": "听到时间后能说出或确认关键信息\nRepérer ou confirmer un horaire entendu."
+      "criterion": "听懂整点、半点和常见分钟表达，区分两点、十二点、二十点。\nComprendre heures et demi-heures, puis des minutes ; distinguer 2 h, 12 h et 20 h."
     },
     {
       "id": "C06",
@@ -1359,6 +2667,8 @@
       "task": "完成3—5分钟熟悉主题采访，必要时主动确认\nParticiper à une interview de 3 à 5 minutes sur des sujets familiers, avec des demandes de clarification si besoin."
     }
   ],
-  "currentLesson": 6,
-  "scheduleRevision": 2
+  "currentLesson": 12,
+  "scheduleRevision": 3,
+  "confirmedThrough": 11,
+  "contentUpdatedAt": "2026-12-16"
 }

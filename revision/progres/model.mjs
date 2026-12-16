@@ -1,5 +1,5 @@
 export const STATUSES=['todo','active','done','review'];
-export function fresh(data){return {version:1,scheduleRevision:2,student:data.student,updatedAt:null,backupAt:null,initial:Object.fromEntries(data.initial.map(x=>[x.id,true])),weeks:Object.fromEntries(data.weeks.map(x=>[x.id,{date:'',notes:'',tasks:Object.fromEntries(x.tasks.map(t=>[t.id,x.number===1&&t.id==='mon'?'active':'todo']))}])),skills:Object.fromEntries(data.skills.map(x=>[x.id,{first:null,firstDate:'',second:null,secondDate:'',varied:false,notes:''}])),assessments:Object.fromEntries(data.assessments.map(x=>[x.id,{date:'',scores:[null,null,null,null],audio:'',progress:'',next:''}]))};}
+export function fresh(data){return {version:1,scheduleRevision:data.scheduleRevision||3,student:data.student,updatedAt:null,backupAt:null,initial:Object.fromEntries(data.initial.map(x=>[x.id,true])),weeks:Object.fromEntries(data.weeks.map(x=>[x.id,{date:'',notes:'',tasks:Object.fromEntries(x.tasks.map(t=>[t.id,['mon','wed','fri'].includes(t.id)?(6+(x.number-1)*3+['mon','wed','fri'].indexOf(t.id)<=(data.confirmedThrough||11)?'done':6+(x.number-1)*3+['mon','wed','fri'].indexOf(t.id)===(data.confirmedThrough||11)+1?'active':'todo'):'todo']))}])),skills:Object.fromEntries(data.skills.map(x=>[x.id,{first:null,firstDate:'',second:null,secondDate:'',varied:false,notes:''}])),assessments:Object.fromEntries(data.assessments.map(x=>[x.id,{date:'',scores:[null,null,null,null],audio:'',progress:'',next:''}]))};}
 const validDate=x=>x===''||typeof x==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(x)&&!Number.isNaN(Date.parse(x))&&new Date(x+'T00:00:00Z').toISOString().slice(0,10)===x;
 const score=x=>x===null||Number.isInteger(x)&&x>=0&&x<=3;
 const text=x=>typeof x==='string'&&x.length<=6000;
@@ -35,13 +35,20 @@ export function stats(data,state){
 export function assessmentAverage(r){return r.date&&r.scores.every(x=>x!==null)?r.scores.reduce((a,b)=>a+b,0)/4:null;}
 
 
-export function migrateSchedule(state){
- if((state.scheduleRevision||0)<2){for(const key of Object.keys(state.initial))state.initial[key]=true;if(state.weeks.w1.tasks.mon!=='done')state.weeks.w1.tasks.mon='active';state.scheduleRevision=2;}
+export function migrateSchedule(state,data){
+ const revision=data?.scheduleRevision||3,through=data?.confirmedThrough||11;
+ if((state.scheduleRevision||0)<2){for(const key of Object.keys(state.initial))state.initial[key]=true;}
+ if((state.scheduleRevision||0)<revision){
+  for(const [id,w] of Object.entries(state.weeks)){const unit=Number(id.slice(1));for(const [i,k] of ['mon','wed','fri'].entries()){const n=6+(unit-1)*3+i;if(n<=through&&['todo','active'].includes(w.tasks[k]))w.tasks[k]='done';}}
+  const future=Object.entries(state.weeks).flatMap(([id,w])=>['mon','wed','fri'].map((k,i)=>({n:6+(Number(id.slice(1))-1)*3+i,w,k}))).filter(x=>x.n>through);
+  if(!future.some(x=>x.w.tasks[x.k]==='active')){const next=future.find(x=>x.w.tasks[x.k]==='todo');if(next)next.w.tasks[next.k]='active';}
+  state.scheduleRevision=revision;
+ }
  return state;
 }
 export function lessons(data,state){
- const all=data.initial.map(x=>({id:x.id,number:x.number,title:x.title,status:state.initial[x.id]?'done':'todo',expressions:x.expressions||null,initial:true,module:null}));
- for(const w of data.weeks)for(const [i,k]of ['mon','wed','fri'].entries())all.push({id:w.id+':'+k,number:6+(w.number-1)*3+i,title:w.tasks.find(t=>t.id===k).content,status:state.weeks[w.id].tasks[k],module:w.module,initial:false});
+ const all=data.initial.map(x=>({id:x.id,number:x.number,title:x.title,status:state.initial[x.id]?'done':'todo',expressions:x.expressions||null,details:null,initial:true,module:null}));
+ for(const w of data.weeks)for(const [i,k]of ['mon','wed','fri'].entries())all.push({id:w.id+':'+k,number:6+(w.number-1)*3+i,title:w.tasks.find(t=>t.id===k).content,status:state.weeks[w.id].tasks[k],module:w.module,details:w.tasks.find(t=>t.id===k).lessonDetails||null,initial:false});
  return all;
 }
 export function teachingWeeks(data,state){const all=lessons(data,state),result=[];for(let i=0;i<all.length;i+=3)result.push({number:Math.floor(i/3)+1,lessons:all.slice(i,i+3)});return result;}
