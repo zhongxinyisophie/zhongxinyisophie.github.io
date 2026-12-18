@@ -130,6 +130,62 @@
       "fr": "le 400 m haies",
       "image": "images/hurdles.svg",
       "imageAlt": "le 400 m haies"
+    },
+    {
+      "id": "classmate",
+      "hanzi": "同学",
+      "pinyin": "tóngxué",
+      "fr": "un camarade / une camarade de classe",
+      "kind": "expression"
+    },
+    {
+      "id": "track-athlete",
+      "hanzi": "田径运动员",
+      "pinyin": "tiánjìng yùndòngyuán",
+      "fr": "un athlète / une athlète qui fait de l’athlétisme",
+      "kind": "expression"
+    },
+    {
+      "id": "this",
+      "hanzi": "这",
+      "pinyin": "zhè",
+      "fr": "ce, cette · la personne que l’on montre",
+      "kind": "expression"
+    },
+    {
+      "id": "that",
+      "hanzi": "那",
+      "pinyin": "nà",
+      "fr": "ce, cette…-là · une personne plus éloignée ou une autre personne",
+      "kind": "expression"
+    },
+    {
+      "id": "this-one",
+      "hanzi": "这个",
+      "pinyin": "zhège",
+      "fr": "celui-ci / celle-ci · 这个人 : cette personne-ci",
+      "kind": "expression"
+    },
+    {
+      "id": "that-one",
+      "hanzi": "那个",
+      "pinyin": "nàge",
+      "fr": "celui-là / celle-là · 那个人 : cette personne-là",
+      "kind": "expression"
+    },
+    {
+      "id": "this-person",
+      "hanzi": "这位",
+      "pinyin": "zhè wèi",
+      "fr": "cette personne-ci · formule polie",
+      "kind": "expression"
+    },
+    {
+      "id": "that-person",
+      "hanzi": "那位",
+      "pinyin": "nà wèi",
+      "fr": "cette personne-là · formule polie",
+      "kind": "expression"
     }
   ],
   "sections": [
@@ -143,7 +199,8 @@
         "coach",
         "teammate",
         "teacher",
-        "athlete"
+        "athlete",
+        "classmate"
       ]
     },
     {
@@ -170,7 +227,22 @@
         "athletics",
         "hurdles",
         "400h",
-        "partner"
+        "partner",
+        "track-athlete"
+      ]
+    },
+    {
+      "id": "pointing",
+      "title": "Montrer une personne",
+      "heading": "这、那、这个、那个、这位、那位",
+      "description": "Montrez deux personnes sur une photo.",
+      "itemIds": [
+        "this",
+        "that",
+        "this-one",
+        "that-one",
+        "this-person",
+        "that-person"
       ]
     }
   ]

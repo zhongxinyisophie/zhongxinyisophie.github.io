@@ -194,6 +194,160 @@
       "fr": "C’est mon partenaire d’entraînement.",
       "image": "images/team.svg",
       "imageAlt": "C’est mon partenaire d’entraînement."
+    },
+    {
+      "id": "who-this",
+      "hanzi": "这是谁？",
+      "pinyin": "Zhè shì shéi?",
+      "fr": "Qui est-ce ?",
+      "kind": "expression"
+    },
+    {
+      "id": "who-that",
+      "hanzi": "那是谁？",
+      "pinyin": "Nà shì shéi?",
+      "fr": "Et cette personne-là, qui est-ce ?",
+      "kind": "expression"
+    },
+    {
+      "id": "who-this-person",
+      "hanzi": "这个人是谁？",
+      "pinyin": "Zhège rén shì shéi?",
+      "fr": "Qui est cette personne-ci ?",
+      "kind": "expression"
+    },
+    {
+      "id": "who-that-person",
+      "hanzi": "那个人是谁？",
+      "pinyin": "Nàge rén shì shéi?",
+      "fr": "Qui est cette personne-là ?",
+      "kind": "expression"
+    },
+    {
+      "id": "this-coach",
+      "hanzi": "这位是我的教练。",
+      "pinyin": "Zhè wèi shì wǒ de jiàoliàn.",
+      "fr": "C’est mon entraîneur.",
+      "kind": "expression"
+    },
+    {
+      "id": "that-teacher",
+      "hanzi": "那位是我的老师。",
+      "pinyin": "Nà wèi shì wǒ de lǎoshī.",
+      "fr": "Cette personne-là, c’est mon professeur.",
+      "kind": "expression"
+    },
+    {
+      "id": "that-teammate-q",
+      "hanzi": "那位是你的队友吗？",
+      "pinyin": "Nà wèi shì nǐ de duìyǒu ma?",
+      "fr": "Et lui, c’est ton coéquipier ?",
+      "kind": "expression"
+    },
+    {
+      "id": "no-my-friend",
+      "hanzi": "不是。他是我的朋友。",
+      "pinyin": "Bú shì. Tā shì wǒ de péngyou.",
+      "fr": "Non, c’est un ami.",
+      "kind": "expression"
+    },
+    {
+      "id": "she-your-teammate",
+      "hanzi": "她是你的队友吗？",
+      "pinyin": "Tā shì nǐ de duìyǒu ma?",
+      "fr": "C’est ta coéquipière ?",
+      "kind": "expression"
+    },
+    {
+      "id": "she-friend-correction",
+      "hanzi": "她不是我的队友。她是我的朋友。",
+      "pinyin": "Tā bú shì wǒ de duìyǒu. Tā shì wǒ de péngyou.",
+      "fr": "Ce n’est pas ma coéquipière. C’est une amie.",
+      "kind": "expression"
+    },
+    {
+      "id": "he-fr-q",
+      "hanzi": "他是法国人吗？",
+      "pinyin": "Tā shì Fǎguó rén ma?",
+      "fr": "Il est français ?",
+      "kind": "expression"
+    },
+    {
+      "id": "he-fr-yes",
+      "hanzi": "是，他是法国人。",
+      "pinyin": "Shì, tā shì Fǎguó rén.",
+      "fr": "Oui, il est français.",
+      "kind": "expression"
+    },
+    {
+      "id": "he-chinese-q",
+      "hanzi": "他会说中文吗？",
+      "pinyin": "Tā huì shuō Zhōngwén ma?",
+      "fr": "Il sait parler chinois ?",
+      "kind": "expression"
+    },
+    {
+      "id": "he-chinese",
+      "hanzi": "他会说中文。",
+      "pinyin": "Tā huì shuō Zhōngwén.",
+      "fr": "Il sait parler chinois.",
+      "kind": "expression"
+    },
+    {
+      "id": "yes-knows",
+      "hanzi": "会。",
+      "pinyin": "Huì.",
+      "fr": "Oui.",
+      "kind": "expression"
+    },
+    {
+      "id": "she-coach-q",
+      "hanzi": "她是你的教练吗？",
+      "pinyin": "Tā shì nǐ de jiàoliàn ma?",
+      "fr": "C’est ton entraîneuse ?",
+      "kind": "expression"
+    },
+    {
+      "id": "no-she-friend",
+      "hanzi": "不是。她是我的朋友。",
+      "pinyin": "Bú shì. Tā shì wǒ de péngyou.",
+      "fr": "Non, c’est une amie.",
+      "kind": "expression"
+    },
+    {
+      "id": "she-sport-q",
+      "hanzi": "她喜欢什么运动？",
+      "pinyin": "Tā xǐhuan shénme yùndòng?",
+      "fr": "Quel sport aime-t-elle ?",
+      "kind": "expression"
+    },
+    {
+      "id": "she-likes-swim",
+      "hanzi": "她喜欢游泳。",
+      "pinyin": "Tā xǐhuan yóuyǒng.",
+      "fr": "Elle aime nager.",
+      "kind": "expression"
+    },
+    {
+      "id": "this-teacher",
+      "hanzi": "这位是我的老师。",
+      "pinyin": "Zhè wèi shì wǒ de lǎoshī.",
+      "fr": "C’est mon professeur.",
+      "kind": "expression"
+    },
+    {
+      "id": "this-friend",
+      "hanzi": "这位是我的朋友。",
+      "pinyin": "Zhè wèi shì wǒ de péngyou.",
+      "fr": "C’est un ami.",
+      "kind": "expression"
+    },
+    {
+      "id": "this-teammate",
+      "hanzi": "这位是我的队友。",
+      "pinyin": "Zhè wèi shì wǒ de duìyǒu.",
+      "fr": "C’est mon coéquipier.",
+      "kind": "expression"
     }
   ],
   "sections": [
@@ -322,6 +476,178 @@
         "he-partner"
       ],
       "homework": "Présentez votre sport, puis votre entraîneur ou un partenaire d’entraînement."
+    },
+    {
+      "id": "pointing",
+      "title": "Qui est-ce sur la photo ?",
+      "heading": "这是谁？那是谁？",
+      "description": "Montrez une personne, posez une question, puis changez de rôle.",
+      "panels": [
+        {
+          "title": "这 et 那",
+          "text": "Sur une photo, pointez une personne et demandez 这是谁？ Puis montrez une autre personne et demandez 那是谁？ Avec 人, dites 这个人 ou 那个人. Pour présenter quelqu’un avec politesse, employez 这位 ou 那位."
+        }
+      ],
+      "itemIds": [
+        "who-this",
+        "who-that",
+        "who-this-person",
+        "who-that-person",
+        "this-coach",
+        "that-teacher"
+      ],
+      "dialogue": [
+        [
+          "A",
+          "这是谁？",
+          "Zhè shì shéi?",
+          "Qui est-ce ?"
+        ],
+        [
+          "B",
+          "这位是我的教练。",
+          "Zhè wèi shì wǒ de jiàoliàn.",
+          "C’est mon entraîneur."
+        ],
+        [
+          "A",
+          "那位是你的队友吗？",
+          "Nà wèi shì nǐ de duìyǒu ma?",
+          "Et lui, c’est ton coéquipier ?"
+        ],
+        [
+          "B",
+          "不是。他是我的朋友。",
+          "Bú shì. Tā shì wǒ de péngyou.",
+          "Non, c’est un ami."
+        ]
+      ],
+      "prompts": [
+        {
+          "answerId": "this-teacher",
+          "cue": "Présentez votre professeur."
+        },
+        {
+          "answerId": "this-coach",
+          "cue": "Présentez votre entraîneur."
+        },
+        {
+          "answerId": "this-friend",
+          "cue": "Présentez un ami."
+        },
+        {
+          "answerId": "this-teammate",
+          "cue": "Présentez votre coéquipier."
+        },
+        {
+          "answerId": "that-teammate-q",
+          "cue": "Demandez si la personne montrée est son coéquipier."
+        }
+      ],
+      "homework": "Choisissez une photo. Demandez 这是谁？ puis 那是谁？ et présentez une personne en trois ou quatre phrases."
+    },
+    {
+      "id": "photo-exchange",
+      "title": "Présenter son entourage",
+      "heading": "他是谁？他是我的队友。",
+      "description": "Présentez la personne, puis ajoutez une information sur elle.",
+      "panels": [
+        {
+          "title": "谁 shéi · Qui ?",
+          "text": "Dans 他是谁？, 谁 occupe la place de la réponse : 他是我的教练。 La question avec 谁 se construit sans 吗. 我的教练 signifie « mon entraîneur ». 他 et 她 se prononcent tous deux tā."
+        }
+      ],
+      "dialogue": [
+        [
+          "A",
+          "他是谁？",
+          "Tā shì shéi?",
+          "Qui est-ce ?"
+        ],
+        [
+          "B",
+          "他是我的队友。",
+          "Tā shì wǒ de duìyǒu.",
+          "C’est mon coéquipier."
+        ],
+        [
+          "A",
+          "他是法国人吗？",
+          "Tā shì Fǎguó rén ma?",
+          "Il est français ?"
+        ],
+        [
+          "B",
+          "是，他是法国人。",
+          "Shì, tā shì Fǎguó rén.",
+          "Oui, il est français."
+        ],
+        [
+          "A",
+          "他会说中文吗？",
+          "Tā huì shuō Zhōngwén ma?",
+          "Il sait parler chinois ?"
+        ],
+        [
+          "B",
+          "会。",
+          "Huì.",
+          "Oui."
+        ]
+      ],
+      "itemIds": [
+        "he-fr",
+        "he-chinese"
+      ],
+      "prompts": [
+        {
+          "answerId": "she-your-teammate",
+          "cue": "Demandez si c’est sa coéquipière."
+        },
+        {
+          "answerId": "she-friend-correction",
+          "cue": "Corrigez : c’est une amie, pas une coéquipière."
+        }
+      ]
+    },
+    {
+      "id": "photo-confirm",
+      "title": "Vérifier de qui on parle",
+      "heading": "她是你的教练吗？",
+      "description": "Confirmez ou corrigez la relation, puis posez une question sur ses goûts.",
+      "dialogue": [
+        [
+          "A",
+          "她是你的教练吗？",
+          "Tā shì nǐ de jiàoliàn ma?",
+          "C’est ton entraîneuse ?"
+        ],
+        [
+          "B",
+          "不是。她是我的朋友。",
+          "Bú shì. Tā shì wǒ de péngyou.",
+          "Non, c’est une amie."
+        ],
+        [
+          "A",
+          "她喜欢什么运动？",
+          "Tā xǐhuan shénme yùndòng?",
+          "Quel sport aime-t-elle ?"
+        ],
+        [
+          "B",
+          "她喜欢游泳。",
+          "Tā xǐhuan yóuyǒng.",
+          "Elle aime nager."
+        ]
+      ],
+      "itemIds": [
+        "she-coach-q",
+        "no-she-friend",
+        "she-sport-q",
+        "she-likes-swim"
+      ],
+      "homework": "Présentez une personne que vous connaissez. Indiquez votre relation, puis ajoutez sa nationalité, un goût ou une compétence. Recommencez sans lire."
     },
     {
       "id": "scenes",
