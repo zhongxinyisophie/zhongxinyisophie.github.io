@@ -3150,5 +3150,21 @@
   "lecon-8/rest": {
     "url": "audio/lecon-10/rest-20261207.mp3",
     "updatedAt": 1796642228854
+  },
+  "lecon-14/water": {
+    "url": "audio/lecon-12/water-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-14/friend": {
+    "url": "audio/lecon-13/friend-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-14/coach": {
+    "url": "audio/lecon-13/coach-20261209.mp3",
+    "updatedAt": 1796814928236
+  },
+  "lecon-14/teammate": {
+    "url": "audio/lecon-13/teammate-20261209.mp3",
+    "updatedAt": 1796814928236
   }
 }

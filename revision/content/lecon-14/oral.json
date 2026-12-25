@@ -1,0 +1,599 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "have-phone",
+      "kind": "expression",
+      "hanzi": "我有手机。",
+      "pinyin": "Wǒ yǒu shǒujī.",
+      "fr": "J’ai un téléphone."
+    },
+    {
+      "id": "have-water",
+      "kind": "expression",
+      "hanzi": "我有水。",
+      "pinyin": "Wǒ yǒu shuǐ.",
+      "fr": "J’ai de l’eau.",
+      "image": "images/water.svg",
+      "imageAlt": "J’ai de l’eau."
+    },
+    {
+      "id": "have-sportswear",
+      "kind": "expression",
+      "hanzi": "我有运动服。",
+      "pinyin": "Wǒ yǒu yùndòngfú.",
+      "fr": "J’ai une tenue de sport."
+    },
+    {
+      "id": "have-sports-shoes",
+      "kind": "expression",
+      "hanzi": "我有运动鞋。",
+      "pinyin": "Wǒ yǒu yùndòngxié.",
+      "fr": "J’ai des chaussures de sport."
+    },
+    {
+      "id": "have-photo",
+      "kind": "expression",
+      "hanzi": "我有照片。",
+      "pinyin": "Wǒ yǒu zhàopiàn.",
+      "fr": "J’ai des photos."
+    },
+    {
+      "id": "have-time",
+      "kind": "expression",
+      "hanzi": "我有时间。",
+      "pinyin": "Wǒ yǒu shíjiān.",
+      "fr": "J’ai du temps."
+    },
+    {
+      "id": "no-phone",
+      "kind": "expression",
+      "hanzi": "我没有手机。",
+      "pinyin": "Wǒ méiyǒu shǒujī.",
+      "fr": "Je n’ai pas de téléphone."
+    },
+    {
+      "id": "no-water",
+      "kind": "expression",
+      "hanzi": "我没有水。",
+      "pinyin": "Wǒ méiyǒu shuǐ.",
+      "fr": "Je n’ai pas d’eau.",
+      "image": "images/water.svg",
+      "imageAlt": "Je n’ai pas d’eau."
+    },
+    {
+      "id": "no-sportswear",
+      "kind": "expression",
+      "hanzi": "我没有运动服。",
+      "pinyin": "Wǒ méiyǒu yùndòngfú.",
+      "fr": "Je n’ai pas de tenue de sport."
+    },
+    {
+      "id": "no-sports-shoes",
+      "kind": "expression",
+      "hanzi": "我没有运动鞋。",
+      "pinyin": "Wǒ méiyǒu yùndòngxié.",
+      "fr": "Je n’ai pas de chaussures de sport."
+    },
+    {
+      "id": "no-photo",
+      "kind": "expression",
+      "hanzi": "我没有照片。",
+      "pinyin": "Wǒ méiyǒu zhàopiàn.",
+      "fr": "Je n’ai pas de photos."
+    },
+    {
+      "id": "no-time",
+      "kind": "expression",
+      "hanzi": "我没有时间。",
+      "pinyin": "Wǒ méiyǒu shíjiān.",
+      "fr": "Je n’ai pas de temps."
+    },
+    {
+      "id": "q-phone",
+      "kind": "expression",
+      "hanzi": "你有手机吗？",
+      "pinyin": "Nǐ yǒu shǒujī ma?",
+      "fr": "Tu as un téléphone ?"
+    },
+    {
+      "id": "q-water",
+      "kind": "expression",
+      "hanzi": "你有水吗？",
+      "pinyin": "Nǐ yǒu shuǐ ma?",
+      "fr": "Tu as de l’eau ?",
+      "image": "images/water.svg",
+      "imageAlt": "Tu as de l’eau ?"
+    },
+    {
+      "id": "q-sportswear",
+      "kind": "expression",
+      "hanzi": "你有运动服吗？",
+      "pinyin": "Nǐ yǒu yùndòngfú ma?",
+      "fr": "Tu as une tenue de sport ?"
+    },
+    {
+      "id": "q-sports-shoes",
+      "kind": "expression",
+      "hanzi": "你有运动鞋吗？",
+      "pinyin": "Nǐ yǒu yùndòngxié ma?",
+      "fr": "Tu as des chaussures de sport ?"
+    },
+    {
+      "id": "q-photo",
+      "kind": "expression",
+      "hanzi": "你有照片吗？",
+      "pinyin": "Nǐ yǒu zhàopiàn ma?",
+      "fr": "Tu as des photos ?"
+    },
+    {
+      "id": "q-time",
+      "kind": "expression",
+      "hanzi": "你有时间吗？",
+      "pinyin": "Nǐ yǒu shíjiān ma?",
+      "fr": "Tu as du temps ?"
+    },
+    {
+      "id": "yes",
+      "kind": "expression",
+      "hanzi": "有。",
+      "pinyin": "Yǒu.",
+      "fr": "Oui."
+    },
+    {
+      "id": "no",
+      "kind": "expression",
+      "hanzi": "没有。",
+      "pinyin": "Méiyǒu.",
+      "fr": "Non."
+    },
+    {
+      "id": "what",
+      "kind": "expression",
+      "hanzi": "你有什么？",
+      "pinyin": "Nǐ yǒu shénme?",
+      "fr": "Qu’est-ce que tu as ?"
+    },
+    {
+      "id": "q-time-today",
+      "kind": "expression",
+      "hanzi": "你今天有时间吗？",
+      "pinyin": "Nǐ jīntiān yǒu shíjiān ma?",
+      "fr": "Tu as du temps aujourd’hui ?"
+    },
+    {
+      "id": "have-friend",
+      "kind": "expression",
+      "hanzi": "我有一个朋友。",
+      "pinyin": "Wǒ yǒu yí ge péngyou.",
+      "fr": "J’ai un ami."
+    },
+    {
+      "id": "have-coach",
+      "kind": "expression",
+      "hanzi": "我有教练。",
+      "pinyin": "Wǒ yǒu jiàoliàn.",
+      "fr": "J’ai un entraîneur."
+    },
+    {
+      "id": "have-teammates",
+      "kind": "expression",
+      "hanzi": "我有队友。",
+      "pinyin": "Wǒ yǒu duìyǒu.",
+      "fr": "J’ai des coéquipiers."
+    },
+    {
+      "id": "q-siblings",
+      "kind": "expression",
+      "hanzi": "你有兄弟姐妹吗？",
+      "pinyin": "Nǐ yǒu xiōngdì jiěmèi ma?",
+      "fr": "Tu as des frères et sœurs ?"
+    },
+    {
+      "id": "have-siblings",
+      "kind": "expression",
+      "hanzi": "我有兄弟姐妹。",
+      "pinyin": "Wǒ yǒu xiōngdì jiěmèi.",
+      "fr": "J’ai des frères et sœurs."
+    },
+    {
+      "id": "no-siblings",
+      "kind": "expression",
+      "hanzi": "我没有兄弟姐妹。",
+      "pinyin": "Wǒ méiyǒu xiōngdì jiěmèi.",
+      "fr": "Je n’ai pas de frères et sœurs."
+    },
+    {
+      "id": "have-pair",
+      "kind": "expression",
+      "hanzi": "我有一双运动鞋。",
+      "pinyin": "Wǒ yǒu yì shuāng yùndòngxié.",
+      "fr": "J’ai une paire de chaussures de sport."
+    },
+    {
+      "id": "he-coach",
+      "kind": "expression",
+      "hanzi": "他有教练。",
+      "pinyin": "Tā yǒu jiàoliàn.",
+      "fr": "Il a un entraîneur."
+    },
+    {
+      "id": "she-water",
+      "kind": "expression",
+      "hanzi": "她没有水。",
+      "pinyin": "Tā méiyǒu shuǐ.",
+      "fr": "Elle n’a pas d’eau."
+    },
+    {
+      "id": "we-time",
+      "kind": "expression",
+      "hanzi": "我们今天有时间。",
+      "pinyin": "Wǒmen jīntiān yǒu shíjiān.",
+      "fr": "Nous avons du temps aujourd’hui."
+    },
+    {
+      "id": "ex-go",
+      "kind": "expression",
+      "hanzi": "我想去北京。",
+      "pinyin": "Wǒ xiǎng qù Běijīng.",
+      "fr": "J’ai envie d’aller à Pékin."
+    },
+    {
+      "id": "ex-come",
+      "kind": "expression",
+      "hanzi": "你几点来？",
+      "pinyin": "Nǐ jǐ diǎn lái?",
+      "fr": "À quelle heure viens-tu ?"
+    },
+    {
+      "id": "ex-at",
+      "kind": "expression",
+      "hanzi": "我的手机在这里。",
+      "pinyin": "Wǒ de shǒujī zài zhèlǐ.",
+      "fr": "Mon téléphone est ici."
+    },
+    {
+      "id": "ex-live-q",
+      "kind": "expression",
+      "hanzi": "你住在哪里？",
+      "pinyin": "Nǐ zhù zài nǎlǐ?",
+      "fr": "Où habites-tu ?"
+    },
+    {
+      "id": "ex-live",
+      "kind": "expression",
+      "hanzi": "我住在法国。",
+      "pinyin": "Wǒ zhù zài Fǎguó.",
+      "fr": "J’habite en France."
+    },
+    {
+      "id": "ex-do",
+      "kind": "expression",
+      "hanzi": "你今天想做什么？",
+      "pinyin": "Nǐ jīntiān xiǎng zuò shénme?",
+      "fr": "Qu’est-ce que tu as envie de faire aujourd’hui ?"
+    },
+    {
+      "id": "ex-need-water",
+      "kind": "expression",
+      "hanzi": "我需要水。",
+      "pinyin": "Wǒ xūyào shuǐ.",
+      "fr": "J’ai besoin d’eau."
+    },
+    {
+      "id": "ex-need-rest",
+      "kind": "expression",
+      "hanzi": "我需要休息。",
+      "pinyin": "Wǒ xūyào xiūxi.",
+      "fr": "J’ai besoin de me reposer."
+    }
+  ],
+  "sections": [
+    {
+      "id": "have",
+      "title": "J’ai…",
+      "heading": "我有……",
+      "description": "Gardez 我有 ; changez le nom.",
+      "itemIds": [
+        "what"
+      ],
+      "panels": [
+        {
+          "title": "我＋有＋名词",
+          "text": "有 yǒu signifie « avoir » dans cette leçon. Le verbe garde la même forme avec 我、你、他、她、我们. Exemple : 他有教练。Tā yǒu jiàoliàn. — Il a un entraîneur."
+        }
+      ],
+      "prompts": [
+        {
+          "cue": "J’ai un téléphone.",
+          "answerId": "have-phone"
+        },
+        {
+          "cue": "J’ai de l’eau.",
+          "answerId": "have-water",
+          "image": "images/water.svg"
+        },
+        {
+          "cue": "J’ai une tenue de sport.",
+          "answerId": "have-sportswear"
+        },
+        {
+          "cue": "J’ai des chaussures de sport.",
+          "answerId": "have-sports-shoes"
+        },
+        {
+          "cue": "J’ai des photos.",
+          "answerId": "have-photo"
+        },
+        {
+          "cue": "J’ai du temps.",
+          "answerId": "have-time"
+        }
+      ],
+      "homework": "Regardez vos affaires. Dites quatre phrases avec 我有, puis recommencez sans lire."
+    },
+    {
+      "id": "negative",
+      "title": "Je n’ai pas…",
+      "heading": "我没有……",
+      "description": "Changez chaque phrase avec 没有.",
+      "itemIds": [],
+      "panels": [
+        {
+          "title": "有 → 没有",
+          "text": "Pour nier 有, utilisez 没有 méiyǒu : 我没有水。Wǒ méiyǒu shuǐ. — Je n’ai pas d’eau."
+        }
+      ],
+      "prompts": [
+        {
+          "cue": "Je n’ai pas de téléphone.",
+          "answerId": "no-phone"
+        },
+        {
+          "cue": "Je n’ai pas d’eau.",
+          "answerId": "no-water",
+          "image": "images/water.svg"
+        },
+        {
+          "cue": "Je n’ai pas de tenue de sport.",
+          "answerId": "no-sportswear"
+        },
+        {
+          "cue": "Je n’ai pas de chaussures de sport.",
+          "answerId": "no-sports-shoes"
+        },
+        {
+          "cue": "Je n’ai pas de photos.",
+          "answerId": "no-photo"
+        },
+        {
+          "cue": "Je n’ai pas de temps.",
+          "answerId": "no-time"
+        }
+      ],
+      "homework": "Alternez 我有… et 我没有… avec 手机、水、运动服、运动鞋、照片、时间."
+    },
+    {
+      "id": "questions",
+      "title": "Tu as… ?",
+      "heading": "你有……吗？",
+      "description": "Posez la question, puis répondez selon votre situation.",
+      "itemIds": [
+        "yes",
+        "no",
+        "q-time-today"
+      ],
+      "prompts": [
+        {
+          "cue": "Tu as un téléphone ?",
+          "answerId": "q-phone"
+        },
+        {
+          "cue": "Tu as de l’eau ?",
+          "answerId": "q-water",
+          "image": "images/water.svg"
+        },
+        {
+          "cue": "Tu as une tenue de sport ?",
+          "answerId": "q-sportswear"
+        },
+        {
+          "cue": "Tu as des chaussures de sport ?",
+          "answerId": "q-sports-shoes"
+        },
+        {
+          "cue": "Tu as des photos ?",
+          "answerId": "q-photo"
+        },
+        {
+          "cue": "Tu as du temps ?",
+          "answerId": "q-time"
+        }
+      ],
+      "dialogue": [
+        [
+          "A",
+          "你有水吗？",
+          "Nǐ yǒu shuǐ ma?",
+          "Tu as de l’eau ?"
+        ],
+        [
+          "B",
+          "我没有水。",
+          "Wǒ méiyǒu shuǐ.",
+          "Je n’ai pas d’eau."
+        ],
+        [
+          "A",
+          "你今天有时间吗？",
+          "Nǐ jīntiān yǒu shíjiān ma?",
+          "Tu as du temps aujourd’hui ?"
+        ],
+        [
+          "B",
+          "我有时间。",
+          "Wǒ yǒu shíjiān.",
+          "J’ai du temps."
+        ]
+      ],
+      "homework": "Posez trois questions à Xinyi. Répondez à trois questions avec 有 ou 没有, puis avec une phrase entière."
+    },
+    {
+      "id": "people",
+      "title": "Les personnes et les quantités",
+      "heading": "我有一个朋友。",
+      "description": "Changez le nom ou la personne.",
+      "itemIds": [
+        "q-siblings",
+        "have-siblings",
+        "no-siblings"
+      ],
+      "panels": [
+        {
+          "title": "一个朋友 · 一双运动鞋",
+          "text": "Pour compter, placez le classificateur entre le nombre et le nom : 一＋个＋朋友, 一＋双＋运动鞋. 双 sert pour une paire."
+        }
+      ],
+      "prompts": [
+        {
+          "cue": "J’ai un ami.",
+          "answerId": "have-friend"
+        },
+        {
+          "cue": "J’ai un entraîneur.",
+          "answerId": "have-coach"
+        },
+        {
+          "cue": "J’ai des coéquipiers.",
+          "answerId": "have-teammates"
+        },
+        {
+          "cue": "J’ai une paire de chaussures de sport.",
+          "answerId": "have-pair"
+        },
+        {
+          "cue": "Il a un entraîneur.",
+          "answerId": "he-coach"
+        },
+        {
+          "cue": "Elle n’a pas d’eau.",
+          "answerId": "she-water"
+        },
+        {
+          "cue": "Nous avons du temps aujourd’hui.",
+          "answerId": "we-time"
+        }
+      ],
+      "dialogue": [
+        [
+          "A",
+          "你有兄弟姐妹吗？",
+          "Nǐ yǒu xiōngdì jiěmèi ma?",
+          "Tu as des frères et sœurs ?"
+        ],
+        [
+          "B",
+          "我有兄弟姐妹。",
+          "Wǒ yǒu xiōngdì jiěmèi.",
+          "J’ai des frères et sœurs."
+        ]
+      ],
+      "homework": "Présentez deux choses que vous avez. Utilisez 一个朋友 et 一双运动鞋, puis changez 我 en 他 ou 她."
+    },
+    {
+      "id": "extra",
+      "title": "Pour aller plus loin",
+      "heading": "我想去……／我需要……",
+      "description": "Découvrez les autres verbes avec des phrases courtes.",
+      "itemIds": [
+        "ex-go",
+        "ex-come",
+        "ex-at",
+        "ex-live-q",
+        "ex-live",
+        "ex-do",
+        "ex-need-water",
+        "ex-need-rest"
+      ],
+      "homework": "Choisissez deux phrases utiles pour vous. Le lendemain, essayez de les retrouver sans regarder le modèle."
+    },
+    {
+      "id": "scenes",
+      "title": "Je vérifie",
+      "heading": "听懂、回答、再提问",
+      "description": "Choisissez une réponse, puis dites-la à voix haute.",
+      "itemIds": []
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "no-water",
+      "prompt": "Vous n’avez pas d’eau. Que dites-vous ?",
+      "choices": [
+        {
+          "id": "have-water",
+          "hanzi": "我有水。",
+          "pinyin": "Wǒ yǒu shuǐ."
+        },
+        {
+          "id": "no-water",
+          "hanzi": "我没有水。",
+          "pinyin": "Wǒ méiyǒu shuǐ."
+        },
+        {
+          "id": "q-water",
+          "hanzi": "你有水吗？",
+          "pinyin": "Nǐ yǒu shuǐ ma?"
+        }
+      ],
+      "answer": "no-water",
+      "explanation": "Je n’ai pas d’eau."
+    },
+    {
+      "id": "ask-time",
+      "prompt": "Demandez si la personne a du temps aujourd’hui.",
+      "choices": [
+        {
+          "id": "q-time-today",
+          "hanzi": "你今天有时间吗？",
+          "pinyin": "Nǐ jīntiān yǒu shíjiān ma?"
+        },
+        {
+          "id": "we-time",
+          "hanzi": "我们今天有时间。",
+          "pinyin": "Wǒmen jīntiān yǒu shíjiān."
+        },
+        {
+          "id": "have-time",
+          "hanzi": "我有时间。",
+          "pinyin": "Wǒ yǒu shíjiān."
+        }
+      ],
+      "answer": "q-time-today",
+      "explanation": "Tu as du temps aujourd’hui ?"
+    },
+    {
+      "id": "pair",
+      "prompt": "Dites que vous avez une paire de chaussures de sport.",
+      "choices": [
+        {
+          "id": "have-pair",
+          "hanzi": "我有一双运动鞋。",
+          "pinyin": "Wǒ yǒu yì shuāng yùndòngxié."
+        },
+        {
+          "id": "no-sports-shoes",
+          "hanzi": "我没有运动鞋。",
+          "pinyin": "Wǒ méiyǒu yùndòngxié."
+        },
+        {
+          "id": "have-coach",
+          "hanzi": "我有教练。",
+          "pinyin": "Wǒ yǒu jiàoliàn."
+        }
+      ],
+      "answer": "have-pair",
+      "explanation": "J’ai une paire de chaussures de sport."
+    }
+  ]
+}

@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "have",
+      "kind": "expression",
+      "hanzi": "有",
+      "pinyin": "yǒu",
+      "fr": "avoir"
+    },
+    {
+      "id": "not-have",
+      "kind": "expression",
+      "hanzi": "没有",
+      "pinyin": "méiyǒu",
+      "fr": "ne pas avoir"
+    },
+    {
+      "id": "phone",
+      "kind": "expression",
+      "hanzi": "手机",
+      "pinyin": "shǒujī",
+      "fr": "un téléphone portable"
+    },
+    {
+      "id": "water",
+      "kind": "expression",
+      "hanzi": "水",
+      "pinyin": "shuǐ",
+      "fr": "de l’eau",
+      "image": "images/water.svg",
+      "imageAlt": "de l’eau"
+    },
+    {
+      "id": "sportswear",
+      "kind": "expression",
+      "hanzi": "运动服",
+      "pinyin": "yùndòngfú",
+      "fr": "une tenue de sport"
+    },
+    {
+      "id": "sports-shoes",
+      "kind": "expression",
+      "hanzi": "运动鞋",
+      "pinyin": "yùndòngxié",
+      "fr": "des chaussures de sport"
+    },
+    {
+      "id": "photo",
+      "kind": "expression",
+      "hanzi": "照片",
+      "pinyin": "zhàopiàn",
+      "fr": "une photo / des photos"
+    },
+    {
+      "id": "time",
+      "kind": "expression",
+      "hanzi": "时间",
+      "pinyin": "shíjiān",
+      "fr": "du temps"
+    },
+    {
+      "id": "friend",
+      "kind": "expression",
+      "hanzi": "朋友",
+      "pinyin": "péngyou",
+      "fr": "un ami / une amie",
+      "image": "images/friend.svg",
+      "imageAlt": "un ami / une amie"
+    },
+    {
+      "id": "coach",
+      "kind": "expression",
+      "hanzi": "教练",
+      "pinyin": "jiàoliàn",
+      "fr": "un entraîneur / une entraîneuse",
+      "image": "images/coach.svg",
+      "imageAlt": "un entraîneur / une entraîneuse"
+    },
+    {
+      "id": "teammate",
+      "kind": "expression",
+      "hanzi": "队友",
+      "pinyin": "duìyǒu",
+      "fr": "un coéquipier / une coéquipière",
+      "image": "images/team.svg",
+      "imageAlt": "un coéquipier / une coéquipière"
+    },
+    {
+      "id": "siblings",
+      "kind": "expression",
+      "hanzi": "兄弟姐妹",
+      "pinyin": "xiōngdì jiěmèi",
+      "fr": "des frères et sœurs"
+    },
+    {
+      "id": "ge",
+      "kind": "expression",
+      "hanzi": "个",
+      "pinyin": "gè",
+      "fr": "classificateur courant, par exemple pour 朋友"
+    },
+    {
+      "id": "shuang",
+      "kind": "expression",
+      "hanzi": "双",
+      "pinyin": "shuāng",
+      "fr": "une paire (chaussures, chaussettes…)"
+    },
+    {
+      "id": "one-friend",
+      "kind": "expression",
+      "hanzi": "一个朋友",
+      "pinyin": "yí ge péngyou",
+      "fr": "un ami / une amie"
+    },
+    {
+      "id": "one-pair",
+      "kind": "expression",
+      "hanzi": "一双运动鞋",
+      "pinyin": "yì shuāng yùndòngxié",
+      "fr": "une paire de chaussures de sport"
+    },
+    {
+      "id": "go",
+      "kind": "expression",
+      "hanzi": "去",
+      "pinyin": "qù",
+      "fr": "aller"
+    },
+    {
+      "id": "come",
+      "kind": "expression",
+      "hanzi": "来",
+      "pinyin": "lái",
+      "fr": "venir"
+    },
+    {
+      "id": "be-at",
+      "kind": "expression",
+      "hanzi": "在",
+      "pinyin": "zài",
+      "fr": "être / se trouver à un endroit"
+    },
+    {
+      "id": "live",
+      "kind": "expression",
+      "hanzi": "住",
+      "pinyin": "zhù",
+      "fr": "habiter"
+    },
+    {
+      "id": "do",
+      "kind": "expression",
+      "hanzi": "做",
+      "pinyin": "zuò",
+      "fr": "faire"
+    },
+    {
+      "id": "need",
+      "kind": "expression",
+      "hanzi": "需要",
+      "pinyin": "xūyào",
+      "fr": "avoir besoin de"
+    }
+  ],
+  "sections": [
+    {
+      "id": "basics",
+      "title": "有 et 没有",
+      "heading": "有、没有",
+      "description": "",
+      "itemIds": [
+        "have",
+        "not-have"
+      ]
+    },
+    {
+      "id": "objects",
+      "title": "Les objets et le temps",
+      "heading": "你有什么？",
+      "description": "",
+      "itemIds": [
+        "phone",
+        "water",
+        "sportswear",
+        "sports-shoes",
+        "photo",
+        "time"
+      ]
+    },
+    {
+      "id": "people",
+      "title": "Mon entourage",
+      "heading": "朋友、教练、队友、兄弟姐妹",
+      "description": "",
+      "itemIds": [
+        "friend",
+        "coach",
+        "teammate",
+        "siblings"
+      ]
+    },
+    {
+      "id": "classifiers",
+      "title": "Un ami, une paire",
+      "heading": "一个朋友、一双运动鞋",
+      "description": "",
+      "itemIds": [
+        "ge",
+        "shuang",
+        "one-friend",
+        "one-pair"
+      ]
+    },
+    {
+      "id": "extra",
+      "title": "Pour aller plus loin",
+      "heading": "去、来、在、住、做、需要",
+      "description": "Des verbes à découvrir à partir de structures déjà connues.",
+      "itemIds": [
+        "go",
+        "come",
+        "be-at",
+        "live",
+        "do",
+        "need"
+      ]
+    }
+  ]
+}

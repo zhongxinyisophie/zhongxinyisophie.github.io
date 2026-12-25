@@ -1,5 +1,5 @@
 {
-  "revision": 15,
+  "revision": 16,
   "lessons": [
     {
       "id": "lecon-1",
@@ -165,6 +165,19 @@
       "content": {
         "vocabulary": "content/lecon-13/vocabulary.json",
         "oral": "content/lecon-13/oral.json"
+      }
+    },
+    {
+      "id": "lecon-14",
+      "number": 14,
+      "published": true,
+      "title": "Qu’est-ce que tu as ?",
+      "titleZh": "第14课 · 你有什么",
+      "heroZh": "有",
+      "description": "Dire ce que l’on a, poser une question et répondre avec 有 ou 没有.",
+      "content": {
+        "vocabulary": "content/lecon-14/vocabulary.json",
+        "oral": "content/lecon-14/oral.json"
       }
     }
   ]
