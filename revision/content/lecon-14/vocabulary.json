@@ -162,6 +162,146 @@
       "hanzi": "需要",
       "pinyin": "xūyào",
       "fr": "avoir besoin de"
+    },
+    {
+      "id": "one-apple",
+      "kind": "expression",
+      "hanzi": "一个苹果",
+      "pinyin": "yí ge píngguǒ",
+      "fr": "une pomme"
+    },
+    {
+      "id": "wei",
+      "kind": "expression",
+      "hanzi": "位",
+      "pinyin": "wèi",
+      "fr": "pour les personnes, avec politesse"
+    },
+    {
+      "id": "one-coach",
+      "kind": "expression",
+      "hanzi": "一位教练",
+      "pinyin": "yí wèi jiàoliàn",
+      "fr": "un entraîneur / une entraîneuse"
+    },
+    {
+      "id": "one-teacher",
+      "kind": "expression",
+      "hanzi": "一位老师",
+      "pinyin": "yí wèi lǎoshī",
+      "fr": "un professeur / une professeure"
+    },
+    {
+      "id": "gen",
+      "kind": "expression",
+      "hanzi": "根",
+      "pinyin": "gēn",
+      "fr": "pour les objets longs et fins, dont les bananes"
+    },
+    {
+      "id": "one-banana",
+      "kind": "expression",
+      "hanzi": "一根香蕉",
+      "pinyin": "yì gēn xiāngjiāo",
+      "fr": "une banane"
+    },
+    {
+      "id": "bei",
+      "kind": "expression",
+      "hanzi": "杯",
+      "pinyin": "bēi",
+      "fr": "un verre / une tasse (contenu)"
+    },
+    {
+      "id": "one-tea",
+      "kind": "expression",
+      "hanzi": "一杯茶",
+      "pinyin": "yì bēi chá",
+      "fr": "une tasse de thé"
+    },
+    {
+      "id": "one-coffee",
+      "kind": "expression",
+      "hanzi": "一杯咖啡",
+      "pinyin": "yì bēi kāfēi",
+      "fr": "une tasse de café"
+    },
+    {
+      "id": "ping",
+      "kind": "expression",
+      "hanzi": "瓶",
+      "pinyin": "píng",
+      "fr": "une bouteille (contenu)"
+    },
+    {
+      "id": "one-water-bottle",
+      "kind": "expression",
+      "hanzi": "一瓶水",
+      "pinyin": "yì píng shuǐ",
+      "fr": "une bouteille d’eau"
+    },
+    {
+      "id": "wan",
+      "kind": "expression",
+      "hanzi": "碗",
+      "pinyin": "wǎn",
+      "fr": "un bol (contenu)"
+    },
+    {
+      "id": "one-rice-bowl",
+      "kind": "expression",
+      "hanzi": "一碗米饭",
+      "pinyin": "yì wǎn mǐfàn",
+      "fr": "un bol de riz"
+    },
+    {
+      "id": "one-noodles-bowl",
+      "kind": "expression",
+      "hanzi": "一碗面条",
+      "pinyin": "yì wǎn miàntiáo",
+      "fr": "un bol de nouilles"
+    },
+    {
+      "id": "zhang",
+      "kind": "expression",
+      "hanzi": "张",
+      "pinyin": "zhāng",
+      "fr": "pour les objets plats, dont les photos"
+    },
+    {
+      "id": "one-photo",
+      "kind": "expression",
+      "hanzi": "一张照片",
+      "pinyin": "yì zhāng zhàopiàn",
+      "fr": "une photo"
+    },
+    {
+      "id": "tao",
+      "kind": "expression",
+      "hanzi": "套",
+      "pinyin": "tào",
+      "fr": "un ensemble, par exemple une tenue complète"
+    },
+    {
+      "id": "one-sports-outfit",
+      "kind": "expression",
+      "hanzi": "一套运动服",
+      "pinyin": "yí tào yùndòngfú",
+      "fr": "une tenue de sport complète"
+    },
+    {
+      "id": "bu",
+      "kind": "expression",
+      "hanzi": "部",
+      "pinyin": "bù",
+      "fr": "pour certains appareils, dont les téléphones"
+    },
+    {
+      "id": "one-phone",
+      "kind": "expression",
+      "hanzi": "一部手机",
+      "pinyin": "yí bù shǒujī",
+      "fr": "un téléphone portable"
     }
   ],
   "sections": [
@@ -204,15 +344,36 @@
     },
     {
       "id": "classifiers",
-      "title": "Un ami, une paire",
-      "heading": "一个朋友、一双运动鞋",
-      "description": "",
+      "title": "Les classificateurs",
+      "heading": "量词与常用搭配",
+      "description": "Nombre + classificateur + nom. Entraînez-vous avec les mots déjà étudiés.",
       "itemIds": [
         "ge",
-        "shuang",
         "one-friend",
-        "one-pair"
-      ]
+        "one-apple",
+        "shuang",
+        "one-pair",
+        "wei",
+        "one-coach",
+        "one-teacher",
+        "gen",
+        "one-banana",
+        "bei",
+        "one-tea",
+        "one-coffee",
+        "ping",
+        "one-water-bottle",
+        "wan",
+        "one-rice-bowl",
+        "one-noodles-bowl",
+        "zhang",
+        "one-photo",
+        "tao",
+        "one-sports-outfit",
+        "bu",
+        "one-phone"
+      ],
+      "homework": "Choisissez cinq noms connus. Ajoutez 一 et le bon classificateur, puis dites une phrase avec 我有… ou 我没有…."
     },
     {
       "id": "extra",
